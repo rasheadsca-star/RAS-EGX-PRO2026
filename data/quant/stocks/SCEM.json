@@ -1,69 +1,95 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-26T23:48:47.141Z",
+  "generatedAt": "2026-11-29T22:08:37.135Z",
   "ticker": "SCEM",
   "companyNameAr": "سيناء للأسمنت",
   "companyNameEn": "Sinai Cement",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-25",
+  "sessionId": "2026-11-26",
   "latest": {
-    "date": "2026-11-25",
-    "open": 98.66,
-    "high": 99.88,
+    "date": "2026-11-26",
+    "open": 97.51,
+    "high": 98,
     "low": 96.5,
-    "close": 97.51,
-    "volume": 124065
+    "close": 96.53,
+    "volume": 160657
   },
   "indicators": {
-    "close": 97.51,
-    "change1Pct": -1.136,
-    "return5Pct": -2.529,
-    "return20Pct": 8.356,
-    "return50Pct": -2.441,
-    "sma5": 98.434,
-    "sma20": 90.606,
-    "sma50": 90.65,
-    "ema9": 96.26,
-    "ema21": 92.683,
-    "rsi14": 86.025,
-    "macd": 3.204,
-    "macdSignal": 2.146,
-    "atr14": 4.378,
-    "atrPct": 4.49,
-    "averageVolume20": 461780.5,
-    "volumeRatio20": 0.269,
-    "averageTurnover20Egp": 41932132.964,
-    "volatility20Pct": 3.614,
+    "close": 96.53,
+    "change1Pct": -1.005,
+    "return5Pct": -3.96,
+    "return20Pct": 12.69,
+    "return50Pct": -0.495,
+    "sma5": 97.638,
+    "sma20": 91.149,
+    "sma50": 90.641,
+    "ema9": 96.314,
+    "ema21": 93.033,
+    "rsi14": 78.613,
+    "macd": 3.081,
+    "macdSignal": 2.333,
+    "atr14": 3.866,
+    "atrPct": 4.005,
+    "averageVolume20": 414570.15,
+    "volumeRatio20": 0.388,
+    "averageTurnover20Egp": 37975411.233,
+    "volatility20Pct": 3.426,
     "support20": 73.9,
     "resistance20": 106.55,
     "high50": 106.55,
     "low50": 73.9,
-    "distanceFromSupport20Pct": 31.949,
-    "relativeToResistance20Pct": -8.484,
-    "distanceFromHigh50Pct": -8.484
+    "distanceFromSupport20Pct": 30.622,
+    "relativeToResistance20Pct": -9.404,
+    "distanceFromHigh50Pct": -9.404
   },
   "technical": {
-    "score": 64,
-    "trendCode": "NEUTRAL",
-    "trendLabelAr": "محايد / متذبذب"
+    "score": 84,
+    "trendCode": "BULLISH",
+    "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 79,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.37",
+      "دعم الحجم: 0.37"
+    ],
+    "adaptive": {
+      "proximityPct": 80.3,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 13.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 6,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.37",
+        "دعم الحجم: 0.37"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 95.997,
+      "entryHigh": 97.196,
+      "stopLoss": 91.284,
+      "target1": 106.16,
+      "target2": 110.41,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-05-26",
-    "lastSession": "2026-11-25",
+    "firstSession": "2026-05-27",
+    "lastSession": "2026-11-26",
     "averageConfidence": 73.9,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-05-26",
       "2026-05-27",
       "2026-05-28",
       "2026-06-02",
@@ -170,10 +195,10 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-26"
     ],
     "open": [
-      65.05,
       65.05,
       65.05,
       67.25,
@@ -272,10 +297,10 @@
       97.65,
       98,
       98.63,
-      98.66
+      98.66,
+      97.51
     ],
     "high": [
-      65.05,
       65.05,
       65.05,
       67.46,
@@ -374,10 +399,10 @@
       98.99,
       99.5,
       98.63,
-      99.88
+      99.88,
+      98
     ],
     "low": [
-      65.05,
       65.05,
       65.05,
       66.25,
@@ -476,10 +501,10 @@
       96,
       97,
       98.63,
+      96.5,
       96.5
     ],
     "close": [
-      65.05,
       65.05,
       65.05,
       66.5,
@@ -578,10 +603,10 @@
       98,
       97.52,
       98.63,
-      97.51
+      97.51,
+      96.53
     ],
     "volume": [
-      0,
       0,
       0,
       164156,
@@ -680,7 +705,8 @@
       283472,
       276596,
       0,
-      124065
+      124065,
+      160657
     ],
     "sma20": [
       0,
@@ -702,7 +728,6 @@
       0,
       0,
       0,
-      62.917,
       62.865,
       62.812,
       62.667,
@@ -782,7 +807,8 @@
       88.973,
       89.499,
       90.229,
-      90.606
+      90.606,
+      91.149
     ],
     "sma50": [
       0,
@@ -834,7 +860,6 @@
       0,
       0,
       0,
-      74.37,
       75.009,
       75.688,
       76.371,
@@ -884,7 +909,8 @@
       90.696,
       90.686,
       90.699,
-      90.65
+      90.65,
+      90.641
     ]
   }
 }

@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-26T23:48:47.049Z",
+  "generatedAt": "2026-11-29T22:08:37.074Z",
   "ticker": "HRHO",
   "companyNameAr": "إي إف جي القابضة",
   "companyNameEn": "EFG Holding Company S.A.E",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-25",
+  "sessionId": "2026-11-26",
   "latest": {
-    "date": "2026-11-25",
-    "open": 26.2,
-    "high": 26.9,
-    "low": 26.05,
-    "close": 26.33,
-    "volume": 9807344
+    "date": "2026-11-26",
+    "open": 26.33,
+    "high": 27.19,
+    "low": 26.12,
+    "close": 26.98,
+    "volume": 23309349
   },
   "indicators": {
-    "close": 26.33,
-    "change1Pct": 0.496,
-    "return5Pct": 4.071,
-    "return20Pct": 6.169,
-    "return50Pct": 2.451,
-    "sma5": 25.842,
-    "sma20": 24.448,
-    "sma50": 24.915,
-    "ema9": 25.429,
-    "ema21": 24.952,
-    "rsi14": 67.613,
-    "macd": 0.309,
-    "macdSignal": 0.004,
-    "atr14": 1.116,
-    "atrPct": 4.237,
-    "averageVolume20": 3728130.8,
-    "volumeRatio20": 2.631,
-    "averageTurnover20Egp": 93517930.094,
-    "volatility20Pct": 2.718,
+    "close": 26.98,
+    "change1Pct": 2.469,
+    "return5Pct": 5.804,
+    "return20Pct": 10.122,
+    "return50Pct": 2.197,
+    "sma5": 26.138,
+    "sma20": 24.572,
+    "sma50": 24.926,
+    "ema9": 25.739,
+    "ema21": 25.136,
+    "rsi14": 74.088,
+    "macd": 0.426,
+    "macdSignal": 0.089,
+    "atr14": 1.139,
+    "atrPct": 4.22,
+    "averageVolume20": 4783658.45,
+    "volumeRatio20": 4.873,
+    "averageTurnover20Egp": 122268716.795,
+    "volatility20Pct": 2.731,
     "support20": 21.87,
-    "resistance20": 26.5,
-    "high50": 27.01,
+    "resistance20": 26.9,
+    "high50": 27.19,
     "low50": 21.87,
-    "distanceFromSupport20Pct": 20.393,
-    "relativeToResistance20Pct": -0.642,
-    "distanceFromHigh50Pct": -2.518
+    "distanceFromSupport20Pct": 23.365,
+    "relativeToResistance20Pct": 0.297,
+    "distanceFromHigh50Pct": -0.772
   },
   "technical": {
     "score": 84,
@@ -49,29 +49,52 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "breakout",
+    "strategyLabelAr": "اختراق مؤكد",
+    "recommendationScore": 61.2,
+    "reasonAr": "أقرب نموذج حالي هو اختراق مؤكد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "اتجاه داعم للاختراق: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 78.1,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 18.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 23.8,
+      "calibratedVariantId": "early",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 23.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "اتجاه داعم للاختراق: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 26.86,
+      "entryHigh": 27.13,
+      "stopLoss": 25.51,
+      "target1": 29.668,
+      "target2": 30.855,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-08",
-    "lastSession": "2026-11-25",
-    "averageConfidence": 73.3,
+    "firstSession": "2026-06-10",
+    "lastSession": "2026-11-26",
+    "averageConfidence": 73.8,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-08",
       "2026-06-10",
       "2026-06-11",
       "2026-06-17",
@@ -170,10 +193,10 @@
       "2026-11-22",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-26"
     ],
     "open": [
-      26.51,
       26.7,
       26.05,
       27.9,
@@ -272,10 +295,10 @@
       25.5,
       25.5,
       25.68,
-      26.2
+      26.2,
+      26.33
     ],
     "high": [
-      26.59,
       26.91,
       26.24,
       27.9,
@@ -374,10 +397,10 @@
       25.9,
       25.95,
       26.5,
-      26.9
+      26.9,
+      27.19
     ],
     "low": [
-      26.05,
       26,
       25.8,
       27.9,
@@ -476,10 +499,10 @@
       24.12,
       25.5,
       25.42,
-      26.05
+      26.05,
+      26.12
     ],
     "close": [
-      26.33,
       26.05,
       26.03,
       27.9,
@@ -578,10 +601,10 @@
       25.5,
       25.68,
       26.2,
-      26.33
+      26.33,
+      26.98
     ],
     "volume": [
-      6573657,
       4320963,
       2408492,
       0,
@@ -680,7 +703,8 @@
       12483733,
       3182615,
       8248958,
-      9807344
+      9807344,
+      23309349
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      26.834,
       26.858,
       26.896,
       26.945,
@@ -782,7 +805,8 @@
       24.209,
       24.291,
       24.372,
-      24.448
+      24.448,
+      24.572
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      26.673,
       26.674,
       26.671,
       26.667,
@@ -884,7 +907,8 @@
       24.89,
       24.89,
       24.902,
-      24.915
+      24.915,
+      24.926
     ]
   }
 }

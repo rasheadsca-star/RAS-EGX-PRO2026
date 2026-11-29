@@ -1,40 +1,40 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-26T23:48:47.087Z",
+  "generatedAt": "2026-11-29T22:08:37.100Z",
   "ticker": "MMAT",
   "companyNameAr": "مرسى مرسى علم للتنمية السياحية",
   "companyNameEn": "Marsa Marsa Alam For Tourism Development",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-25",
+  "sessionId": "2026-11-26",
   "latest": {
-    "date": "2026-11-25",
-    "open": 4.87,
-    "high": 4.87,
-    "low": 4.67,
+    "date": "2026-11-26",
+    "open": 4.7,
+    "high": 4.8,
+    "low": 4.64,
     "close": 4.7,
-    "volume": 156027
+    "volume": 34703
   },
   "indicators": {
     "close": 4.7,
-    "change1Pct": -3.491,
-    "return5Pct": 3.753,
-    "return20Pct": -6,
+    "change1Pct": 0,
+    "return5Pct": 2.845,
+    "return20Pct": 6.818,
     "return50Pct": 33.144,
-    "sma5": 4.688,
-    "sma20": 4.731,
-    "sma50": 4.329,
-    "ema9": 4.71,
-    "ema21": 4.69,
+    "sma5": 4.714,
+    "sma20": 4.746,
+    "sma50": 4.352,
+    "ema9": 4.708,
+    "ema21": 4.691,
     "rsi14": 32.075,
-    "macd": 0.065,
-    "macdSignal": 0.109,
-    "atr14": 0.273,
-    "atrPct": 5.805,
-    "averageVolume20": 140256.9,
-    "volumeRatio20": 1.112,
-    "averageTurnover20Egp": 660137.44,
-    "volatility20Pct": 3.822,
+    "macd": 0.059,
+    "macdSignal": 0.099,
+    "atr14": 0.259,
+    "atrPct": 5.517,
+    "averageVolume20": 129744.35,
+    "volumeRatio20": 0.267,
+    "averageTurnover20Egp": 614402.765,
+    "volatility20Pct": 2.706,
     "support20": 4.18,
     "resistance20": 5.2,
     "high50": 5.97,
@@ -44,26 +44,54 @@
     "distanceFromHigh50Pct": -21.273
   },
   "technical": {
-    "score": 50,
+    "score": 60,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 61.7,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.27",
+      "تحسن RSI: 51.7 → 51.7",
+      "سيولة كافية: 0.27"
+    ],
+    "adaptive": {
+      "proximityPct": 71.3,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 11.7,
+      "minimumRequiredScore": 85,
+      "scoreGap": 23.3,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 23.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.27",
+        "تحسن RSI: 51.7 → 51.7",
+        "سيولة كافية: 0.27"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 4.672,
+      "entryHigh": 4.742,
+      "stopLoss": 4.448,
+      "target1": 5.173,
+      "target2": 5.38,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-04-22",
-    "lastSession": "2026-11-25",
+    "firstSession": "2026-04-23",
+    "lastSession": "2026-11-26",
     "averageConfidence": 75,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-04-22",
       "2026-04-23",
       "2026-04-26",
       "2026-04-27",
@@ -170,10 +197,10 @@
       "2026-11-22",
       "2026-11-23",
       "2026-11-24",
-      "2026-11-25"
+      "2026-11-25",
+      "2026-11-26"
     ],
     "open": [
-      3.37,
       3.37,
       3.37,
       3.37,
@@ -272,10 +299,10 @@
       4.57,
       4.57,
       4.73,
-      4.87
+      4.87,
+      4.7
     ],
     "high": [
-      3.37,
       3.37,
       3.37,
       3.37,
@@ -374,10 +401,10 @@
       4.57,
       4.79,
       4.9,
-      4.87
+      4.87,
+      4.8
     ],
     "low": [
-      3.37,
       3.37,
       3.37,
       3.37,
@@ -476,10 +503,10 @@
       4.5,
       4.35,
       4.72,
-      4.67
+      4.67,
+      4.64
     ],
     "close": [
-      3.37,
       3.37,
       3.37,
       3.37,
@@ -578,10 +605,10 @@
       4.57,
       4.73,
       4.87,
+      4.7,
       4.7
     ],
     "volume": [
-      0,
       0,
       0,
       0,
@@ -680,7 +707,8 @@
       49675,
       419798,
       174464,
-      156027
+      156027,
+      34703
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      3.37,
       3.37,
       3.37,
       3.37,
@@ -782,7 +809,8 @@
       4.807,
       4.779,
       4.746,
-      4.731
+      4.731,
+      4.746
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      3.447,
       3.45,
       3.453,
       3.456,
@@ -884,7 +911,8 @@
       4.254,
       4.278,
       4.305,
-      4.329
+      4.329,
+      4.352
     ]
   }
 }
