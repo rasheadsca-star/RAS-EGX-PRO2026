@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-29T22:08:37.145Z",
+  "generatedAt": "2026-12-01T05:45:15.500Z",
   "ticker": "SPIN",
   "companyNameAr": "سبينالكس",
   "companyNameEn": "Alexandria Spinning & Weaving",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-11-29",
   "latest": {
-    "date": "2026-11-26",
-    "open": 15.14,
-    "high": 15.54,
-    "low": 14.64,
-    "close": 14.71,
-    "volume": 409764
+    "date": "2026-11-29",
+    "open": 14.71,
+    "high": 16.1,
+    "low": 14.65,
+    "close": 15.6,
+    "volume": 968192
   },
   "indicators": {
-    "close": 14.71,
-    "change1Pct": -2.84,
-    "return5Pct": -5.158,
-    "return20Pct": 4.178,
-    "return50Pct": -22.742,
-    "sma5": 14.582,
-    "sma20": 14.52,
-    "sma50": 15.893,
-    "ema9": 14.754,
-    "ema21": 14.84,
-    "rsi14": 58.73,
-    "macd": -0.194,
-    "macdSignal": -0.298,
-    "atr14": 0.857,
-    "atrPct": 5.827,
-    "averageVolume20": 391276.9,
-    "volumeRatio20": 1.047,
-    "averageTurnover20Egp": 5725375.33,
-    "volatility20Pct": 3.838,
+    "close": 15.6,
+    "change1Pct": 6.05,
+    "return5Pct": 7.586,
+    "return20Pct": 18.631,
+    "return50Pct": -18.41,
+    "sma5": 14.802,
+    "sma20": 14.642,
+    "sma50": 15.823,
+    "ema9": 14.923,
+    "ema21": 14.909,
+    "rsi14": 64.014,
+    "macd": -0.112,
+    "macdSignal": -0.26,
+    "atr14": 0.879,
+    "atrPct": 5.636,
+    "averageVolume20": 422733.25,
+    "volumeRatio20": 2.29,
+    "averageTurnover20Egp": 6257629.853,
+    "volatility20Pct": 3.664,
     "support20": 12,
     "resistance20": 16.48,
     "high50": 20,
     "low50": 12,
-    "distanceFromSupport20Pct": 22.583,
-    "relativeToResistance20Pct": -10.74,
-    "distanceFromHigh50Pct": -26.45
+    "distanceFromSupport20Pct": 30,
+    "relativeToResistance20Pct": -5.34,
+    "distanceFromHigh50Pct": -22
   },
   "technical": {
-    "score": 64,
+    "score": 84,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 68.3,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 15.6 > 14.642 > 15.823"
+    ],
+    "adaptive": {
+      "proximityPct": 80.4,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 16.7,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 16.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 15.6 > 14.642 > 15.823"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 15.506,
+      "entryHigh": 15.736,
+      "stopLoss": 14.762,
+      "target1": 17.168,
+      "target2": 17.855,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-11",
-    "lastSession": "2026-11-26",
+    "firstSession": "2026-06-14",
+    "lastSession": "2026-11-29",
     "averageConfidence": 72.7,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-11",
       "2026-06-14",
       "2026-06-15",
       "2026-06-16",
@@ -170,10 +193,10 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ],
     "open": [
-      13.8,
       14.04,
       14.01,
       14.03,
@@ -272,10 +295,10 @@
       13.99,
       14.28,
       14.15,
-      15.14
+      15.14,
+      14.71
     ],
     "high": [
-      14.19,
       14.3,
       14.16,
       14.12,
@@ -374,10 +397,10 @@
       14.65,
       14.28,
       15.32,
-      15.54
+      15.54,
+      16.1
     ],
     "low": [
-      13.8,
       14,
       14,
       13.3,
@@ -476,10 +499,10 @@
       13.79,
       14.28,
       13.95,
-      14.64
+      14.64,
+      14.65
     ],
     "close": [
-      14.04,
       14.01,
       14.03,
       13.98,
@@ -578,10 +601,10 @@
       14.28,
       14.28,
       15.14,
-      14.71
+      14.71,
+      15.6
     ],
     "volume": [
-      507903,
       75358,
       61472,
       100102,
@@ -680,7 +703,8 @@
       232552,
       0,
       852499,
-      409764
+      409764,
+      968192
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      14.188,
       14.218,
       14.25,
       14.28,
@@ -782,7 +805,8 @@
       14.419,
       14.433,
       14.49,
-      14.52
+      14.52,
+      14.642
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      15.657,
       15.759,
       15.873,
       15.976,
@@ -884,7 +907,8 @@
       16.171,
       16.061,
       15.98,
-      15.893
+      15.893,
+      15.823
     ]
   }
 }

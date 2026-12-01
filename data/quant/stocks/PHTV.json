@@ -1,45 +1,45 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-29T22:08:37.123Z",
+  "generatedAt": "2026-12-01T05:45:15.473Z",
   "ticker": "PHTV",
   "companyNameAr": "بيراميزا للفنادق",
   "companyNameEn": "Pyramisa Hotels & Resorts",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-11-29",
   "latest": {
-    "date": "2026-11-26",
-    "open": 335,
-    "high": 339,
-    "low": 329,
+    "date": "2026-11-29",
+    "open": 330,
+    "high": 335,
+    "low": 325.01,
     "close": 330,
-    "volume": 1402
+    "volume": 175
   },
   "indicators": {
     "close": 330,
-    "change1Pct": -1.493,
+    "change1Pct": 0,
     "return5Pct": 0.371,
-    "return20Pct": 7.84,
-    "return50Pct": -7.746,
-    "sma5": 331.892,
-    "sma20": 325.207,
-    "sma50": 336.094,
-    "ema9": 330.563,
-    "ema21": 329.622,
-    "rsi14": 74.632,
-    "macd": -0.214,
-    "macdSignal": -1.787,
-    "atr14": 14.672,
-    "atrPct": 4.446,
-    "averageVolume20": 4151.05,
-    "volumeRatio20": 0.338,
-    "averageTurnover20Egp": 1342998.944,
-    "volatility20Pct": 1.563,
-    "support20": 300,
+    "return20Pct": 7.296,
+    "return50Pct": -5.466,
+    "sma5": 332.136,
+    "sma20": 326.329,
+    "sma50": 335.712,
+    "ema9": 330.45,
+    "ema21": 329.657,
+    "rsi14": 70.073,
+    "macd": -0.193,
+    "macdSignal": -1.472,
+    "atr14": 13.788,
+    "atrPct": 4.178,
+    "averageVolume20": 3933.55,
+    "volumeRatio20": 0.044,
+    "averageTurnover20Egp": 1276300.994,
+    "volatility20Pct": 1.565,
+    "support20": 307,
     "resistance20": 349,
     "high50": 378.89,
     "low50": 300,
-    "distanceFromSupport20Pct": 10,
+    "distanceFromSupport20Pct": 7.492,
     "relativeToResistance20Pct": -5.444,
     "distanceFromHigh50Pct": -12.903
   },
@@ -49,21 +49,49 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 60,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.04",
+      "الاتجاه المتوسط صاعد: لم يتحقق",
+      "سيولة كافية: 0.04"
+    ],
+    "adaptive": {
+      "proximityPct": 70.4,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 11.8,
+      "minimumRequiredScore": 85,
+      "scoreGap": 25,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 25 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.04",
+        "الاتجاه المتوسط صاعد: لم يتحقق",
+        "سيولة كافية: 0.04"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 328.137,
+      "entryHigh": 332.328,
+      "stopLoss": 312.07,
+      "target1": 362.926,
+      "target2": 377.456,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-23",
-    "lastSession": "2026-11-26",
+    "firstSession": "2026-06-25",
+    "lastSession": "2026-11-29",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-23",
       "2026-06-25",
       "2026-06-29",
       "2026-06-30",
@@ -170,10 +197,10 @@
       "2026-11-22",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ],
     "open": [
-      233.09,
       251.75,
       257.48,
       270,
@@ -272,10 +299,10 @@
       328.78,
       335,
       335,
-      335
+      335,
+      330
     ],
     "high": [
-      245,
       253.48,
       275,
       277.98,
@@ -374,10 +401,10 @@
       338,
       339.3,
       339,
-      339
+      339,
+      335
     ],
     "low": [
-      232,
       246.51,
       255,
       267.7,
@@ -476,10 +503,10 @@
       312,
       314,
       330.02,
-      329
+      329,
+      325.01
     ],
     "close": [
-      242.38,
       249.99,
       270,
       271.6,
@@ -578,10 +605,10 @@
       330.68,
       335,
       335,
+      330,
       330
     ],
     "volume": [
-      99384,
       36107,
       49440,
       9657,
@@ -680,7 +707,8 @@
       5763,
       8645,
       181,
-      1402
+      1402,
+      175
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      286.151,
       289.6,
       292.949,
       295.461,
@@ -782,7 +809,8 @@
       323.933,
       324.183,
       324.007,
-      325.207
+      325.207,
+      326.329
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      323.679,
       325.813,
       327.803,
       329.485,
@@ -884,7 +911,8 @@
       337.446,
       337.119,
       336.648,
-      336.094
+      336.094,
+      335.712
     ]
   }
 }

@@ -1,69 +1,95 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-29T22:08:37.042Z",
+  "generatedAt": "2026-12-01T05:45:15.373Z",
   "ticker": "EFIH",
   "companyNameAr": "إي فاينانس",
   "companyNameEn": "e-finance for Digital and Financial Investments S.A.E.",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-11-29",
   "latest": {
-    "date": "2026-11-26",
-    "open": 25,
-    "high": 25,
-    "low": 24.48,
-    "close": 24.61,
-    "volume": 1465117
+    "date": "2026-11-29",
+    "open": 24.61,
+    "high": 25.2,
+    "low": 24.6,
+    "close": 24.6,
+    "volume": 529026
   },
   "indicators": {
-    "close": 24.61,
-    "change1Pct": -3.604,
-    "return5Pct": -1.442,
-    "return20Pct": 2.971,
-    "return50Pct": 5.396,
-    "sma5": 24.99,
-    "sma20": 23.572,
-    "sma50": 23.617,
-    "ema9": 24.709,
-    "ema21": 24.173,
-    "rsi14": 70.175,
-    "macd": 0.485,
-    "macdSignal": 0.334,
-    "atr14": 0.975,
-    "atrPct": 3.962,
-    "averageVolume20": 2504753.65,
-    "volumeRatio20": 0.585,
-    "averageTurnover20Egp": 58292804.198,
-    "volatility20Pct": 3.63,
+    "close": 24.6,
+    "change1Pct": -0.041,
+    "return5Pct": -1.205,
+    "return20Pct": 17.143,
+    "return50Pct": 7.424,
+    "sma5": 24.93,
+    "sma20": 23.752,
+    "sma50": 23.651,
+    "ema9": 24.687,
+    "ema21": 24.212,
+    "rsi14": 70,
+    "macd": 0.454,
+    "macdSignal": 0.358,
+    "atr14": 0.888,
+    "atrPct": 3.609,
+    "averageVolume20": 2378857.05,
+    "volumeRatio20": 0.222,
+    "averageTurnover20Egp": 55744200.278,
+    "volatility20Pct": 2.278,
     "support20": 20.3,
     "resistance20": 26.18,
     "high50": 26.18,
     "low50": 20.2,
-    "distanceFromSupport20Pct": 21.232,
-    "relativeToResistance20Pct": -5.997,
-    "distanceFromHigh50Pct": -5.997
+    "distanceFromSupport20Pct": 21.182,
+    "relativeToResistance20Pct": -6.035,
+    "distanceFromHigh50Pct": -6.035
   },
   "technical": {
-    "score": 72,
-    "trendCode": "NEUTRAL",
-    "trendLabelAr": "محايد / متذبذب"
+    "score": 98,
+    "trendCode": "BULLISH",
+    "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 84.2,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.22",
+      "دعم الحجم: 0.22"
+    ],
+    "adaptive": {
+      "proximityPct": 82,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0.8,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 0.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.22",
+        "دعم الحجم: 0.22"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 24.477,
+      "entryHigh": 24.753,
+      "stopLoss": 23.262,
+      "target1": 27.052,
+      "target2": 28.135,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-05-25",
-    "lastSession": "2026-11-26",
+    "firstSession": "2026-05-26",
+    "lastSession": "2026-11-29",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-05-25",
       "2026-05-26",
       "2026-05-27",
       "2026-05-28",
@@ -170,10 +195,10 @@
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ],
     "open": [
-      22.2,
       22.5,
       22.5,
       22.5,
@@ -272,10 +297,10 @@
       24.9,
       24.91,
       25,
-      25
+      25,
+      24.61
     ],
     "high": [
-      22.56,
       22.5,
       22.5,
       22.5,
@@ -374,10 +399,10 @@
       24.98,
       25.2,
       26.18,
-      25
+      25,
+      25.2
     ],
     "low": [
-      21.8,
       22.5,
       22.5,
       22.5,
@@ -476,10 +501,10 @@
       24.04,
       23.99,
       24.8,
-      24.48
+      24.48,
+      24.6
     ],
     "close": [
-      22.5,
       22.5,
       22.5,
       22.5,
@@ -578,10 +603,10 @@
       24.91,
       25,
       25.53,
-      24.61
+      24.61,
+      24.6
     ],
     "volume": [
-      5950252,
       0,
       0,
       0,
@@ -680,7 +705,8 @@
       1167393,
       1321742,
       3628596,
-      1465117
+      1465117,
+      529026
     ],
     "sma20": [
       0,
@@ -702,7 +728,6 @@
       0,
       0,
       0,
-      21.373,
       21.409,
       21.399,
       21.384,
@@ -782,7 +807,8 @@
       23.385,
       23.418,
       23.537,
-      23.572
+      23.572,
+      23.752
     ],
     "sma50": [
       0,
@@ -834,7 +860,6 @@
       0,
       0,
       0,
-      22.597,
       22.605,
       22.614,
       22.624,
@@ -884,7 +909,8 @@
       23.541,
       23.561,
       23.591,
-      23.617
+      23.617,
+      23.651
     ]
   }
 }

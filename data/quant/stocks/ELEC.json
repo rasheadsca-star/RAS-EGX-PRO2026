@@ -1,69 +1,97 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-11-29T22:08:37.049Z",
+  "generatedAt": "2026-12-01T05:45:15.382Z",
   "ticker": "ELEC",
   "companyNameAr": "الكابلات الكهربائية المصرية",
   "companyNameEn": "Electro Cable Egypt",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-11-29",
   "latest": {
-    "date": "2026-11-26",
-    "open": 1.53,
-    "high": 1.56,
-    "low": 1.51,
-    "close": 1.54,
-    "volume": 8428734
+    "date": "2026-11-29",
+    "open": 1.54,
+    "high": 1.61,
+    "low": 1.54,
+    "close": 1.61,
+    "volume": 9037335
   },
   "indicators": {
-    "close": 1.54,
-    "change1Pct": 0.654,
-    "return5Pct": -6.098,
-    "return20Pct": -4.938,
-    "return50Pct": -25.604,
-    "sma5": 1.56,
-    "sma20": 1.606,
-    "sma50": 1.761,
-    "ema9": 1.594,
-    "ema21": 1.637,
-    "rsi14": 50,
-    "macd": -0.049,
+    "close": 1.61,
+    "change1Pct": 4.545,
+    "return5Pct": -1.227,
+    "return20Pct": 15,
+    "return50Pct": -22.222,
+    "sma5": 1.556,
+    "sma20": 1.616,
+    "sma50": 1.752,
+    "ema9": 1.597,
+    "ema21": 1.635,
+    "rsi14": 42.222,
+    "macd": -0.045,
     "macdSignal": -0.045,
-    "atr14": 0.072,
-    "atrPct": 4.685,
-    "averageVolume20": 16855242.7,
-    "volumeRatio20": 0.5,
-    "averageTurnover20Egp": 26959204.164,
-    "volatility20Pct": 4.415,
-    "support20": 1.34,
+    "atr14": 0.066,
+    "atrPct": 4.082,
+    "averageVolume20": 15549182.85,
+    "volumeRatio20": 0.581,
+    "averageTurnover20Egp": 25225612.392,
+    "volatility20Pct": 3.28,
+    "support20": 1.45,
     "resistance20": 1.78,
     "high50": 2.13,
     "low50": 1.34,
-    "distanceFromSupport20Pct": 14.925,
-    "relativeToResistance20Pct": -13.483,
-    "distanceFromHigh50Pct": -27.7
+    "distanceFromSupport20Pct": 11.034,
+    "relativeToResistance20Pct": -9.551,
+    "distanceFromHigh50Pct": -24.413
   },
   "technical": {
-    "score": 22,
+    "score": 26,
     "trendCode": "BEARISH",
     "trendLabelAr": "اتجاه هابط"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 64.5,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.55",
+      "الاتجاه المتوسط صاعد: لم يتحقق",
+      "سيولة كافية: 0.55"
+    ],
+    "adaptive": {
+      "proximityPct": 72,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 11.8,
+      "minimumRequiredScore": 85,
+      "scoreGap": 20.5,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 20.5 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.55",
+        "الاتجاه المتوسط صاعد: لم يتحقق",
+        "سيولة كافية: 0.55"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 1.601,
+      "entryHigh": 1.621,
+      "stopLoss": 1.522,
+      "target1": 1.771,
+      "target2": 1.841,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-23",
-    "lastSession": "2026-11-26",
+    "firstSession": "2026-06-24",
+    "lastSession": "2026-11-29",
     "averageConfidence": 73,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-23",
       "2026-06-24",
       "2026-06-25",
       "2026-06-28",
@@ -170,10 +197,10 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-29"
     ],
     "open": [
-      2.11,
       2.12,
       2.13,
       2.1,
@@ -272,10 +299,10 @@
       1.53,
       1.55,
       1.54,
-      1.53
+      1.53,
+      1.54
     ],
     "high": [
-      2.13,
       2.13,
       2.13,
       2.12,
@@ -374,10 +401,10 @@
       1.58,
       1.55,
       1.55,
-      1.56
+      1.56,
+      1.61
     ],
     "low": [
-      2.09,
       2.1,
       2.1,
       2.07,
@@ -476,10 +503,10 @@
       1.52,
       1.55,
       1.51,
-      1.51
+      1.51,
+      1.54
     ],
     "close": [
-      2.12,
       2.13,
       2.1,
       2.09,
@@ -578,10 +605,10 @@
       1.55,
       1.55,
       1.53,
-      1.54
+      1.54,
+      1.61
     ],
     "volume": [
-      9806549,
       6589838,
       5867438,
       4550265,
@@ -680,7 +707,8 @@
       10493222,
       0,
       9039921,
-      8428734
+      8428734,
+      9037335
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      2.139,
       2.143,
       2.145,
       2.147,
@@ -782,7 +809,8 @@
       1.622,
       1.617,
       1.61,
-      1.606
+      1.606,
+      1.616
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      2.135,
       2.134,
       2.133,
       2.131,
@@ -884,7 +911,8 @@
       1.795,
       1.784,
       1.772,
-      1.761
+      1.761,
+      1.752
     ]
   }
 }
