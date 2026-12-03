@@ -1,78 +1,100 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-02T13:04:23.548Z",
+  "generatedAt": "2026-12-03T17:15:14.203Z",
   "ticker": "AREH",
   "companyNameAr": "المجموعة المصرية العقارية",
   "companyNameEn": "Real Estate Egyptian Consortium",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-12-01",
   "latest": {
-    "date": "2026-11-26",
-    "open": 1,
-    "high": 1.02,
-    "low": 1,
-    "close": 1.01,
-    "volume": 3907572
+    "date": "2026-12-01",
+    "open": 1.18,
+    "high": 1.22,
+    "low": 1.14,
+    "close": 1.18,
+    "volume": 22103356
   },
   "indicators": {
-    "close": 1.01,
-    "change1Pct": 1,
-    "return5Pct": -2.885,
-    "return20Pct": -6.481,
-    "return50Pct": -32.667,
-    "sma5": 1.012,
-    "sma20": 1.053,
-    "sma50": 1.193,
-    "ema9": 1.036,
-    "ema21": 1.075,
-    "rsi14": 45.714,
-    "macd": -0.046,
-    "macdSignal": -0.046,
-    "atr14": 0.043,
-    "atrPct": 4.243,
-    "averageVolume20": 6419886.3,
-    "volumeRatio20": 0.609,
-    "averageTurnover20Egp": 6762304.169,
-    "volatility20Pct": 3.856,
-    "support20": 0.91,
-    "resistance20": 1.17,
-    "high50": 1.51,
+    "close": 1.18,
+    "change1Pct": 0,
+    "return5Pct": 13.462,
+    "return20Pct": 24.211,
+    "return50Pct": -18.056,
+    "sma5": 1.072,
+    "sma20": 1.075,
+    "sma50": 1.182,
+    "ema9": 1.088,
+    "ema21": 1.093,
+    "rsi14": 60.417,
+    "macd": -0.021,
+    "macdSignal": -0.039,
+    "atr14": 0.066,
+    "atrPct": 5.569,
+    "averageVolume20": 11225367.35,
+    "volumeRatio20": 1.969,
+    "averageTurnover20Egp": 12610520.518,
+    "volatility20Pct": 4.72,
+    "support20": 0.97,
+    "resistance20": 1.33,
+    "high50": 1.47,
     "low50": 0.91,
-    "distanceFromSupport20Pct": 10.989,
-    "relativeToResistance20Pct": -13.675,
-    "distanceFromHigh50Pct": -33.113
+    "distanceFromSupport20Pct": 21.649,
+    "relativeToResistance20Pct": -11.278,
+    "distanceFromHigh50Pct": -19.728
   },
   "technical": {
-    "score": 22,
-    "trendCode": "BEARISH",
-    "trendLabelAr": "اتجاه هابط"
+    "score": 70,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 63.8,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 1.18 > 1.075 > 1.182"
+    ],
+    "adaptive": {
+      "proximityPct": 78.9,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 21.2,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 21.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 1.18 > 1.075 > 1.182"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 1.173,
+      "entryHigh": 1.191,
+      "stopLoss": 1.117,
+      "target1": 1.299,
+      "target2": 1.351,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-25",
-    "lastSession": "2026-11-26",
-    "averageConfidence": 73.65,
+    "firstSession": "2026-06-29",
+    "lastSession": "2026-12-01",
+    "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-25",
-      "2026-06-28",
       "2026-06-29",
       "2026-07-01",
       "2026-07-05",
@@ -170,11 +192,11 @@
       "2026-11-19",
       "2026-11-23",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-30",
+      "2026-12-01"
     ],
     "open": [
-      1.62,
-      1.58,
       1.53,
       1.55,
       1.57,
@@ -272,11 +294,11 @@
       1.02,
       0.99,
       1.02,
-      1
+      1,
+      1.21,
+      1.18
     ],
     "high": [
-      1.66,
-      1.6,
       1.57,
       1.58,
       1.6,
@@ -374,11 +396,11 @@
       1.06,
       1.02,
       1.03,
-      1.02
+      1.02,
+      1.33,
+      1.22
     ],
     "low": [
-      1.58,
-      1.52,
       1.51,
       1.53,
       1.56,
@@ -476,11 +498,11 @@
       1.02,
       0.99,
       0.99,
-      1
+      1,
+      1.18,
+      1.14
     ],
     "close": [
-      1.58,
-      1.53,
       1.53,
       1.57,
       1.57,
@@ -578,11 +600,11 @@
       1.04,
       0.99,
       1,
-      1.01
+      1.01,
+      1.18,
+      1.18
     ],
     "volume": [
-      27509374,
-      12178147,
       8732966,
       14839261,
       10148272,
@@ -680,7 +702,9 @@
       6327261,
       6817373,
       6009794,
-      3907572
+      3907572,
+      90195878,
+      22103356
     ],
     "sma20": [
       0,
@@ -702,8 +726,6 @@
       0,
       0,
       0,
-      1.564,
-      1.558,
       1.553,
       1.547,
       1.545,
@@ -782,7 +804,9 @@
       1.07,
       1.063,
       1.056,
-      1.053
+      1.053,
+      1.063,
+      1.075
     ],
     "sma50": [
       0,
@@ -834,8 +858,6 @@
       0,
       0,
       0,
-      1.521,
-      1.518,
       1.517,
       1.514,
       1.512,
@@ -884,7 +906,9 @@
       1.222,
       1.212,
       1.202,
-      1.193
+      1.193,
+      1.187,
+      1.182
     ]
   }
 }

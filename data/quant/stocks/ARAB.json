@@ -1,78 +1,100 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-02T13:04:23.545Z",
+  "generatedAt": "2026-12-03T17:15:14.200Z",
   "ticker": "ARAB",
   "companyNameAr": "المطورون العرب القابضة",
   "companyNameEn": "Arab Developers Holding",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-12-01",
   "latest": {
-    "date": "2026-11-26",
-    "open": 0.252,
-    "high": 0.254,
-    "low": 0.25,
-    "close": 0.252,
-    "volume": 142175180
+    "date": "2026-12-01",
+    "open": 0.289,
+    "high": 0.289,
+    "low": 0.277,
+    "close": 0.279,
+    "volume": 583428306
   },
   "indicators": {
-    "close": 0.252,
-    "change1Pct": 0,
-    "return5Pct": 0,
-    "return20Pct": -2.326,
-    "return50Pct": -0.395,
-    "sma5": 0.253,
-    "sma20": 0.246,
-    "sma50": 0.25,
-    "ema9": 0.252,
-    "ema21": 0.251,
-    "rsi14": 72.917,
-    "macd": 0.001,
-    "macdSignal": 0,
-    "atr14": 0.009,
-    "atrPct": 3.373,
-    "averageVolume20": 304016220.95,
-    "volumeRatio20": 0.468,
-    "averageTurnover20Egp": 74269352.002,
-    "volatility20Pct": 3.196,
-    "support20": 0.206,
-    "resistance20": 0.265,
-    "high50": 0.285,
+    "close": 0.279,
+    "change1Pct": -3.46,
+    "return5Pct": 9.843,
+    "return20Pct": 23.451,
+    "return50Pct": 8.984,
+    "sma5": 0.265,
+    "sma20": 0.251,
+    "sma50": 0.251,
+    "ema9": 0.264,
+    "ema21": 0.257,
+    "rsi14": 76.744,
+    "macd": 0.005,
+    "macdSignal": 0.002,
+    "atr14": 0.011,
+    "atrPct": 3.789,
+    "averageVolume20": 298240222.95,
+    "volumeRatio20": 1.956,
+    "averageTurnover20Egp": 74197425.658,
+    "volatility20Pct": 3.953,
+    "support20": 0.224,
+    "resistance20": 0.289,
+    "high50": 0.289,
     "low50": 0.202,
-    "distanceFromSupport20Pct": 22.33,
-    "relativeToResistance20Pct": -4.906,
-    "distanceFromHigh50Pct": -11.579
+    "distanceFromSupport20Pct": 24.554,
+    "relativeToResistance20Pct": -3.46,
+    "distanceFromHigh50Pct": -3.46
   },
   "technical": {
-    "score": 62,
+    "score": 78,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 66.8,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 0.279 > 0.251 > 0.251"
+    ],
+    "adaptive": {
+      "proximityPct": 79.8,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 18.2,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 18.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 0.279 > 0.251 > 0.251"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 0.278,
+      "entryHigh": 0.281,
+      "stopLoss": 0.264,
+      "target1": 0.307,
+      "target2": 0.319,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-21",
-    "lastSession": "2026-11-26",
-    "averageConfidence": 72.3,
+    "firstSession": "2026-06-23",
+    "lastSession": "2026-12-01",
+    "averageConfidence": 71.95,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-21",
-      "2026-06-22",
       "2026-06-23",
       "2026-06-24",
       "2026-06-25",
@@ -170,11 +192,11 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-30",
+      "2026-12-01"
     ],
     "open": [
-      0.213,
-      0.211,
       0.211,
       0.207,
       0.207,
@@ -272,11 +294,11 @@
       0.255,
       0.254,
       0.252,
-      0.252
+      0.252,
+      0.271,
+      0.289
     ],
     "high": [
-      0.216,
-      0.211,
       0.215,
       0.21,
       0.209,
@@ -374,11 +396,11 @@
       0.256,
       0.257,
       0.255,
-      0.254
+      0.254,
+      0.289,
+      0.289
     ],
     "low": [
-      0.211,
-      0.211,
       0.207,
       0.205,
       0.203,
@@ -476,11 +498,11 @@
       0.251,
       0.252,
       0.248,
-      0.25
+      0.25,
+      0.27,
+      0.277
     ],
     "close": [
-      0.211,
-      0.211,
       0.207,
       0.207,
       0.204,
@@ -578,11 +600,11 @@
       0.254,
       0.254,
       0.252,
-      0.252
+      0.252,
+      0.289,
+      0.279
     ],
     "volume": [
-      181738221,
-      0,
       291844514,
       163183919,
       238780701,
@@ -680,7 +702,9 @@
       130639817,
       126782200,
       142461116,
-      142175180
+      142175180,
+      1680325,
+      583428306
     ],
     "sma20": [
       0,
@@ -702,8 +726,6 @@
       0,
       0,
       0,
-      0.224,
-      0.225,
       0.226,
       0.228,
       0.23,
@@ -782,7 +804,9 @@
       0.247,
       0.247,
       0.246,
-      0.246
+      0.246,
+      0.248,
+      0.251
     ],
     "sma50": [
       0,
@@ -834,8 +858,6 @@
       0,
       0,
       0,
-      0.238,
-      0.239,
       0.239,
       0.24,
       0.241,
@@ -884,7 +906,9 @@
       0.25,
       0.25,
       0.25,
-      0.25
+      0.25,
+      0.25,
+      0.251
     ]
   }
 }

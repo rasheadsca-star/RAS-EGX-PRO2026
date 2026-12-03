@@ -1,78 +1,100 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-02T13:04:23.550Z",
+  "generatedAt": "2026-12-03T17:15:14.206Z",
   "ticker": "ASCM",
   "companyNameAr": "أسيك للتعدين أسكوم",
   "companyNameEn": "ASEC Company for Mining ASCOM",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-12-01",
   "latest": {
-    "date": "2026-11-26",
-    "open": 44.47,
-    "high": 44.6,
-    "low": 44,
-    "close": 44,
-    "volume": 60008
+    "date": "2026-12-01",
+    "open": 55,
+    "high": 61.9,
+    "low": 52.66,
+    "close": 55.85,
+    "volume": 3092348
   },
   "indicators": {
-    "close": 44,
-    "change1Pct": -1.057,
-    "return5Pct": -7.699,
-    "return20Pct": -13.026,
-    "return50Pct": -31.067,
-    "sma5": 44.556,
-    "sma20": 45.206,
-    "sma50": 53.6,
-    "ema9": 45.123,
-    "ema21": 46.909,
-    "rsi14": 59.521,
-    "macd": -2.378,
-    "macdSignal": -2.771,
-    "atr14": 2.216,
-    "atrPct": 5.037,
-    "averageVolume20": 130293.45,
-    "volumeRatio20": 0.461,
-    "averageTurnover20Egp": 5965072.133,
-    "volatility20Pct": 5.198,
+    "close": 55.85,
+    "change1Pct": 1.545,
+    "return5Pct": 26.357,
+    "return20Pct": 21.943,
+    "return50Pct": -11.349,
+    "sma5": 48.604,
+    "sma20": 46.129,
+    "sma50": 53.295,
+    "ema9": 48.849,
+    "ema21": 48.39,
+    "rsi14": 72.135,
+    "macd": -0.622,
+    "macdSignal": -2.128,
+    "atr14": 3.318,
+    "atrPct": 5.941,
+    "averageVolume20": 376870.15,
+    "volumeRatio20": 8.205,
+    "averageTurnover20Egp": 19894446.663,
+    "volatility20Pct": 7.34,
     "support20": 38.2,
-    "resistance20": 50.59,
+    "resistance20": 55.42,
     "high50": 65.25,
     "low50": 38.2,
-    "distanceFromSupport20Pct": 15.183,
-    "relativeToResistance20Pct": -13.026,
-    "distanceFromHigh50Pct": -32.567
+    "distanceFromSupport20Pct": 46.204,
+    "relativeToResistance20Pct": 0.776,
+    "distanceFromHigh50Pct": -14.406
   },
   "technical": {
-    "score": 34,
-    "trendCode": "BEARISH",
-    "trendLabelAr": "اتجاه هابط"
+    "score": 84,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "breakout",
+    "strategyLabelAr": "اختراق مؤكد",
+    "recommendationScore": 77.1,
+    "reasonAr": "أقرب نموذج حالي هو اختراق مؤكد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "اتجاه داعم للاختراق: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 83.6,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 23.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 7.9,
+      "calibratedVariantId": "early",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 7.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "اتجاه داعم للاختراق: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 55.515,
+      "entryHigh": 56.353,
+      "stopLoss": 52.857,
+      "target1": 61.471,
+      "target2": 63.932,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-05-20",
-    "lastSession": "2026-11-26",
-    "averageConfidence": 73.5,
+    "firstSession": "2026-05-25",
+    "lastSession": "2026-12-01",
+    "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-05-20",
-      "2026-05-21",
       "2026-05-25",
       "2026-05-26",
       "2026-05-27",
@@ -170,11 +192,11 @@
       "2026-11-19",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-30",
+      "2026-12-01"
     ],
     "open": [
-      48.02,
-      47.7,
       47.57,
       47.49,
       47.49,
@@ -272,11 +294,11 @@
       45.11,
       43.7,
       44.28,
-      44.47
+      44.47,
+      46.19,
+      55
     ],
     "high": [
-      49.9,
-      48.48,
       48.2,
       47.49,
       47.49,
@@ -374,11 +396,11 @@
       46,
       43.7,
       45.5,
-      44.6
+      44.6,
+      55.42,
+      61.9
     ],
     "low": [
-      47.62,
-      47.3,
       47.45,
       47.49,
       47.49,
@@ -476,11 +498,11 @@
       44,
       43.7,
       44.22,
-      44
+      44,
+      46,
+      52.66
     ],
     "close": [
-      47.7,
-      47.32,
       47.49,
       47.49,
       47.49,
@@ -578,11 +600,11 @@
       44.2,
       43.7,
       44.47,
-      44
+      44,
+      55,
+      55.85
     ],
     "volume": [
-      982428,
-      270462,
       194702,
       0,
       0,
@@ -680,7 +702,9 @@
       115447,
       0,
       75836,
-      60008
+      60008,
+      2375965,
+      3092348
     ],
     "sma20": [
       0,
@@ -702,8 +726,6 @@
       0,
       0,
       0,
-      55.034,
-      55.484,
       56.078,
       56.635,
       57.141,
@@ -782,7 +804,9 @@
       46.209,
       45.772,
       45.536,
-      45.206
+      45.206,
+      45.627,
+      46.129
     ],
     "sma50": [
       0,
@@ -834,8 +858,6 @@
       0,
       0,
       0,
-      59.646,
-      59.954,
       60.268,
       60.566,
       60.865,
@@ -884,7 +906,9 @@
       54.771,
       54.386,
       53.997,
-      53.6
+      53.6,
+      53.438,
+      53.295
     ]
   }
 }
