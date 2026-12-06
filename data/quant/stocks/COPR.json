@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.227Z",
+  "generatedAt": "2026-12-06T22:21:31.120Z",
   "ticker": "COPR",
   "companyNameAr": "كوبر للاستثمار التجاري والتطوير العقاري",
   "companyNameEn": "Copper for Commercial Investment & Real Estate Development",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 0.413,
-    "high": 0.434,
-    "low": 0.404,
-    "close": 0.433,
-    "volume": 98295651
+    "date": "2026-12-03",
+    "open": 0.509,
+    "high": 0.539,
+    "low": 0.468,
+    "close": 0.474,
+    "volume": 459913796
   },
   "indicators": {
-    "close": 0.433,
-    "change1Pct": 4.843,
-    "return5Pct": 12.468,
-    "return20Pct": 5.868,
-    "return50Pct": -13.573,
-    "sma5": 0.412,
-    "sma20": 0.404,
+    "close": 0.474,
+    "change1Pct": -6.876,
+    "return5Pct": 10.233,
+    "return20Pct": 20,
+    "return50Pct": -2.469,
+    "sma5": 0.45,
+    "sma20": 0.414,
     "sma50": 0.444,
-    "ema9": 0.411,
-    "ema21": 0.414,
-    "rsi14": 58.065,
-    "macd": -0.007,
-    "macdSignal": -0.012,
-    "atr14": 0.028,
-    "atrPct": 6.368,
-    "averageVolume20": 50049678.85,
-    "volumeRatio20": 1.964,
-    "averageTurnover20Egp": 20696949.62,
-    "volatility20Pct": 5.416,
-    "support20": 0.34,
-    "resistance20": 0.459,
-    "high50": 0.522,
+    "ema9": 0.44,
+    "ema21": 0.427,
+    "rsi14": 59.223,
+    "macd": 0.005,
+    "macdSignal": -0.007,
+    "atr14": 0.034,
+    "atrPct": 7.263,
+    "averageVolume20": 76575197.05,
+    "volumeRatio20": 6.006,
+    "averageTurnover20Egp": 33860968.61,
+    "volatility20Pct": 6.33,
+    "support20": 0.363,
+    "resistance20": 0.51,
+    "high50": 0.539,
     "low50": 0.34,
-    "distanceFromSupport20Pct": 27.353,
-    "relativeToResistance20Pct": -5.664,
-    "distanceFromHigh50Pct": -17.05
+    "distanceFromSupport20Pct": 30.579,
+    "relativeToResistance20Pct": -7.059,
+    "distanceFromHigh50Pct": -12.059
   },
   "technical": {
-    "score": 70,
+    "score": 84,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 74.8,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 0.474 > 0.414 > 0.444"
+    ],
+    "adaptive": {
+      "proximityPct": 82.3,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 10.2,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 10.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 0.474 > 0.414 > 0.444"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 0.471,
+      "entryHigh": 0.478,
+      "stopLoss": 0.449,
+      "target1": 0.522,
+      "target2": 0.543,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-18",
-    "lastSession": "2026-11-29",
+    "firstSession": "2026-06-22",
+    "lastSession": "2026-12-03",
     "averageConfidence": 70,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,8 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-18",
-      "2026-06-21",
       "2026-06-22",
       "2026-06-23",
       "2026-06-24",
@@ -170,11 +192,11 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      0.372,
-      0.384,
       0.38,
       0.373,
       0.36,
@@ -272,11 +294,11 @@
       0.416,
       0.43,
       0.419,
-      0.413
+      0.413,
+      0.464,
+      0.509
     ],
     "high": [
-      0.372,
-      0.395,
       0.38,
       0.373,
       0.368,
@@ -374,11 +396,11 @@
       0.459,
       0.448,
       0.424,
-      0.434
+      0.434,
+      0.51,
+      0.539
     ],
     "low": [
-      0.372,
-      0.378,
       0.38,
       0.36,
       0.357,
@@ -476,11 +498,11 @@
       0.405,
       0.415,
       0.409,
-      0.404
+      0.404,
+      0.457,
+      0.468
     ],
     "close": [
-      0.372,
-      0.38,
       0.38,
       0.36,
       0.362,
@@ -578,11 +600,11 @@
       0.43,
       0.419,
       0.413,
-      0.433
+      0.433,
+      0.509,
+      0.474
     ],
     "volume": [
-      0,
-      122026162,
       0,
       62064048,
       40737151,
@@ -680,7 +702,9 @@
       112362667,
       51541704,
       21020486,
-      98295651
+      98295651,
+      146500082,
+      459913796
     ],
     "sma20": [
       0,
@@ -702,8 +726,6 @@
       0,
       0,
       0,
-      0.367,
-      0.368,
       0.369,
       0.371,
       0.374,
@@ -782,7 +804,9 @@
       0.404,
       0.403,
       0.402,
-      0.404
+      0.404,
+      0.41,
+      0.414
     ],
     "sma50": [
       0,
@@ -834,8 +858,6 @@
       0,
       0,
       0,
-      0.42,
-      0.422,
       0.424,
       0.426,
       0.428,
@@ -884,6 +906,8 @@
       0.448,
       0.446,
       0.445,
+      0.444,
+      0.444,
       0.444
     ]
   }

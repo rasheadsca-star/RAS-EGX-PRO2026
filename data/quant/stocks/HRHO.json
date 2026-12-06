@@ -1,69 +1,92 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.273Z",
+  "generatedAt": "2026-12-06T22:21:31.177Z",
   "ticker": "HRHO",
   "companyNameAr": "إي إف جي القابضة",
   "companyNameEn": "EFG Holding Company S.A.E",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 26.98,
-    "high": 27.36,
-    "low": 26.63,
-    "close": 26.82,
-    "volume": 3284732
+    "date": "2026-12-03",
+    "open": 26.55,
+    "high": 26.77,
+    "low": 26.12,
+    "close": 26.7,
+    "volume": 4128485
   },
   "indicators": {
-    "close": 26.82,
-    "change1Pct": -0.593,
-    "return5Pct": 5.176,
-    "return20Pct": 11.797,
-    "return50Pct": 3.552,
-    "sma5": 26.402,
-    "sma20": 24.714,
-    "sma50": 24.945,
-    "ema9": 25.955,
-    "ema21": 25.289,
-    "rsi14": 80.464,
-    "macd": 0.5,
-    "macdSignal": 0.171,
-    "atr14": 1.07,
-    "atrPct": 3.99,
-    "averageVolume20": 4850455,
-    "volumeRatio20": 0.677,
-    "averageTurnover20Egp": 124335955.607,
-    "volatility20Pct": 2.679,
+    "close": 26.7,
+    "change1Pct": 0.565,
+    "return5Pct": -1.038,
+    "return20Pct": 13.136,
+    "return50Pct": 5.743,
+    "sma5": 26.622,
+    "sma20": 25.26,
+    "sma50": 25.014,
+    "ema9": 26.335,
+    "ema21": 25.7,
+    "rsi14": 61.922,
+    "macd": 0.569,
+    "macdSignal": 0.395,
+    "atr14": 0.928,
+    "atrPct": 3.475,
+    "averageVolume20": 5370576.05,
+    "volumeRatio20": 0.769,
+    "averageTurnover20Egp": 139071406.743,
+    "volatility20Pct": 2.712,
     "support20": 21.87,
-    "resistance20": 27.19,
+    "resistance20": 27.36,
     "high50": 27.36,
     "low50": 21.87,
-    "distanceFromSupport20Pct": 22.634,
-    "relativeToResistance20Pct": -1.361,
-    "distanceFromHigh50Pct": -1.974
+    "distanceFromSupport20Pct": 22.085,
+    "relativeToResistance20Pct": -2.412,
+    "distanceFromHigh50Pct": -2.412
   },
   "technical": {
-    "score": 64,
-    "trendCode": "NEUTRAL",
-    "trendLabelAr": "محايد / متذبذب"
+    "score": 98,
+    "trendCode": "BULLISH",
+    "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 88.7,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "دعم الحجم: 0.77"
+    ],
+    "adaptive": {
+      "proximityPct": 87.7,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "دعم الحجم: 0.77"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 26.592,
+      "entryHigh": 26.835,
+      "stopLoss": 25.5,
+      "target1": 28.899,
+      "target2": 29.87,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-11",
-    "lastSession": "2026-11-29",
+    "firstSession": "2026-06-22",
+    "lastSession": "2026-12-03",
     "averageConfidence": 73.45,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,10 +94,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-11",
-      "2026-06-17",
-      "2026-06-18",
-      "2026-06-21",
       "2026-06-22",
       "2026-06-23",
       "2026-06-24",
@@ -170,13 +189,13 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      26.05,
-      27.9,
-      27.9,
-      27.52,
       27.62,
       27.46,
       27,
@@ -272,13 +291,13 @@
       25.68,
       26.2,
       26.33,
-      26.98
+      26.98,
+      26.82,
+      26.3,
+      26.74,
+      26.55
     ],
     "high": [
-      26.24,
-      27.9,
-      27.9,
-      27.95,
       27.62,
       27.6,
       27.25,
@@ -374,13 +393,13 @@
       26.5,
       26.9,
       27.19,
-      27.36
+      27.36,
+      27.04,
+      27.15,
+      27,
+      26.77
     ],
     "low": [
-      25.8,
-      27.9,
-      27.9,
-      27.5,
       27.62,
       26.85,
       26.71,
@@ -476,13 +495,13 @@
       25.42,
       26.05,
       26.12,
-      26.63
+      26.63,
+      26.3,
+      26.29,
+      26.55,
+      26.12
     ],
     "close": [
-      26.03,
-      27.9,
-      27.9,
-      27.62,
       27.62,
       27,
       27.17,
@@ -578,13 +597,13 @@
       26.2,
       26.33,
       26.98,
-      26.82
+      26.82,
+      26.3,
+      26.74,
+      26.55,
+      26.7
     ],
     "volume": [
-      2408492,
-      0,
-      0,
-      4844027,
       0,
       3844567,
       2267348,
@@ -680,7 +699,11 @@
       8248958,
       9807344,
       23309349,
-      3284732
+      3284732,
+      5300126,
+      6072719,
+      1657031,
+      4128485
     ],
     "sma20": [
       0,
@@ -702,10 +725,6 @@
       0,
       0,
       0,
-      26.896,
-      26.945,
-      26.898,
-      26.847,
       26.804,
       26.763,
       26.736,
@@ -782,7 +801,11 @@
       24.372,
       24.448,
       24.572,
-      24.714
+      24.714,
+      24.833,
+      24.967,
+      25.105,
+      25.26
     ],
     "sma50": [
       0,
@@ -834,10 +857,6 @@
       0,
       0,
       0,
-      26.671,
-      26.667,
-      26.629,
-      26.586,
       26.538,
       26.492,
       26.458,
@@ -884,7 +903,11 @@
       24.902,
       24.915,
       24.926,
-      24.945
+      24.945,
+      24.954,
+      24.969,
+      24.985,
+      25.014
     ]
   }
 }

@@ -1,79 +1,100 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.188Z",
+  "generatedAt": "2026-12-06T22:21:31.078Z",
   "ticker": "AFDI",
   "companyNameAr": "الأهلي للتنمية والاستثمار",
   "companyNameEn": "Al Ahly for Development & Investment",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 44.33,
-    "high": 44.96,
-    "low": 44.25,
-    "close": 44.34,
-    "volume": 16030
+    "date": "2026-12-03",
+    "open": 50.17,
+    "high": 54.9,
+    "low": 50,
+    "close": 50.57,
+    "volume": 549083
   },
   "indicators": {
-    "close": 44.34,
-    "change1Pct": 0.023,
-    "return5Pct": 1.164,
-    "return20Pct": 2.758,
-    "return50Pct": -21.633,
-    "sma5": 43.368,
-    "sma20": 43.602,
-    "sma50": 48.486,
-    "ema9": 43.976,
-    "ema21": 44.85,
-    "rsi14": 56.319,
-    "macd": -1.248,
-    "macdSignal": -1.52,
-    "atr14": 1.925,
-    "atrPct": 4.341,
-    "averageVolume20": 60199.4,
-    "volumeRatio20": 0.266,
-    "averageTurnover20Egp": 2614251.714,
-    "volatility20Pct": 3.932,
-    "support20": 34.8,
-    "resistance20": 47.5,
+    "close": 50.57,
+    "change1Pct": 0.797,
+    "return5Pct": 19.891,
+    "return20Pct": 17.906,
+    "return50Pct": -8.055,
+    "sma5": 48.24,
+    "sma20": 45.222,
+    "sma50": 48.227,
+    "ema9": 47.286,
+    "ema21": 46.331,
+    "rsi14": 64.342,
+    "macd": 0.253,
+    "macdSignal": -0.817,
+    "atr14": 2.661,
+    "atrPct": 5.261,
+    "averageVolume20": 126491,
+    "volumeRatio20": 4.341,
+    "averageTurnover20Egp": 6153454.97,
+    "volatility20Pct": 4.187,
+    "support20": 41.3,
+    "resistance20": 53.99,
     "high50": 56.82,
     "low50": 34.8,
-    "distanceFromSupport20Pct": 27.414,
-    "relativeToResistance20Pct": -6.653,
-    "distanceFromHigh50Pct": -21.964
+    "distanceFromSupport20Pct": 22.446,
+    "relativeToResistance20Pct": -6.335,
+    "distanceFromHigh50Pct": -11
   },
   "technical": {
-    "score": 64,
+    "score": 84,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 75.7,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 50.57 > 45.222 > 48.227"
+    ],
+    "adaptive": {
+      "proximityPct": 83.1,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 9.3,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 9.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 50.57 > 45.222 > 48.227"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 50.267,
+      "entryHigh": 51.006,
+      "stopLoss": 47.851,
+      "target1": 55.649,
+      "target2": 57.877,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-11",
-    "lastSession": "2026-11-29",
-    "averageConfidence": 73.8,
+    "firstSession": "2026-06-17",
+    "lastSession": "2026-12-03",
+    "averageConfidence": 73.45,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-11",
-      "2026-06-15",
-      "2026-06-16",
       "2026-06-17",
       "2026-06-18",
       "2026-06-22",
@@ -170,12 +191,12 @@
       "2026-11-19",
       "2026-11-23",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      42.56,
-      43.14,
-      42.97,
       42.8,
       42.8,
       44.34,
@@ -272,12 +293,12 @@
       43.33,
       41.78,
       44.71,
-      44.33
+      44.33,
+      50,
+      51.79,
+      50.17
     ],
     "high": [
-      42.65,
-      43.97,
-      43.4,
       42.8,
       42.8,
       44.34,
@@ -374,12 +395,12 @@
       43.44,
       42.85,
       45.01,
-      44.96
+      44.96,
+      53.99,
+      52,
+      54.9
     ],
     "low": [
-      40.15,
-      42.3,
-      42.01,
       42.8,
       42.8,
       44.34,
@@ -476,12 +497,12 @@
       42.2,
       41.45,
       44.1,
-      44.25
+      44.25,
+      48.82,
+      50.03,
+      50
     ],
     "close": [
-      40.41,
-      42.97,
-      42.8,
       42.8,
       42.8,
       44.34,
@@ -578,12 +599,12 @@
       42.66,
       42.18,
       44.33,
-      44.34
+      44.34,
+      51.79,
+      50.17,
+      50.57
     ],
     "volume": [
-      282208,
-      251178,
-      130834,
       0,
       0,
       0,
@@ -680,7 +701,10 @@
       42087,
       63476,
       16783,
-      16030
+      16030,
+      905438,
+      116693,
+      549083
     ],
     "sma20": [
       0,
@@ -702,9 +726,6 @@
       0,
       0,
       0,
-      44.617,
-      44.982,
-      45.227,
       45.513,
       45.837,
       46.16,
@@ -782,7 +803,10 @@
       43.921,
       43.676,
       43.542,
-      43.602
+      43.602,
+      44.285,
+      44.838,
+      45.222
     ],
     "sma50": [
       0,
@@ -834,9 +858,6 @@
       0,
       0,
       0,
-      52.27,
-      52.582,
-      52.813,
       53.057,
       53.296,
       53.524,
@@ -884,7 +905,10 @@
       49.201,
       48.972,
       48.731,
-      48.486
+      48.486,
+      48.402,
+      48.316,
+      48.227
     ]
   }
 }

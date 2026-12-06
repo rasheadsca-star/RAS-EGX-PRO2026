@@ -1,69 +1,94 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.243Z",
+  "generatedAt": "2026-12-06T22:21:31.140Z",
   "ticker": "EFIH",
   "companyNameAr": "إي فاينانس",
   "companyNameEn": "e-finance for Digital and Financial Investments S.A.E.",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 24.61,
-    "high": 25.2,
-    "low": 24.6,
-    "close": 24.6,
-    "volume": 529026
+    "date": "2026-12-03",
+    "open": 23.9,
+    "high": 24.13,
+    "low": 23.7,
+    "close": 24,
+    "volume": 1316300
   },
   "indicators": {
-    "close": 24.6,
-    "change1Pct": -0.041,
-    "return5Pct": -1.205,
-    "return20Pct": 17.143,
-    "return50Pct": 7.424,
-    "sma5": 24.93,
-    "sma20": 23.752,
-    "sma50": 23.651,
-    "ema9": 24.687,
-    "ema21": 24.212,
-    "rsi14": 70,
-    "macd": 0.454,
-    "macdSignal": 0.358,
-    "atr14": 0.888,
-    "atrPct": 3.609,
-    "averageVolume20": 2378857.05,
-    "volumeRatio20": 0.222,
-    "averageTurnover20Egp": 55744200.278,
-    "volatility20Pct": 2.278,
-    "support20": 20.3,
+    "close": 24,
+    "change1Pct": 0.418,
+    "return5Pct": -5.993,
+    "return20Pct": 8.992,
+    "return50Pct": 2.128,
+    "sma5": 24.324,
+    "sma20": 24.207,
+    "sma50": 23.71,
+    "ema9": 24.401,
+    "ema21": 24.189,
+    "rsi14": 56.41,
+    "macd": 0.276,
+    "macdSignal": 0.346,
+    "atr14": 0.828,
+    "atrPct": 3.449,
+    "averageVolume20": 2308929,
+    "volumeRatio20": 0.57,
+    "averageTurnover20Egp": 55459327.856,
+    "volatility20Pct": 1.819,
+    "support20": 21.4,
     "resistance20": 26.18,
     "high50": 26.18,
     "low50": 20.2,
-    "distanceFromSupport20Pct": 21.182,
-    "relativeToResistance20Pct": -6.035,
-    "distanceFromHigh50Pct": -6.035
+    "distanceFromSupport20Pct": 12.15,
+    "relativeToResistance20Pct": -8.327,
+    "distanceFromHigh50Pct": -8.327
   },
   "technical": {
-    "score": 98,
-    "trendCode": "BULLISH",
-    "trendLabelAr": "اتجاه صاعد"
+    "score": 66,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 89.8,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.57",
+      "سيولة كافية: 0.57"
+    ],
+    "adaptive": {
+      "proximityPct": 84.7,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 12,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "نشاط الحجم الحالي: 0.57",
+        "سيولة كافية: 0.57"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 23.883,
+      "entryHigh": 24.146,
+      "stopLoss": 22.7,
+      "target1": 26.382,
+      "target2": 27.434,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-05-26",
-    "lastSession": "2026-11-29",
+    "firstSession": "2026-06-01",
+    "lastSession": "2026-12-03",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,9 +96,6 @@
   },
   "chart": {
     "dates": [
-      "2026-05-26",
-      "2026-05-27",
-      "2026-05-28",
       "2026-06-01",
       "2026-06-02",
       "2026-06-04",
@@ -170,12 +192,12 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      22.5,
-      22.5,
-      22.5,
       22.5,
       22.25,
       22.04,
@@ -272,12 +294,12 @@
       24.91,
       25,
       25,
-      24.61
+      24.61,
+      24.8,
+      24.51,
+      23.9
     ],
     "high": [
-      22.5,
-      22.5,
-      22.5,
       22.78,
       22.49,
       22.34,
@@ -374,12 +396,12 @@
       25.2,
       26.18,
       25,
-      25.2
+      25.2,
+      25.09,
+      24.8,
+      24.13
     ],
     "low": [
-      22.5,
-      22.5,
-      22.5,
       21.98,
       21.99,
       21.88,
@@ -476,12 +498,12 @@
       23.99,
       24.8,
       24.48,
-      24.6
+      24.6,
+      24.03,
+      23.9,
+      23.7
     ],
     "close": [
-      22.5,
-      22.5,
-      22.5,
       22.25,
       22.49,
       22.25,
@@ -578,12 +600,12 @@
       25,
       25.53,
       24.61,
-      24.6
+      24.6,
+      24.51,
+      23.9,
+      24
     ],
     "volume": [
-      0,
-      0,
-      0,
       3210161,
       3122756,
       1694903,
@@ -680,7 +702,10 @@
       1321742,
       3628596,
       1465117,
-      529026
+      529026,
+      2834241,
+      3159670,
+      1316300
     ],
     "sma20": [
       0,
@@ -702,9 +727,6 @@
       0,
       0,
       0,
-      21.409,
-      21.399,
-      21.384,
       21.374,
       21.384,
       21.371,
@@ -782,7 +804,10 @@
       23.418,
       23.537,
       23.572,
-      23.752
+      23.752,
+      23.94,
+      24.108,
+      24.207
     ],
     "sma50": [
       0,
@@ -834,9 +859,6 @@
       0,
       0,
       0,
-      22.605,
-      22.614,
-      22.624,
       22.644,
       22.672,
       22.702,
@@ -884,7 +906,10 @@
       23.561,
       23.591,
       23.617,
-      23.651
+      23.651,
+      23.681,
+      23.7,
+      23.71
     ]
   }
 }

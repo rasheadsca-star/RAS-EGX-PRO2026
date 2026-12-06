@@ -1,69 +1,92 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.190Z",
+  "generatedAt": "2026-12-06T22:21:31.081Z",
   "ticker": "AIFI",
   "companyNameAr": "",
   "companyNameEn": "50], 1 Atlas For Investment and Food Industries",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 2.5,
-    "high": 2.79,
-    "low": 2.5,
-    "close": 2.61,
-    "volume": 38525651
+    "date": "2026-12-03",
+    "open": 2.61,
+    "high": 2.66,
+    "low": 2.6,
+    "close": 2.65,
+    "volume": 10592416
   },
   "indicators": {
-    "close": 2.61,
-    "change1Pct": 4.4,
-    "return5Pct": 2.756,
-    "return20Pct": 43.407,
-    "return50Pct": 4.4,
-    "sma5": 2.492,
-    "sma20": 2.257,
-    "sma50": 2.239,
-    "ema9": 2.463,
-    "ema21": 2.337,
-    "rsi14": 81.522,
-    "macd": 0.113,
-    "macdSignal": 0.077,
-    "atr14": 0.13,
-    "atrPct": 4.981,
-    "averageVolume20": 13644894.45,
-    "volumeRatio20": 2.823,
-    "averageTurnover20Egp": 32449369.848,
-    "volatility20Pct": 3.512,
-    "support20": 1.8,
-    "resistance20": 2.62,
+    "close": 2.65,
+    "change1Pct": 1.533,
+    "return5Pct": 6,
+    "return20Pct": 29.268,
+    "return50Pct": 6,
+    "sma5": 2.608,
+    "sma20": 2.394,
+    "sma50": 2.25,
+    "ema9": 2.552,
+    "ema21": 2.423,
+    "rsi14": 76.25,
+    "macd": 0.126,
+    "macdSignal": 0.104,
+    "atr14": 0.116,
+    "atrPct": 4.367,
+    "averageVolume20": 15752307.45,
+    "volumeRatio20": 0.672,
+    "averageTurnover20Egp": 38824809.416,
+    "volatility20Pct": 3.009,
+    "support20": 1.9,
+    "resistance20": 2.79,
     "high50": 2.79,
     "low50": 1.61,
-    "distanceFromSupport20Pct": 45,
-    "relativeToResistance20Pct": -0.382,
-    "distanceFromHigh50Pct": -6.452
+    "distanceFromSupport20Pct": 39.474,
+    "relativeToResistance20Pct": -5.018,
+    "distanceFromHigh50Pct": -5.018
   },
   "technical": {
-    "score": 90,
+    "score": 92,
     "trendCode": "BULLISH",
     "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 87.9,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "دعم الحجم: 0.67"
+    ],
+    "adaptive": {
+      "proximityPct": 87.5,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "دعم الحجم: 0.67"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 2.635,
+      "entryHigh": 2.669,
+      "stopLoss": 2.506,
+      "target1": 2.914,
+      "target2": 3.031,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-25",
-    "lastSession": "2026-11-29",
+    "firstSession": "2026-07-01",
+    "lastSession": "2026-12-03",
     "averageConfidence": 73.5,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,10 +94,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-25",
-      "2026-06-28",
-      "2026-06-29",
-      "2026-06-30",
       "2026-07-01",
       "2026-07-05",
       "2026-07-06",
@@ -170,13 +189,13 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      2,
-      2.03,
-      1.99,
-      1.98,
       2.05,
       2.02,
       2.01,
@@ -272,13 +291,13 @@
       2.45,
       2.46,
       2.44,
-      2.5
+      2.5,
+      2.61,
+      2.57,
+      2.6,
+      2.61
     ],
     "high": [
-      2.04,
-      2.06,
-      2.01,
-      2.06,
       2.05,
       2.04,
       2.1,
@@ -374,13 +393,13 @@
       2.57,
       2.51,
       2.53,
-      2.79
+      2.79,
+      2.66,
+      2.63,
+      2.65,
+      2.66
     ],
     "low": [
-      1.86,
-      1.98,
-      1.96,
-      1.98,
       2.01,
       2,
       2,
@@ -476,13 +495,13 @@
       2.45,
       2.44,
       2.43,
-      2.5
+      2.5,
+      2.56,
+      2.53,
+      2.59,
+      2.6
     ],
     "close": [
-      2.03,
-      1.99,
-      1.98,
-      2.05,
       2.02,
       2.01,
       2.1,
@@ -578,13 +597,13 @@
       2.46,
       2.44,
       2.5,
-      2.61
+      2.61,
+      2.57,
+      2.6,
+      2.61,
+      2.65
     ],
     "volume": [
-      6708341,
-      7295427,
-      3744323,
-      9117036,
       4466949,
       4527445,
       21887074,
@@ -680,7 +699,11 @@
       12146640,
       3872761,
       6860505,
-      38525651
+      38525651,
+      26492883,
+      15887989,
+      16724773,
+      10592416
     ],
     "sma20": [
       0,
@@ -702,10 +725,6 @@
       0,
       0,
       0,
-      2.103,
-      2.112,
-      2.122,
-      2.131,
       2.137,
       2.144,
       2.154,
@@ -782,7 +801,11 @@
       2.167,
       2.191,
       2.218,
-      2.257
+      2.257,
+      2.291,
+      2.327,
+      2.364,
+      2.394
     ],
     "sma50": [
       0,
@@ -834,10 +857,6 @@
       0,
       0,
       0,
-      2.211,
-      2.219,
-      2.228,
-      2.238,
       2.247,
       2.255,
       2.263,
@@ -884,7 +903,11 @@
       2.239,
       2.237,
       2.237,
-      2.239
+      2.239,
+      2.242,
+      2.245,
+      2.247,
+      2.25
     ]
   }
 }

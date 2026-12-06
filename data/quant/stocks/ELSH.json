@@ -1,80 +1,100 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.252Z",
+  "generatedAt": "2026-12-06T22:21:31.151Z",
   "ticker": "ELSH",
   "companyNameAr": "الشمس للإسكان والتعمير",
   "companyNameEn": "Al Shams Housing and Urbanization",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-26",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-26",
-    "open": 10.44,
-    "high": 10.55,
-    "low": 10.31,
-    "close": 10.37,
-    "volume": 1919845
+    "date": "2026-12-03",
+    "open": 11.07,
+    "high": 11.14,
+    "low": 10.82,
+    "close": 10.99,
+    "volume": 1912013
   },
   "indicators": {
-    "close": 10.37,
-    "change1Pct": -0.67,
-    "return5Pct": -7.328,
-    "return20Pct": -0.955,
-    "return50Pct": -23.128,
-    "sma5": 10.678,
-    "sma20": 10.485,
-    "sma50": 11.567,
-    "ema9": 10.739,
-    "ema21": 10.84,
-    "rsi14": 52.67,
-    "macd": -0.173,
-    "macdSignal": -0.218,
-    "atr14": 0.558,
-    "atrPct": 5.38,
-    "averageVolume20": 1460829.85,
-    "volumeRatio20": 1.314,
-    "averageTurnover20Egp": 15477583.258,
-    "volatility20Pct": 5.369,
-    "support20": 8.57,
+    "close": 10.99,
+    "change1Pct": -0.723,
+    "return5Pct": 5.268,
+    "return20Pct": 25.457,
+    "return50Pct": -18.653,
+    "sma5": 10.97,
+    "sma20": 10.796,
+    "sma50": 11.367,
+    "ema9": 10.95,
+    "ema21": 10.926,
+    "rsi14": 42.349,
+    "macd": -0.052,
+    "macdSignal": -0.133,
+    "atr14": 0.463,
+    "atrPct": 4.212,
+    "averageVolume20": 1440867.4,
+    "volumeRatio20": 1.327,
+    "averageTurnover20Egp": 15680563.412,
+    "volatility20Pct": 4.402,
+    "support20": 9.4,
     "resistance20": 11.8,
-    "high50": 14.15,
+    "high50": 13.67,
     "low50": 8.57,
-    "distanceFromSupport20Pct": 21.004,
-    "relativeToResistance20Pct": -12.119,
-    "distanceFromHigh50Pct": -26.714
+    "distanceFromSupport20Pct": 16.915,
+    "relativeToResistance20Pct": -6.864,
+    "distanceFromHigh50Pct": -19.605
   },
   "technical": {
-    "score": 40,
-    "trendCode": "BEARISH",
-    "trendLabelAr": "اتجاه هابط"
+    "score": 78,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 66.9,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 10.99 > 10.796 > 11.367"
+    ],
+    "adaptive": {
+      "proximityPct": 80,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 18.1,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 18.1 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 10.99 > 10.796 > 11.367"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 10.924,
+      "entryHigh": 11.075,
+      "stopLoss": 10.394,
+      "target1": 12.088,
+      "target2": 12.572,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-15",
-    "lastSession": "2026-11-26",
-    "averageConfidence": 73.5,
+    "firstSession": "2026-06-21",
+    "lastSession": "2026-12-03",
+    "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-15",
-      "2026-06-16",
-      "2026-06-17",
-      "2026-06-18",
       "2026-06-21",
       "2026-06-22",
       "2026-06-23",
@@ -170,13 +190,13 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-25",
-      "2026-11-26"
+      "2026-11-26",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      13.25,
-      12.96,
-      13.66,
-      13.66,
       13.06,
       12.86,
       12.27,
@@ -272,13 +292,13 @@
       10.97,
       10.9,
       10.47,
-      10.44
+      10.44,
+      10.65,
+      11.22,
+      11.2,
+      11.07
     ],
     "high": [
-      13.67,
-      13.99,
-      13.66,
-      13.66,
       13.49,
       12.86,
       12.69,
@@ -374,13 +394,13 @@
       11.11,
       11.08,
       10.7,
-      10.55
+      10.55,
+      11.33,
+      11.38,
+      11.4,
+      11.14
     ],
     "low": [
-      12.6,
-      12.85,
-      13.66,
-      13.66,
       12.71,
       12.86,
       11.99,
@@ -476,13 +496,13 @@
       10.71,
       10.66,
       10.33,
-      10.31
+      10.31,
+      10.61,
+      10.96,
+      11.02,
+      10.82
     ],
     "close": [
-      12.96,
-      13.66,
-      13.66,
-      13.66,
       12.86,
       12.86,
       12.09,
@@ -578,13 +598,13 @@
       10.9,
       10.71,
       10.44,
-      10.37
+      10.37,
+      11.22,
+      11.2,
+      11.07,
+      10.99
     ],
     "volume": [
-      8520315,
-      18277477,
-      0,
-      0,
       6185715,
       0,
       4093052,
@@ -680,7 +700,11 @@
       368729,
       2070558,
       393882,
-      1919845
+      1919845,
+      1348909,
+      2037302,
+      527083,
+      1912013
     ],
     "sma20": [
       0,
@@ -702,10 +726,6 @@
       0,
       0,
       0,
-      13.132,
-      13.189,
-      13.261,
-      13.329,
       13.392,
       13.486,
       13.559,
@@ -782,7 +802,11 @@
       10.538,
       10.527,
       10.49,
-      10.485
+      10.485,
+      10.516,
+      10.566,
+      10.684,
+      10.796
     ],
     "sma50": [
       0,
@@ -834,10 +858,6 @@
       0,
       0,
       0,
-      13.569,
-      13.581,
-      13.581,
-      13.583,
       13.58,
       13.594,
       13.602,
@@ -884,7 +904,11 @@
       11.744,
       11.689,
       11.629,
-      11.567
+      11.567,
+      11.52,
+      11.47,
+      11.417,
+      11.367
     ]
   }
 }

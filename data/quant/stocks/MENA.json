@@ -1,69 +1,95 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.291Z",
+  "generatedAt": "2026-12-06T22:21:31.198Z",
   "ticker": "MENA",
   "companyNameAr": "مينا للاستثمار السياحي والعقاري",
   "companyNameEn": "Mena for Touristic & Real Estate Investment",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 6.65,
-    "high": 6.84,
-    "low": 6.65,
-    "close": 6.71,
-    "volume": 584037
+    "date": "2026-12-03",
+    "open": 6.7,
+    "high": 6.8,
+    "low": 6.6,
+    "close": 6.65,
+    "volume": 164241
   },
   "indicators": {
-    "close": 6.71,
-    "change1Pct": 0.902,
-    "return5Pct": -6.285,
-    "return20Pct": 12.963,
-    "return50Pct": -3.035,
-    "sma5": 6.602,
-    "sma20": 6.144,
-    "sma50": 6.318,
-    "ema9": 6.526,
-    "ema21": 6.334,
-    "rsi14": 66.465,
-    "macd": 0.14,
-    "macdSignal": 0.047,
-    "atr14": 0.564,
-    "atrPct": 8.399,
-    "averageVolume20": 1378076.75,
-    "volumeRatio20": 0.424,
-    "averageTurnover20Egp": 8663765.51,
-    "volatility20Pct": 4.475,
-    "support20": 5.45,
+    "close": 6.65,
+    "change1Pct": -0.746,
+    "return5Pct": 0,
+    "return20Pct": 16.667,
+    "return50Pct": -0.746,
+    "sma5": 6.702,
+    "sma20": 6.329,
+    "sma50": 6.313,
+    "ema9": 6.626,
+    "ema21": 6.449,
+    "rsi14": 61.981,
+    "macd": 0.157,
+    "macdSignal": 0.112,
+    "atr14": 0.553,
+    "atrPct": 8.314,
+    "averageVolume20": 1394168.1,
+    "volumeRatio20": 0.118,
+    "averageTurnover20Egp": 8918887.491,
+    "volatility20Pct": 4.229,
+    "support20": 5.5,
     "resistance20": 7.9,
     "high50": 7.9,
     "low50": 5.45,
-    "distanceFromSupport20Pct": 23.119,
-    "relativeToResistance20Pct": -15.063,
-    "distanceFromHigh50Pct": -15.063
+    "distanceFromSupport20Pct": 20.909,
+    "relativeToResistance20Pct": -15.823,
+    "distanceFromHigh50Pct": -15.823
   },
   "technical": {
-    "score": 78,
-    "trendCode": "NEUTRAL",
-    "trendLabelAr": "محايد / متذبذب"
+    "score": 98,
+    "trendCode": "BULLISH",
+    "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 84.3,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.12",
+      "دعم الحجم: 0.12"
+    ],
+    "adaptive": {
+      "proximityPct": 82,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0.7,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 0.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.12",
+        "دعم الحجم: 0.12"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 6.61,
+      "entryHigh": 6.71,
+      "stopLoss": 6.294,
+      "target1": 7.319,
+      "target2": 7.612,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-21",
-    "lastSession": "2026-11-29",
+    "firstSession": "2026-06-28",
+    "lastSession": "2026-12-03",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,10 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-21",
-      "2026-06-22",
-      "2026-06-23",
-      "2026-06-25",
       "2026-06-28",
       "2026-06-30",
       "2026-07-01",
@@ -170,13 +192,13 @@
       "2026-11-24",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      6.87,
-      6.8,
-      6.71,
-      6.71,
       6.69,
       6.82,
       6.83,
@@ -272,13 +294,13 @@
       6.73,
       6.65,
       6.56,
-      6.65
+      6.65,
+      6.71,
+      6.68,
+      6.77,
+      6.7
     ],
     "high": [
-      7.01,
-      6.8,
-      6.88,
-      6.84,
       6.78,
       6.94,
       7.03,
@@ -374,13 +396,13 @@
       6.99,
       6.83,
       7.13,
-      6.84
+      6.84,
+      6.8,
+      6.93,
+      7.07,
+      6.8
     ],
     "low": [
-      6.77,
-      6.8,
-      6.66,
-      6.66,
       6.59,
       6.72,
       6.74,
@@ -476,13 +498,13 @@
       6.6,
       6.56,
       6.44,
-      6.65
+      6.65,
+      6.66,
+      6.52,
+      6.66,
+      6.6
     ],
     "close": [
-      6.8,
-      6.8,
-      6.67,
-      6.69,
       6.6,
       6.83,
       6.89,
@@ -578,13 +600,13 @@
       6.65,
       6.56,
       6.65,
-      6.71
+      6.71,
+      6.68,
+      6.77,
+      6.7,
+      6.65
     ],
     "volume": [
-      742585,
-      0,
-      383262,
-      123581,
       293971,
       382510,
       1007732,
@@ -680,7 +702,11 @@
       1359804,
       291485,
       2552406,
-      584037
+      584037,
+      692580,
+      1393908,
+      893532,
+      164241
     ],
     "sma20": [
       0,
@@ -702,10 +728,6 @@
       0,
       0,
       0,
-      6.973,
-      6.983,
-      6.992,
-      7.015,
       7.037,
       7.057,
       7.061,
@@ -782,7 +804,11 @@
       6.041,
       6.072,
       6.106,
-      6.144
+      6.144,
+      6.181,
+      6.237,
+      6.281,
+      6.329
     ],
     "sma50": [
       0,
@@ -834,10 +860,6 @@
       0,
       0,
       0,
-      6.985,
-      6.987,
-      6.985,
-      6.987,
       6.987,
       6.989,
       6.985,
@@ -884,7 +906,11 @@
       6.334,
       6.329,
       6.322,
-      6.318
+      6.318,
+      6.313,
+      6.314,
+      6.314,
+      6.313
     ]
   }
 }

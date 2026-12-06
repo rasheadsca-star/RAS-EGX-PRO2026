@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-03T17:15:14.324Z",
+  "generatedAt": "2026-12-06T22:21:31.241Z",
   "ticker": "RAYA",
   "companyNameAr": "راية القابضة",
   "companyNameEn": "Raya Holding Company for Financial Investments",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-11-29",
+  "sessionId": "2026-12-03",
   "latest": {
-    "date": "2026-11-29",
-    "open": 6.06,
-    "high": 6.2,
-    "low": 5.8,
-    "close": 6.2,
-    "volume": 5821746
+    "date": "2026-12-03",
+    "open": 6.53,
+    "high": 6.74,
+    "low": 6.5,
+    "close": 6.6,
+    "volume": 6310458
   },
   "indicators": {
-    "close": 6.2,
-    "change1Pct": 2.31,
-    "return5Pct": 4.907,
-    "return20Pct": 6.346,
-    "return50Pct": -17.333,
-    "sma5": 5.912,
-    "sma20": 5.704,
-    "sma50": 6.279,
-    "ema9": 5.91,
-    "ema21": 5.883,
-    "rsi14": 63.121,
-    "macd": -0.05,
-    "macdSignal": -0.147,
-    "atr14": 0.358,
-    "atrPct": 5.772,
-    "averageVolume20": 4187319.85,
-    "volumeRatio20": 1.39,
-    "averageTurnover20Egp": 23959551.819,
-    "volatility20Pct": 4.402,
+    "close": 6.6,
+    "change1Pct": 1.072,
+    "return5Pct": 14.583,
+    "return20Pct": 17.438,
+    "return50Pct": -8.84,
+    "sma5": 6.422,
+    "sma20": 5.829,
+    "sma50": 6.234,
+    "ema9": 6.251,
+    "ema21": 6.065,
+    "rsi14": 72.638,
+    "macd": 0.098,
+    "macdSignal": -0.043,
+    "atr14": 0.366,
+    "atrPct": 5.552,
+    "averageVolume20": 5496186.4,
+    "volumeRatio20": 1.148,
+    "averageTurnover20Egp": 32924547.74,
+    "volatility20Pct": 4.671,
     "support20": 5.02,
-    "resistance20": 6.33,
-    "high50": 7.73,
+    "resistance20": 6.75,
+    "high50": 7.32,
     "low50": 5.02,
-    "distanceFromSupport20Pct": 23.506,
-    "relativeToResistance20Pct": -2.054,
-    "distanceFromHigh50Pct": -19.793
+    "distanceFromSupport20Pct": 31.474,
+    "relativeToResistance20Pct": -2.222,
+    "distanceFromHigh50Pct": -9.836
   },
   "technical": {
-    "score": 84,
+    "score": 72,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 67,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 6.6 > 5.829 > 6.234"
+    ],
+    "adaptive": {
+      "proximityPct": 79.9,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 14.9,
+      "minimumRequiredScore": 85,
+      "scoreGap": 18,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 18 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 6.6 > 5.829 > 6.234"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 6.56,
+      "entryHigh": 6.652,
+      "stopLoss": 6.243,
+      "target1": 7.26,
+      "target2": 7.551,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-17",
-    "lastSession": "2026-11-29",
+    "firstSession": "2026-06-22",
+    "lastSession": "2026-12-03",
     "averageConfidence": 72.4,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,9 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-17",
-      "2026-06-18",
-      "2026-06-21",
       "2026-06-22",
       "2026-06-23",
       "2026-06-24",
@@ -170,12 +191,12 @@
       "2026-11-23",
       "2026-11-25",
       "2026-11-26",
-      "2026-11-29"
+      "2026-11-29",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03"
     ],
     "open": [
-      7.01,
-      7.01,
-      7.3,
       7.43,
       7.48,
       7.1,
@@ -272,12 +293,12 @@
       5.67,
       6.01,
       5.76,
-      6.06
+      6.06,
+      6.48,
+      6.72,
+      6.53
     ],
     "high": [
-      7.01,
-      7.01,
-      7.67,
       7.43,
       7.48,
       7.48,
@@ -374,12 +395,12 @@
       5.83,
       6.15,
       6.06,
-      6.2
+      6.2,
+      6.75,
+      6.72,
+      6.74
     ],
     "low": [
-      7.01,
-      7.01,
-      7.3,
       7.43,
       6.99,
       7.03,
@@ -476,12 +497,12 @@
       5.67,
       5.7,
       5.6,
-      5.8
+      5.8,
+      6.26,
+      6.47,
+      6.5
     ],
     "close": [
-      7.01,
-      7.01,
-      7.43,
       7.43,
       7.1,
       7.4,
@@ -578,12 +599,12 @@
       5.81,
       5.76,
       6.06,
-      6.2
+      6.2,
+      6.72,
+      6.53,
+      6.6
     ],
     "volume": [
-      0,
-      0,
-      17008440,
       0,
       10677259,
       16459553,
@@ -680,7 +701,10 @@
       2847956,
       7741821,
       7344924,
-      5821746
+      5821746,
+      18582166,
+      6984534,
+      6310458
     ],
     "sma20": [
       0,
@@ -702,9 +726,6 @@
       0,
       0,
       0,
-      7.57,
-      7.606,
-      7.635,
       7.639,
       7.638,
       7.659,
@@ -782,7 +803,10 @@
       5.678,
       5.667,
       5.685,
-      5.704
+      5.704,
+      5.746,
+      5.78,
+      5.829
     ],
     "sma50": [
       0,
@@ -834,9 +858,6 @@
       0,
       0,
       0,
-      7.428,
-      7.438,
-      7.445,
       7.441,
       7.435,
       7.437,
@@ -884,7 +905,10 @@
       6.356,
       6.327,
       6.305,
-      6.279
+      6.279,
+      6.263,
+      6.247,
+      6.234
     ]
   }
 }
