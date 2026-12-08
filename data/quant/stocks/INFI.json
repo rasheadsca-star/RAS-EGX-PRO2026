@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-06T22:21:31.181Z",
+  "generatedAt": "2026-12-08T04:20:02.326Z",
   "ticker": "INFI",
   "companyNameAr": "الإسماعيلية الوطنية للصناعات الغذائية",
   "companyNameEn": "Ismailia National Co. for Food Industries",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-03",
+  "sessionId": "2026-12-06",
   "latest": {
-    "date": "2026-12-03",
-    "open": 132.48,
-    "high": 135.8,
-    "low": 130.55,
-    "close": 131.2,
-    "volume": 171921
+    "date": "2026-12-06",
+    "open": 131.2,
+    "high": 142,
+    "low": 131,
+    "close": 135.74,
+    "volume": 438658
   },
   "indicators": {
-    "close": 131.2,
-    "change1Pct": -0.966,
-    "return5Pct": -9.342,
-    "return20Pct": 18.017,
-    "return50Pct": -9.342,
-    "sma5": 136.338,
-    "sma20": 140.986,
-    "sma50": 132.011,
-    "ema9": 139.399,
-    "ema21": 138.835,
-    "rsi14": 34.886,
-    "macd": 2.197,
-    "macdSignal": 4.639,
-    "atr14": 11.226,
-    "atrPct": 8.556,
-    "averageVolume20": 476614.6,
-    "volumeRatio20": 0.361,
-    "averageTurnover20Egp": 71291960.809,
-    "volatility20Pct": 5.119,
-    "support20": 110.3,
+    "close": 135.74,
+    "change1Pct": 3.46,
+    "return5Pct": -6.023,
+    "return20Pct": 18.706,
+    "return50Pct": -7.528,
+    "sma5": 134.598,
+    "sma20": 142.055,
+    "sma50": 131.79,
+    "ema9": 138.667,
+    "ema21": 138.554,
+    "rsi14": 40.227,
+    "macd": 1.691,
+    "macdSignal": 4.05,
+    "atr14": 11.169,
+    "atrPct": 8.228,
+    "averageVolume20": 493743.75,
+    "volumeRatio20": 0.888,
+    "averageTurnover20Egp": 73719823.961,
+    "volatility20Pct": 5.132,
+    "support20": 115.05,
     "resistance20": 178.25,
     "high50": 178.25,
     "low50": 93.44,
-    "distanceFromSupport20Pct": 18.948,
-    "relativeToResistance20Pct": -26.396,
-    "distanceFromHigh50Pct": -26.396
+    "distanceFromSupport20Pct": 17.983,
+    "relativeToResistance20Pct": -23.849,
+    "distanceFromHigh50Pct": -23.849
   },
   "technical": {
     "score": 60,
@@ -49,21 +49,45 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 76.1,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "الاقتراب من متوسط 20: -4.45"
+    ],
+    "adaptive": {
+      "proximityPct": 83.5,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 12.1,
+      "minimumRequiredScore": 85,
+      "scoreGap": 8.9,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 8.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "الاقتراب من متوسط 20: -4.45"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 134.926,
+      "entryHigh": 136.962,
+      "stopLoss": 128.467,
+      "target1": 149.402,
+      "target2": 155.384,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-02",
-    "lastSession": "2026-12-03",
+    "firstSession": "2026-06-03",
+    "lastSession": "2026-12-06",
     "averageConfidence": 72.4,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-02",
       "2026-06-03",
       "2026-06-04",
       "2026-06-07",
@@ -170,10 +193,10 @@
       "2026-11-30",
       "2026-12-01",
       "2026-12-02",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-06"
     ],
     "open": [
-      104.38,
       104.05,
       103.73,
       102.46,
@@ -272,10 +295,10 @@
       144.44,
       136.57,
       137,
-      132.48
+      132.48,
+      131.2
     ],
     "high": [
-      105.75,
       104.99,
       104.36,
       103.49,
@@ -374,10 +397,10 @@
       146.49,
       144.2,
       139,
-      135.8
+      135.8,
+      142
     ],
     "low": [
-      103,
       103.01,
       102.32,
       99.51,
@@ -476,10 +499,10 @@
       124,
       135.01,
       131.2,
-      130.55
+      130.55,
+      131
     ],
     "close": [
-      104.05,
       103.73,
       102.46,
       100.34,
@@ -578,10 +601,10 @@
       136.57,
       137,
       132.48,
-      131.2
+      131.2,
+      135.74
     ],
     "volume": [
-      40227,
       38524,
       63269,
       79512,
@@ -680,7 +703,8 @@
       383750,
       285539,
       171893,
-      171921
+      171921,
+      438658
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      96.958,
       96.555,
       96.104,
       95.883,
@@ -782,7 +805,8 @@
       137.864,
       139.019,
       139.984,
-      140.986
+      140.986,
+      142.055
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      117.285,
       118.14,
       118.995,
       119.844,
@@ -884,7 +907,8 @@
       132.758,
       132.572,
       132.281,
-      132.011
+      132.011,
+      131.79
     ]
   }
 }

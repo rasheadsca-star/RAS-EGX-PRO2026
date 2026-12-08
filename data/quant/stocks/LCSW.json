@@ -1,92 +1,97 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-06T22:21:31.190Z",
+  "generatedAt": "2026-12-08T04:20:02.338Z",
   "ticker": "LCSW",
   "companyNameAr": "ليسيكو مصر",
   "companyNameEn": "Lecico Egypt",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-03",
+  "sessionId": "2026-12-06",
   "latest": {
-    "date": "2026-12-03",
-    "open": 39.49,
-    "high": 40,
-    "low": 38.02,
-    "close": 40,
-    "volume": 373780
+    "date": "2026-12-06",
+    "open": 40,
+    "high": 40.39,
+    "low": 39.18,
+    "close": 39.84,
+    "volume": 280634
   },
   "indicators": {
-    "close": 40,
-    "change1Pct": -1.623,
-    "return5Pct": -3.358,
-    "return20Pct": 12.139,
-    "return50Pct": 14.943,
-    "sma5": 41.924,
-    "sma20": 39.661,
-    "sma50": 35.882,
-    "ema9": 40.991,
-    "ema21": 39.573,
-    "rsi14": 54.773,
-    "macd": 1.673,
-    "macdSignal": 1.791,
-    "atr14": 1.956,
-    "atrPct": 4.891,
-    "averageVolume20": 566400.1,
-    "volumeRatio20": 0.66,
-    "averageTurnover20Egp": 22813667.974,
-    "volatility20Pct": 2.999,
-    "support20": 34,
+    "close": 39.84,
+    "change1Pct": -0.4,
+    "return5Pct": -8.076,
+    "return20Pct": 12.861,
+    "return50Pct": 20.727,
+    "sma5": 41.224,
+    "sma20": 39.888,
+    "sma50": 36.018,
+    "ema9": 40.761,
+    "ema21": 39.597,
+    "rsi14": 51.732,
+    "macd": 1.482,
+    "macdSignal": 1.729,
+    "atr14": 1.941,
+    "atrPct": 4.871,
+    "averageVolume20": 550716.75,
+    "volumeRatio20": 0.51,
+    "averageTurnover20Egp": 22323749.667,
+    "volatility20Pct": 2.985,
+    "support20": 34.51,
     "resistance20": 44.38,
     "high50": 44.38,
     "low50": 28.86,
-    "distanceFromSupport20Pct": 17.647,
-    "relativeToResistance20Pct": -9.869,
-    "distanceFromHigh50Pct": -9.869
+    "distanceFromSupport20Pct": 15.445,
+    "relativeToResistance20Pct": -10.23,
+    "distanceFromHigh50Pct": -10.23
   },
   "technical": {
-    "score": 86,
-    "trendCode": "BULLISH",
-    "trendLabelAr": "اتجاه صاعد"
+    "score": 66,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
     "source": "V13.5",
-    "status": "NEAR_TRIGGER",
-    "statusLabelAr": "قريب من اكتمال الإشارة",
-    "strategyId": "trend_follow",
-    "strategyLabelAr": "اتجاه قوي مع سيولة",
-    "recommendationScore": 88.7,
-    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 76.4,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
     "failedConditions": [
-      "دعم الحجم: 0.63"
+      "نشاط الحجم الحالي: 0.48",
+      "تحسن RSI: 54.5 → 53.8",
+      "سيولة كافية: 0.48"
     ],
     "adaptive": {
-      "proximityPct": 87.8,
+      "proximityPct": 76.3,
       "strategyHealthStatus": "RESEARCH_ONLY",
-      "strategyHealthScore": 14.9,
+      "strategyHealthScore": 12.1,
       "minimumRequiredScore": 85,
-      "scoreGap": 0,
-      "calibratedVariantId": "balanced",
+      "scoreGap": 8.6,
+      "calibratedVariantId": "wide",
       "riskScale": 0,
       "missingRequirementsAr": [
         "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-        "دعم الحجم: 0.63"
+        "تحتاج 8.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.48",
+        "تحسن RSI: 54.5 → 53.8",
+        "سيولة كافية: 0.48"
       ],
       "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
     },
     "plan": {
-      "entryLow": 39.769,
-      "entryHigh": 40.289,
-      "stopLoss": 37.827,
-      "target1": 43.992,
-      "target2": 45.753,
+      "entryLow": 39.615,
+      "entryHigh": 40.122,
+      "stopLoss": 37.675,
+      "target1": 43.815,
+      "target2": 45.569,
       "riskReward1": 1.8,
       "maximumHoldingSessions": 10
     }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-23",
-    "lastSession": "2026-12-03",
+    "firstSession": "2026-06-24",
+    "lastSession": "2026-12-06",
     "averageConfidence": 73.9,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -94,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-23",
       "2026-06-24",
       "2026-06-28",
       "2026-06-29",
@@ -193,10 +197,10 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-03"
+      "2026-12-03",
+      "2026-12-06"
     ],
     "open": [
-      27.59,
       27.8,
       29.72,
       27.15,
@@ -295,10 +299,10 @@
       43.34,
       43.96,
       41.66,
-      39.49
+      39.49,
+      40
     ],
     "high": [
-      28.3,
       28,
       31.1,
       27.9,
@@ -397,10 +401,10 @@
       44.38,
       44.19,
       41.93,
-      40
+      40,
+      40.39
     ],
     "low": [
-      27.54,
       27.03,
       27.15,
       27.01,
@@ -499,10 +503,10 @@
       43.31,
       40.67,
       39.5,
-      38.02
+      38.02,
+      39.18
     ],
     "close": [
-      27.8,
       27.33,
       27.15,
       27.9,
@@ -601,10 +605,10 @@
       43.96,
       41.66,
       40.66,
-      40
+      40,
+      39.84
     ],
     "volume": [
-      393211,
       331825,
       5717842,
       1713631,
@@ -703,7 +707,8 @@
       751476,
       1279001,
       708069,
-      373780
+      373780,
+      280634
     ],
     "sma20": [
       0,
@@ -725,7 +730,6 @@
       0,
       0,
       0,
-      30.789,
       31.209,
       31.616,
       31.996,
@@ -805,7 +809,8 @@
       38.939,
       39.235,
       39.445,
-      39.661
+      39.661,
+      39.888
     ],
     "sma50": [
       0,
@@ -857,7 +862,6 @@
       0,
       0,
       0,
-      33.12,
       33.224,
       33.344,
       33.471,
@@ -907,7 +911,8 @@
       35.519,
       35.652,
       35.778,
-      35.882
+      35.882,
+      36.018
     ]
   }
 }
