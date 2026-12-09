@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-08T04:20:02.214Z",
+  "generatedAt": "2026-12-09T01:16:56.215Z",
   "ticker": "ARCC",
   "companyNameAr": "العربية للأسمنت",
   "companyNameEn": "Arabian Cement Company S.A.E.",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-06",
+  "sessionId": "2026-12-07",
   "latest": {
-    "date": "2026-12-06",
-    "open": 67.09,
-    "high": 67.85,
-    "low": 66.8,
-    "close": 67.16,
-    "volume": 307308
+    "date": "2026-12-07",
+    "open": 67.16,
+    "high": 68.8,
+    "low": 66.96,
+    "close": 67.32,
+    "volume": 522721
   },
   "indicators": {
-    "close": 67.16,
-    "change1Pct": 0.104,
-    "return5Pct": 1.835,
-    "return20Pct": 3.149,
-    "return50Pct": -13.342,
-    "sma5": 67.052,
-    "sma20": 66.543,
-    "sma50": 68.743,
-    "ema9": 67.241,
-    "ema21": 67.234,
-    "rsi14": 63.758,
-    "macd": -0.107,
-    "macdSignal": -0.214,
-    "atr14": 2.356,
-    "atrPct": 3.508,
-    "averageVolume20": 339093.2,
-    "volumeRatio20": 0.906,
-    "averageTurnover20Egp": 22698883.824,
-    "volatility20Pct": 2.42,
-    "support20": 58.12,
+    "close": 67.32,
+    "change1Pct": 0.238,
+    "return5Pct": 2.031,
+    "return20Pct": 8.598,
+    "return50Pct": -12.115,
+    "sma5": 67.32,
+    "sma20": 66.809,
+    "sma50": 68.558,
+    "ema9": 67.257,
+    "ema21": 67.242,
+    "rsi14": 48.141,
+    "macd": -0.09,
+    "macdSignal": -0.188,
+    "atr14": 2.146,
+    "atrPct": 3.188,
+    "averageVolume20": 340560.3,
+    "volumeRatio20": 1.535,
+    "averageTurnover20Egp": 22929134.45,
+    "volatility20Pct": 2.134,
+    "support20": 61.05,
     "resistance20": 74.2,
     "high50": 78.76,
     "low50": 58.12,
-    "distanceFromSupport20Pct": 15.554,
-    "relativeToResistance20Pct": -9.488,
-    "distanceFromHigh50Pct": -14.728
+    "distanceFromSupport20Pct": 10.27,
+    "relativeToResistance20Pct": -9.272,
+    "distanceFromHigh50Pct": -14.525
   },
   "technical": {
-    "score": 78,
+    "score": 84,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 72,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "الاتجاه المتوسط صاعد: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 82.1,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 11.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 13,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 13 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "الاتجاه المتوسط صاعد: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 67.022,
+      "entryHigh": 67.693,
+      "stopLoss": 63.999,
+      "target1": 73.402,
+      "target2": 76.089,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-09",
-    "lastSession": "2026-12-06",
+    "firstSession": "2026-06-10",
+    "lastSession": "2026-12-07",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-09",
       "2026-06-10",
       "2026-06-16",
       "2026-06-17",
@@ -170,10 +193,10 @@
       "2026-11-30",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-07"
     ],
     "open": [
-      57.81,
       58,
       56.65,
       56.11,
@@ -272,10 +295,10 @@
       67.3,
       68.6,
       67.88,
-      67.09
+      67.09,
+      67.16
     ],
     "high": [
-      58.44,
       58,
       56.95,
       56.11,
@@ -374,10 +397,10 @@
       67.84,
       69.5,
       68.19,
-      67.85
+      67.85,
+      68.8
     ],
     "low": [
-      57.6,
       55.76,
       56,
       56.11,
@@ -476,10 +499,10 @@
       66.53,
       67.8,
       67.09,
-      66.8
+      66.8,
+      66.96
     ],
     "close": [
-      58,
       55.86,
       56.11,
       56.11,
@@ -578,10 +601,10 @@
       67.15,
       67.88,
       67.09,
-      67.16
+      67.16,
+      67.32
     ],
     "volume": [
-      319990,
       716823,
       440079,
       0,
@@ -680,7 +703,8 @@
       260728,
       402262,
       234277,
-      307308
+      307308,
+      522721
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      55.553,
       55.413,
       55.455,
       55.483,
@@ -782,7 +805,8 @@
       66.285,
       66.402,
       66.44,
-      66.543
+      66.543,
+      66.809
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      62.599,
       62.971,
       63.412,
       63.823,
@@ -884,7 +907,8 @@
       69.404,
       69.145,
       68.95,
-      68.743
+      68.743,
+      68.558
     ]
   }
 }
