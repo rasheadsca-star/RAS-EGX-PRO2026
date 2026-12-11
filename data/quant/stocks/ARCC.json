@@ -1,93 +1,95 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-10T05:40:18.039Z",
+  "generatedAt": "2026-12-11T07:35:42.714Z",
   "ticker": "ARCC",
   "companyNameAr": "العربية للأسمنت",
   "companyNameEn": "Arabian Cement Company S.A.E.",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-07",
+  "sessionId": "2026-12-08",
   "latest": {
-    "date": "2026-12-07",
-    "open": 67.16,
-    "high": 68.8,
-    "low": 66.96,
-    "close": 67.32,
-    "volume": 522721
+    "date": "2026-12-08",
+    "open": 67.32,
+    "high": 67.68,
+    "low": 65.53,
+    "close": 65.89,
+    "volume": 569520
   },
   "indicators": {
-    "close": 67.32,
-    "change1Pct": 0.238,
-    "return5Pct": 2.031,
-    "return20Pct": 8.598,
-    "return50Pct": -12.115,
-    "sma5": 67.32,
-    "sma20": 66.809,
-    "sma50": 68.558,
-    "ema9": 67.257,
-    "ema21": 67.242,
-    "rsi14": 48.141,
-    "macd": -0.09,
-    "macdSignal": -0.188,
-    "atr14": 2.146,
-    "atrPct": 3.188,
-    "averageVolume20": 340560.3,
-    "volumeRatio20": 1.535,
-    "averageTurnover20Egp": 22929134.45,
-    "volatility20Pct": 2.134,
+    "close": 65.89,
+    "change1Pct": -2.124,
+    "return5Pct": -1.876,
+    "return20Pct": 3.731,
+    "return50Pct": -15.461,
+    "sma5": 67.068,
+    "sma20": 66.928,
+    "sma50": 68.317,
+    "ema9": 66.983,
+    "ema21": 67.119,
+    "rsi14": 35.432,
+    "macd": -0.191,
+    "macdSignal": -0.189,
+    "atr14": 2.086,
+    "atrPct": 3.167,
+    "averageVolume20": 352464.9,
+    "volumeRatio20": 1.616,
+    "averageTurnover20Egp": 23752802.733,
+    "volatility20Pct": 2.15,
     "support20": 61.05,
     "resistance20": 74.2,
     "high50": 78.76,
     "low50": 58.12,
-    "distanceFromSupport20Pct": 10.27,
-    "relativeToResistance20Pct": -9.272,
-    "distanceFromHigh50Pct": -14.525
+    "distanceFromSupport20Pct": 7.928,
+    "relativeToResistance20Pct": -11.199,
+    "distanceFromHigh50Pct": -16.341
   },
   "technical": {
-    "score": 84,
-    "trendCode": "NEUTRAL",
-    "trendLabelAr": "محايد / متذبذب"
+    "score": 32,
+    "trendCode": "BEARISH",
+    "trendLabelAr": "اتجاه هابط"
   },
   "recommendation": {
     "source": "V13.5",
-    "status": "NEAR_TRIGGER",
-    "statusLabelAr": "قريب من اكتمال الإشارة",
-    "strategyId": "pullback",
-    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-    "recommendationScore": 72,
-    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 57.4,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
     "failedConditions": [
-      "الاتجاه المتوسط صاعد: لم يتحقق"
+      "ترتيب الاتجاه: 65.89 > 66.928 > 68.317",
+      "منطقة RSI: 45.1"
     ],
     "adaptive": {
-      "proximityPct": 82.1,
+      "proximityPct": 72.5,
       "strategyHealthStatus": "RESEARCH_ONLY",
-      "strategyHealthScore": 11.6,
+      "strategyHealthScore": 15.5,
       "minimumRequiredScore": 85,
-      "scoreGap": 13,
-      "calibratedVariantId": "wide",
+      "scoreGap": 27.6,
+      "calibratedVariantId": "balanced",
       "riskScale": 0,
       "missingRequirementsAr": [
         "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-        "تحتاج 13 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-        "الاتجاه المتوسط صاعد: لم يتحقق"
+        "تحتاج 27.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 65.89 > 66.928 > 68.317",
+        "منطقة RSI: 45.1"
       ],
       "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
     },
     "plan": {
-      "entryLow": 67.022,
-      "entryHigh": 67.693,
-      "stopLoss": 63.999,
-      "target1": 73.402,
-      "target2": 76.089,
+      "entryLow": 65.595,
+      "entryHigh": 66.259,
+      "stopLoss": 62.601,
+      "target1": 71.913,
+      "target2": 74.574,
       "riskReward1": 1.8,
       "maximumHoldingSessions": 10
     }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-10",
-    "lastSession": "2026-12-07",
+    "firstSession": "2026-06-16",
+    "lastSession": "2026-12-08",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -95,7 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-10",
       "2026-06-16",
       "2026-06-17",
       "2026-06-18",
@@ -194,10 +195,10 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "open": [
-      58,
       56.65,
       56.11,
       56.11,
@@ -296,10 +297,10 @@
       68.6,
       67.88,
       67.09,
-      67.16
+      67.16,
+      67.32
     ],
     "high": [
-      58,
       56.95,
       56.11,
       56.11,
@@ -398,10 +399,10 @@
       69.5,
       68.19,
       67.85,
-      68.8
+      68.8,
+      67.68
     ],
     "low": [
-      55.76,
       56,
       56.11,
       56.11,
@@ -500,10 +501,10 @@
       67.8,
       67.09,
       66.8,
-      66.96
+      66.96,
+      65.53
     ],
     "close": [
-      55.86,
       56.11,
       56.11,
       56.11,
@@ -602,10 +603,10 @@
       67.88,
       67.09,
       67.16,
-      67.32
+      67.32,
+      65.89
     ],
     "volume": [
-      716823,
       440079,
       0,
       0,
@@ -704,7 +705,8 @@
       402262,
       234277,
       307308,
-      522721
+      522721,
+      569520
     ],
     "sma20": [
       0,
@@ -726,7 +728,6 @@
       0,
       0,
       0,
-      55.413,
       55.455,
       55.483,
       55.512,
@@ -806,7 +807,8 @@
       66.402,
       66.44,
       66.543,
-      66.809
+      66.809,
+      66.928
     ],
     "sma50": [
       0,
@@ -858,7 +860,6 @@
       0,
       0,
       0,
-      62.971,
       63.412,
       63.823,
       64.221,
@@ -908,7 +909,8 @@
       69.145,
       68.95,
       68.743,
-      68.558
+      68.558,
+      68.317
     ]
   }
 }

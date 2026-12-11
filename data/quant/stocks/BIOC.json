@@ -1,77 +1,106 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-10T05:40:18.052Z",
+  "generatedAt": "2026-12-11T07:35:42.725Z",
   "ticker": "BIOC",
   "companyNameAr": "جلاكسو سميثكلاين",
   "companyNameEn": "GlaxoSmithKline S.A.E",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-06",
+  "sessionId": "2026-12-08",
   "latest": {
-    "date": "2026-12-06",
-    "open": 367.03,
-    "high": 372.99,
-    "low": 363,
-    "close": 367.2,
-    "volume": 116598
+    "date": "2026-12-08",
+    "open": 370.4,
+    "high": 373.99,
+    "low": 355.1,
+    "close": 355.36,
+    "volume": 187729
   },
   "indicators": {
-    "close": 367.2,
-    "change1Pct": 0.046,
-    "return5Pct": -1.634,
-    "return20Pct": 31.613,
-    "return50Pct": 15.599,
-    "sma5": 374.08,
-    "sma20": 373.484,
-    "sma50": 320.088,
-    "ema9": 374.342,
-    "ema21": 363.094,
-    "rsi14": 45.793,
-    "macd": 15.637,
-    "macdSignal": 20.166,
-    "atr14": 26.398,
-    "atrPct": 7.189,
-    "averageVolume20": 491167.65,
-    "volumeRatio20": 0.237,
-    "averageTurnover20Egp": 189702467.884,
-    "volatility20Pct": 7.1,
+    "close": 355.36,
+    "change1Pct": -3.224,
+    "return5Pct": -8.438,
+    "return20Pct": 34.606,
+    "return50Pct": 16.511,
+    "sma5": 367.53,
+    "sma20": 378.051,
+    "sma50": 321.096,
+    "ema9": 370.546,
+    "ema21": 362.391,
+    "rsi14": 24.395,
+    "macd": 13.068,
+    "macdSignal": 18.748,
+    "atr14": 22.819,
+    "atrPct": 6.421,
+    "averageVolume20": 493503,
+    "volumeRatio20": 0.38,
+    "averageTurnover20Egp": 191176546.216,
+    "volatility20Pct": 7.009,
     "support20": 260.02,
     "resistance20": 447,
     "high50": 447,
     "low50": 212.05,
-    "distanceFromSupport20Pct": 41.22,
-    "relativeToResistance20Pct": -17.852,
-    "distanceFromHigh50Pct": -17.852
+    "distanceFromSupport20Pct": 36.666,
+    "relativeToResistance20Pct": -20.501,
+    "distanceFromHigh50Pct": -20.501
   },
   "technical": {
-    "score": 66,
+    "score": 60,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 59.1,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.36",
+      "الاقتراب من متوسط 20: -6",
+      "تحسن RSI: 52.8 → 49.8",
+      "سيولة كافية: 0.36"
+    ],
+    "adaptive": {
+      "proximityPct": 66.4,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 11.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 25.9,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 25.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.36",
+        "الاقتراب من متوسط 20: -6",
+        "تحسن RSI: 52.8 → 49.8",
+        "سيولة كافية: 0.36"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 353.228,
+      "entryHigh": 358.558,
+      "stopLoss": 336.319,
+      "target1": 391.126,
+      "target2": 406.786,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-09",
-    "lastSession": "2026-12-06",
-    "averageConfidence": 74.25,
+    "firstSession": "2026-06-10",
+    "lastSession": "2026-12-08",
+    "averageConfidence": 73.9,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-09",
       "2026-06-10",
       "2026-06-11",
       "2026-06-15",
@@ -170,10 +199,10 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-06"
+      "2026-12-06",
+      "2026-12-08"
     ],
     "open": [
-      73.58,
       72.99,
       70.39,
       71.63,
@@ -272,10 +301,10 @@
       388.11,
       379.06,
       369,
-      367.03
+      367.03,
+      370.4
     ],
     "high": [
-      74.2,
       73.84,
       71.8,
       72,
@@ -374,10 +403,10 @@
       391,
       381.49,
       377,
-      372.99
+      372.99,
+      373.99
     ],
     "low": [
-      72.36,
       70.02,
       68.34,
       70.51,
@@ -476,10 +505,10 @@
       376,
       366,
       362.02,
-      363
+      363,
+      355.1
     ],
     "close": [
-      72.99,
       70.39,
       69.17,
       70.84,
@@ -578,10 +607,10 @@
       379.06,
       369,
       367.03,
-      367.2
+      367.2,
+      355.36
     ],
     "volume": [
-      29022,
       57418,
       38294,
       14933,
@@ -680,7 +709,8 @@
       161943,
       189640,
       191685,
-      116598
+      116598,
+      187729
     ],
     "sma20": [
       0,
@@ -702,7 +732,6 @@
       0,
       0,
       0,
-      71.472,
       71.493,
       72.378,
       74.82,
@@ -782,7 +811,8 @@
       354.425,
       361.968,
       369.074,
-      373.484
+      373.484,
+      378.051
     ],
     "sma50": [
       0,
@@ -834,7 +864,6 @@
       0,
       0,
       0,
-      241.056,
       245.696,
       250.07,
       254.507,
@@ -884,7 +913,8 @@
       317.268,
       318.188,
       319.097,
-      320.088
+      320.088,
+      321.096
     ]
   }
 }

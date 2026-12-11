@@ -1,77 +1,104 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-10T05:40:18.045Z",
+  "generatedAt": "2026-12-11T07:35:42.719Z",
   "ticker": "ASPI",
   "companyNameAr": "أسباير كابيتال",
   "companyNameEn": "Aspire Capital Holding for Financial Investments",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-07",
+  "sessionId": "2026-12-08",
   "latest": {
-    "date": "2026-12-07",
-    "open": 0.334,
-    "high": 0.342,
-    "low": 0.33,
-    "close": 0.33,
-    "volume": 104012022
+    "date": "2026-12-08",
+    "open": 0.33,
+    "high": 0.338,
+    "low": 0.322,
+    "close": 0.322,
+    "volume": 57398401
   },
   "indicators": {
-    "close": 0.33,
-    "change1Pct": -1.198,
-    "return5Pct": -0.602,
-    "return20Pct": 11.111,
-    "return50Pct": -23.434,
-    "sma5": 0.332,
-    "sma20": 0.323,
-    "sma50": 0.344,
-    "ema9": 0.328,
-    "ema21": 0.327,
-    "rsi14": 43.299,
+    "close": 0.322,
+    "change1Pct": -2.424,
+    "return5Pct": -2.128,
+    "return20Pct": 11.034,
+    "return50Pct": -26.818,
+    "sma5": 0.33,
+    "sma20": 0.325,
+    "sma50": 0.342,
+    "ema9": 0.327,
+    "ema21": 0.326,
+    "rsi14": 40.777,
     "macd": -0.002,
-    "macdSignal": -0.006,
-    "atr14": 0.016,
-    "atrPct": 4.805,
-    "averageVolume20": 85577717.05,
-    "volumeRatio20": 1.215,
-    "averageTurnover20Egp": 28079865.065,
-    "volatility20Pct": 2.972,
-    "support20": 0.281,
+    "macdSignal": -0.005,
+    "atr14": 0.017,
+    "atrPct": 5.124,
+    "averageVolume20": 86443457.55,
+    "volumeRatio20": 0.664,
+    "averageTurnover20Egp": 28422767.252,
+    "volatility20Pct": 2.976,
+    "support20": 0.285,
     "resistance20": 0.35,
     "high50": 0.48,
     "low50": 0.267,
-    "distanceFromSupport20Pct": 17.438,
-    "relativeToResistance20Pct": -5.714,
-    "distanceFromHigh50Pct": -31.25
+    "distanceFromSupport20Pct": 12.982,
+    "relativeToResistance20Pct": -8,
+    "distanceFromHigh50Pct": -32.917
   },
   "technical": {
-    "score": 78,
+    "score": 52,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 58,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 0.322 > 0.325 > 0.342",
+      "منطقة RSI: 46.8",
+      "دعم الحجم: 0.66"
+    ],
+    "adaptive": {
+      "proximityPct": 68.9,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 27,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 27 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 0.322 > 0.325 > 0.342",
+        "منطقة RSI: 46.8",
+        "دعم الحجم: 0.66"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 0.32,
+      "entryHigh": 0.325,
+      "stopLoss": 0.305,
+      "target1": 0.354,
+      "target2": 0.368,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-05",
-    "lastSession": "2026-12-07",
-    "averageConfidence": 74.05,
+    "firstSession": "2026-07-06",
+    "lastSession": "2026-12-08",
+    "averageConfidence": 74.55,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-07-05",
       "2026-07-06",
       "2026-07-07",
       "2026-07-08",
@@ -170,10 +197,10 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-06",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08"
     ],
     "open": [
-      0.319,
       0.318,
       0.32,
       0.315,
@@ -272,10 +299,10 @@
       0.329,
       0.335,
       0.33,
-      0.334
+      0.334,
+      0.33
     ],
     "high": [
-      0.323,
       0.322,
       0.321,
       0.325,
@@ -374,10 +401,10 @@
       0.338,
       0.344,
       0.341,
-      0.342
+      0.342,
+      0.338
     ],
     "low": [
-      0.315,
       0.317,
       0.315,
       0.313,
@@ -476,10 +503,10 @@
       0.325,
       0.33,
       0.287,
-      0.33
+      0.33,
+      0.322
     ],
     "close": [
-      0.318,
       0.32,
       0.315,
       0.315,
@@ -578,10 +605,10 @@
       0.335,
       0.33,
       0.334,
-      0.33
+      0.33,
+      0.322
     ],
     "volume": [
-      17222289,
       23251747,
       18364943,
       53777255,
@@ -680,7 +707,8 @@
       63771110,
       81651543,
       512923973,
-      104012022
+      104012022,
+      57398401
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      0.359,
       0.365,
       0.371,
       0.378,
@@ -782,7 +809,8 @@
       0.318,
       0.32,
       0.321,
-      0.323
+      0.323,
+      0.325
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      0.427,
       0.43,
       0.432,
       0.435,
@@ -884,7 +911,8 @@
       0.35,
       0.348,
       0.346,
-      0.344
+      0.344,
+      0.342
     ]
   }
 }
