@@ -1,7 +1,7 @@
 {
   "schemaVersion": "13.4.0",
-  "generatedAt": "2026-12-11T07:20:11.225Z",
-  "sessionId": "2026-12-08",
+  "generatedAt": "2026-12-14T05:03:55.840Z",
+  "sessionId": "2026-12-09",
   "liveExecutionEnabled": false,
   "status": "WATCH_ONLY",
   "statusLabelAr": "مراقبة فقط",
@@ -10,43 +10,111 @@
     "labelAr": "سوق متوازن/جانبي",
     "basedOn": "equal-weight market breadth proxy from stored daily histories",
     "symbolsMeasured": 196,
-    "aboveSma20Pct": 43.88,
-    "aboveSma50Pct": 25,
-    "advancersPct": 35.2,
-    "medianReturn20Pct": 3.364,
-    "medianAtrPct": 4.87
+    "aboveSma20Pct": 42.86,
+    "aboveSma50Pct": 24.49,
+    "advancersPct": 34.69,
+    "medianReturn20Pct": 3.481,
+    "medianAtrPct": 4.86
   },
   "counts": {
     "symbolsAnalyzed": 196,
     "latestEligibleAnalyses": 15,
     "paperCandidates": 0,
-    "watchCandidates": 7,
-    "blockedOrRejected": 189
+    "watchCandidates": 5,
+    "blockedOrRejected": 191
   },
   "paperCandidates": [],
   "watchCandidates": [
     {
-      "ticker": "ARAB",
-      "companyNameAr": "المطورون العرب القابضة",
-      "companyNameEn": "Arab Developers Holding",
+      "ticker": "CIRA",
+      "companyNameAr": "القاهرة للاستثمار والتنمية العقارية",
+      "companyNameEn": "Cairo For Investment And Real Estate Developments CIRA Education",
       "sector": null,
-      "signalDate": "2026-12-08",
+      "signalDate": "2026-12-09",
       "status": "WATCH_CONDITIONAL",
       "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 89,
-      "rawSignalScore": 87.6,
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 82.7,
+      "rawSignalScore": 81.1,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BALANCED",
-      "price": 0.261,
+      "price": 38.35,
       "plan": {
-        "entryLow": 0.2596,
-        "entryHigh": 0.2628,
-        "stopLoss": 0.2468,
-        "target1": 0.287,
-        "target2": 0.2985,
+        "entryLow": 38.1781,
+        "entryHigh": 38.5648,
+        "stopLoss": 36.4367,
+        "target1": 41.854,
+        "target2": 43.4018,
+        "riskPct": 5.042,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": 1.027,
+        "return20Pct": 8.918,
+        "relativeStrength20Pct": 17.198,
+        "rsi14": 53.12,
+        "atrPct": 3.735,
+        "volumeRatio20": 0.238,
+        "averageTurnover20Egp": 18371274,
+        "sma20": 38.1315,
+        "sma50": 37.9356,
+        "support20": 33.84,
+        "resistance20": 40.11
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.15,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-09"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "ترتيب الاتجاه",
+        "ميل متوسط 20",
+        "منطقة RSI",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "نشاط الحجم الحالي: 0.24",
+        "دعم الحجم: 0.24"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
+    },
+    {
+      "ticker": "CCRS",
+      "companyNameAr": "الخليجية الكندية للاستثمار العقاري",
+      "companyNameEn": "Gulf Canadian Company for Arab Real Estate Investment",
+      "sector": null,
+      "signalDate": "2026-12-09",
+      "status": "WATCH_CONDITIONAL",
+      "statusLabelAr": "مراقبة مشروطة",
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 76.1,
+      "rawSignalScore": 74.4,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BALANCED",
+      "price": 2.33,
+      "plan": {
+        "entryLow": 2.316,
+        "entryHigh": 2.351,
+        "stopLoss": 2.2052,
+        "target1": 2.5645,
+        "target2": 2.6672,
         "riskPct": 5.5,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
@@ -58,450 +126,245 @@
         ]
       },
       "indicators": {
-        "return5Pct": -6.452,
-        "return20Pct": 14.978,
-        "relativeStrength20Pct": 21.888,
-        "rsi14": 51.64,
-        "atrPct": 4.533,
-        "volumeRatio20": 0.59,
-        "averageTurnover20Egp": 73777769,
-        "sma20": 0.2588,
-        "sma50": 0.2523,
-        "support20": 0.224,
-        "resistance20": 0.289
+        "return5Pct": 6.881,
+        "return20Pct": 46.541,
+        "relativeStrength20Pct": 54.821,
+        "rsi14": 60.69,
+        "atrPct": 6.826,
+        "volumeRatio20": 1.927,
+        "averageTurnover20Egp": 23993587,
+        "sma20": 2.0555,
+        "sma50": 2.165,
+        "support20": 1.54,
+        "resistance20": 2.49
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 71.95,
+        "historyConfidence": 73.6,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
+        "latestHistorySession": "2026-12-09"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
         "متوسط قيمة التداول",
         "جلسات حجم تداول صالحة",
+        "نشاط الحجم الحالي",
         "توفر قياس المخاطرة",
         "القوة النسبية",
-        "الاتجاه المتوسط صاعد",
+        "ميل متوسط 20",
+        "منطقة RSI",
+        "دعم الحجم",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "ترتيب الاتجاه: 2.33 > 2.055 > 2.165"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
+    },
+    {
+      "ticker": "CSAG",
+      "companyNameAr": "القناة للتوكيلات الملاحية",
+      "companyNameEn": "Canal Shipping Agencies Company",
+      "sector": null,
+      "signalDate": "2026-12-09",
+      "status": "WATCH_CONDITIONAL",
+      "statusLabelAr": "مراقبة مشروطة",
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 69.8,
+      "rawSignalScore": 68.1,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BALANCED",
+      "price": 36.66,
+      "plan": {
+        "entryLow": 36.4605,
+        "entryHigh": 36.9094,
+        "stopLoss": 34.6673,
+        "target1": 40.3167,
+        "target2": 41.9309,
+        "riskPct": 5.5,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -3.45,
+        "return20Pct": 13.674,
+        "relativeStrength20Pct": 21.954,
+        "rsi14": 51.39,
+        "atrPct": 4.535,
+        "volumeRatio20": 2.452,
+        "averageTurnover20Egp": 8519023,
+        "sma20": 36.05,
+        "sma50": 36.8124,
+        "support20": 31.54,
+        "resistance20": 39
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.45,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-09"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "نشاط الحجم الحالي",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "ميل متوسط 20",
+        "منطقة RSI",
+        "دعم الحجم",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "ترتيب الاتجاه: 36.66 > 36.05 > 36.812"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
+    },
+    {
+      "ticker": "COPR",
+      "companyNameAr": "كوبر للاستثمار التجاري والتطوير العقاري",
+      "companyNameEn": "Copper for Commercial Investment & Real Estate Development",
+      "sector": null,
+      "signalDate": "2026-12-09",
+      "status": "WATCH_CONDITIONAL",
+      "statusLabelAr": "مراقبة مشروطة",
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 60.3,
+      "rawSignalScore": 59.3,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BALANCED",
+      "price": 0.43,
+      "plan": {
+        "entryLow": 0.4274,
+        "entryHigh": 0.4339,
+        "stopLoss": 0.407,
+        "target1": 0.4733,
+        "target2": 0.4922,
+        "riskPct": 5.5,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -0.693,
+        "return20Pct": 12.565,
+        "relativeStrength20Pct": 20.845,
+        "rsi14": 49.15,
+        "atrPct": 8.142,
+        "volumeRatio20": 0.795,
+        "averageTurnover20Egp": 38906617,
+        "sma20": 0.4247,
+        "sma50": 0.443,
+        "support20": 0.363,
+        "resistance20": 0.539
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 70,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-09"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "نشاط الحجم الحالي",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "ميل متوسط 20",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "ترتيب الاتجاه: 0.43 > 0.425 > 0.443",
+        "منطقة RSI: 49.1",
+        "دعم الحجم: 0.79"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
+    },
+    {
+      "ticker": "COMI",
+      "companyNameAr": "البنك التجاري الدولي - مصر",
+      "companyNameEn": "Commercial International Bank Egypt",
+      "sector": null,
+      "signalDate": "2026-12-09",
+      "status": "WATCH_CONDITIONAL",
+      "statusLabelAr": "مراقبة مشروطة",
+      "strategyId": "pullback",
+      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+      "variantId": "wide",
+      "recommendationScore": 57.9,
+      "rawSignalScore": 56.2,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BALANCED",
+      "price": 125.97,
+      "plan": {
+        "entryLow": 125.6782,
+        "entryHigh": 126.3348,
+        "stopLoss": 122.7226,
+        "target1": 131.9174,
+        "target2": 134.5445,
+        "riskPct": 2.606,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": 0.056,
+        "return20Pct": 5.063,
+        "relativeStrength20Pct": 13.342,
+        "rsi14": 49.32,
+        "atrPct": 1.93,
+        "volumeRatio20": 1.101,
+        "averageTurnover20Egp": 354551713,
+        "sma20": 125.76,
+        "sma50": 127.2848,
+        "support20": 117.41,
+        "resistance20": 131
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.45,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-09"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "نشاط الحجم الحالي",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
         "الاقتراب من متوسط 20",
         "اختبار منطقة الدعم",
         "RSI مناسب للارتداد",
-        "تحسن RSI"
+        "سيولة كافية"
       ],
       "failedConditions": [
-        "نشاط الحجم الحالي: 0.59",
-        "سيولة كافية: 0.59"
+        "الاتجاه المتوسط صاعد: لم يتحقق",
+        "تحسن RSI: 49.8 → 49.3"
       ],
       "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل."
-    },
-    {
-      "ticker": "ATLC",
-      "companyNameAr": "التوفيق للتأجير التمويلي",
-      "companyNameEn": "Al Tawfeek Leasing Company",
-      "sector": null,
-      "signalDate": "2026-12-08",
-      "status": "WATCH_CONDITIONAL",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 71.7,
-      "rawSignalScore": 69.9,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BALANCED",
-      "price": 5.44,
-      "plan": {
-        "entryLow": 5.4074,
-        "entryHigh": 5.489,
-        "stopLoss": 5.1485,
-        "target1": 5.9875,
-        "target2": 6.2272,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 1.873,
-        "return20Pct": 16.239,
-        "relativeStrength20Pct": 23.15,
-        "rsi14": 53.65,
-        "atrPct": 6.576,
-        "volumeRatio20": 2.894,
-        "averageTurnover20Egp": 13164121,
-        "sma20": 5.2485,
-        "sma50": 5.5094,
-        "support20": 4.55,
-        "resistance20": 6.06
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 74.05,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "دعم الحجم",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "ترتيب الاتجاه: 5.44 > 5.249 > 5.509"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
-    },
-    {
-      "ticker": "AREH",
-      "companyNameAr": "المجموعة المصرية العقارية",
-      "companyNameEn": "Real Estate Egyptian Consortium",
-      "sector": null,
-      "signalDate": "2026-12-08",
-      "status": "WATCH_CONDITIONAL",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 67.1,
-      "rawSignalScore": 65.4,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BALANCED",
-      "price": 1.1,
-      "plan": {
-        "entryLow": 1.0934,
-        "entryHigh": 1.1099,
-        "stopLoss": 1.0411,
-        "target1": 1.2107,
-        "target2": 1.2592,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -6.78,
-        "return20Pct": 4.762,
-        "relativeStrength20Pct": 11.672,
-        "rsi14": 47.97,
-        "atrPct": 6.107,
-        "volumeRatio20": 1.603,
-        "averageTurnover20Egp": 15720340,
-        "sma20": 1.098,
-        "sma50": 1.1524,
-        "support20": 0.99,
-        "resistance20": 1.33
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.3,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ميل متوسط 20",
-        "دعم الحجم",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "ترتيب الاتجاه: 1.1 > 1.098 > 1.152",
-        "منطقة RSI: 48"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
-    },
-    {
-      "ticker": "ASCM",
-      "companyNameAr": "أسيك للتعدين أسكوم",
-      "companyNameEn": "ASEC Company for Mining ASCOM",
-      "sector": null,
-      "signalDate": "2026-12-08",
-      "status": "WATCH_CONDITIONAL",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 65.2,
-      "rawSignalScore": 63.6,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BALANCED",
-      "price": 53.3,
-      "plan": {
-        "entryLow": 52.9802,
-        "entryHigh": 53.7797,
-        "stopLoss": 50.4441,
-        "target1": 58.6646,
-        "target2": 61.0133,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -3.091,
-        "return20Pct": 32.127,
-        "relativeStrength20Pct": 39.037,
-        "rsi14": 56.15,
-        "atrPct": 6.432,
-        "volumeRatio20": 0.668,
-        "averageTurnover20Egp": 24178638,
-        "sma20": 47.857,
-        "sma50": 52.6278,
-        "support20": 38.2,
-        "resistance20": 61.9
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "ترتيب الاتجاه: 53.3 > 47.857 > 52.628",
-        "دعم الحجم: 0.67"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
-    },
-    {
-      "ticker": "BIOC",
-      "companyNameAr": "جلاكسو سميثكلاين",
-      "companyNameEn": "GlaxoSmithKline S.A.E",
-      "sector": null,
-      "signalDate": "2026-12-08",
-      "status": "WATCH_CONDITIONAL",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 59.1,
-      "rawSignalScore": 57.3,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BALANCED",
-      "price": 355.36,
-      "plan": {
-        "entryLow": 353.2278,
-        "entryHigh": 358.5582,
-        "stopLoss": 336.3189,
-        "target1": 391.1264,
-        "target2": 406.7857,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -8.438,
-        "return20Pct": 34.606,
-        "relativeStrength20Pct": 41.517,
-        "rsi14": 49.76,
-        "atrPct": 7.566,
-        "volumeRatio20": 0.361,
-        "averageTurnover20Egp": 201238470,
-        "sma20": 378.0515,
-        "sma50": 321.0956,
-        "support20": 260.02,
-        "resistance20": 447
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.9,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "الاتجاه المتوسط صاعد",
-        "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.36",
-        "الاقتراب من متوسط 20: -6",
-        "تحسن RSI: 52.8 → 49.8",
-        "سيولة كافية: 0.36"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل."
-    },
-    {
-      "ticker": "ASPI",
-      "companyNameAr": "أسباير كابيتال",
-      "companyNameEn": "Aspire Capital Holding for Financial Investments",
-      "sector": null,
-      "signalDate": "2026-12-08",
-      "status": "WATCH_CONDITIONAL",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 58,
-      "rawSignalScore": 56.1,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BALANCED",
-      "price": 0.322,
-      "plan": {
-        "entryLow": 0.3201,
-        "entryHigh": 0.3247,
-        "stopLoss": 0.3047,
-        "target1": 0.3543,
-        "target2": 0.3685,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -2.128,
-        "return20Pct": 11.034,
-        "relativeStrength20Pct": 17.945,
-        "rsi14": 46.85,
-        "atrPct": 5.645,
-        "volumeRatio20": 0.664,
-        "averageTurnover20Egp": 28422767,
-        "sma20": 0.3246,
-        "sma50": 0.3418,
-        "support20": 0.281,
-        "resistance20": 0.35
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 74.55,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ميل متوسط 20",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "ترتيب الاتجاه: 0.322 > 0.325 > 0.342",
-        "منطقة RSI: 46.8",
-        "دعم الحجم: 0.66"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
-    },
-    {
-      "ticker": "ARCC",
-      "companyNameAr": "العربية للأسمنت",
-      "companyNameEn": "Arabian Cement Company S.A.E.",
-      "sector": null,
-      "signalDate": "2026-12-08",
-      "status": "WATCH_CONDITIONAL",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 57.4,
-      "rawSignalScore": 55.8,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BALANCED",
-      "price": 65.89,
-      "plan": {
-        "entryLow": 65.5946,
-        "entryHigh": 66.2593,
-        "stopLoss": 62.6013,
-        "target1": 71.9131,
-        "target2": 74.5736,
-        "riskPct": 5.044,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -1.876,
-        "return20Pct": 3.731,
-        "relativeStrength20Pct": 10.642,
-        "rsi14": 45.1,
-        "atrPct": 3.737,
-        "volumeRatio20": 1.616,
-        "averageTurnover20Egp": 23752803,
-        "sma20": 66.928,
-        "sma50": 68.3168,
-        "support20": 61.05,
-        "resistance20": 74.2
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-08"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ميل متوسط 20",
-        "دعم الحجم",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "ترتيب الاتجاه: 65.89 > 66.928 > 68.317",
-        "منطقة RSI: 45.1"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل."
     }
   ],
   "executionRules": {
