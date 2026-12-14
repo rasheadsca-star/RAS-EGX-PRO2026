@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-11T07:35:42.747Z",
+  "generatedAt": "2026-12-14T05:38:59.473Z",
   "ticker": "CSAG",
   "companyNameAr": "القناة للتوكيلات الملاحية",
   "companyNameEn": "Canal Shipping Agencies Company",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-07",
+  "sessionId": "2026-12-09",
   "latest": {
-    "date": "2026-12-07",
-    "open": 34.34,
-    "high": 35,
-    "low": 34.34,
-    "close": 34.43,
-    "volume": 135874
+    "date": "2026-12-09",
+    "open": 35,
+    "high": 36.75,
+    "low": 34.82,
+    "close": 36.66,
+    "volume": 573391
   },
   "indicators": {
-    "close": 34.43,
-    "change1Pct": -11.125,
-    "return5Pct": -9.466,
-    "return20Pct": -1.035,
-    "return50Pct": -13.492,
-    "sma5": 37.374,
-    "sma20": 35.625,
-    "sma50": 37.003,
-    "ema9": 36.849,
-    "ema21": 36.432,
-    "rsi14": 46.483,
-    "macd": 0.32,
-    "macdSignal": 0.171,
-    "atr14": 1.359,
-    "atrPct": 3.946,
-    "averageVolume20": 209328.85,
-    "volumeRatio20": 0.649,
-    "averageTurnover20Egp": 7546316.314,
-    "volatility20Pct": 4.12,
-    "support20": 30.32,
+    "close": 36.66,
+    "change1Pct": 4.743,
+    "return5Pct": -3.45,
+    "return20Pct": 13.674,
+    "return50Pct": -11.364,
+    "sma5": 36.476,
+    "sma20": 36.05,
+    "sma50": 36.812,
+    "ema9": 36.515,
+    "ema21": 36.334,
+    "rsi14": 56.075,
+    "macd": 0.165,
+    "macdSignal": 0.169,
+    "atr14": 1.459,
+    "atrPct": 3.981,
+    "averageVolume20": 233865.35,
+    "volumeRatio20": 2.452,
+    "averageTurnover20Egp": 8519022.712,
+    "volatility20Pct": 3.261,
+    "support20": 32,
     "resistance20": 39,
     "high50": 44.45,
     "low50": 30.32,
-    "distanceFromSupport20Pct": 13.555,
-    "relativeToResistance20Pct": -11.718,
-    "distanceFromHigh50Pct": -22.542
+    "distanceFromSupport20Pct": 14.562,
+    "relativeToResistance20Pct": -6,
+    "distanceFromHigh50Pct": -17.525
   },
   "technical": {
-    "score": 48,
+    "score": 72,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 69.8,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "ترتيب الاتجاه: 36.66 > 36.05 > 36.812"
+    ],
+    "adaptive": {
+      "proximityPct": 81.1,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 15.2,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 15.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "ترتيب الاتجاه: 36.66 > 36.05 > 36.812"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 36.461,
+      "entryHigh": 36.909,
+      "stopLoss": 34.667,
+      "target1": 40.317,
+      "target2": 41.931,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-09",
-    "lastSession": "2026-12-07",
+    "firstSession": "2026-06-11",
+    "lastSession": "2026-12-09",
     "averageConfidence": 73.45,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,8 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-09",
-      "2026-06-10",
       "2026-06-11",
       "2026-06-16",
       "2026-06-17",
@@ -170,11 +192,11 @@
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-07"
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09"
     ],
     "open": [
-      31.22,
-      31.32,
       30.95,
       31.39,
       31.36,
@@ -272,11 +294,11 @@
       38.18,
       37.97,
       37.55,
-      34.34
+      34.34,
+      34.43,
+      35
     ],
     "high": [
-      31.7,
-      31.7,
       31,
       31.59,
       31.36,
@@ -374,11 +396,11 @@
       38.5,
       38.2,
       39,
-      35
+      35,
+      35.7,
+      36.75
     ],
     "low": [
-      31.2,
-      30.95,
       30.08,
       31.12,
       31.36,
@@ -476,11 +498,11 @@
       37.9,
       37.32,
       37.55,
-      34.34
+      34.34,
+      34.4,
+      34.82
     ],
     "close": [
-      31.32,
-      30.95,
       30.12,
       31.36,
       31.36,
@@ -578,11 +600,11 @@
       37.97,
       37.55,
       38.74,
-      34.43
+      34.43,
+      35,
+      36.66
     ],
     "volume": [
-      281187,
-      477397,
       293431,
       188456,
       0,
@@ -680,7 +702,9 @@
       178429,
       285512,
       642262,
-      135874
+      135874,
+      274674,
+      573391
     ],
     "sma20": [
       0,
@@ -702,8 +726,6 @@
       0,
       0,
       0,
-      31.845,
-      31.919,
       32.071,
       32.257,
       32.37,
@@ -782,7 +804,9 @@
       35.336,
       35.405,
       35.644,
-      35.625
+      35.625,
+      35.829,
+      36.05
     ],
     "sma50": [
       0,
@@ -834,8 +858,6 @@
       0,
       0,
       0,
-      34.728,
-      34.898,
       35.106,
       35.344,
       35.557,
@@ -884,7 +906,9 @@
       37.185,
       37.132,
       37.111,
-      37.003
+      37.003,
+      36.906,
+      36.812
     ]
   }
 }
