@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-16T22:37:09.428Z",
+  "generatedAt": "2026-12-17T19:42:26.994Z",
   "ticker": "EFID",
   "companyNameAr": "إيديتا للصناعات الغذائية",
   "companyNameEn": "Edita Food Industries Company",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-15",
+  "sessionId": "2026-12-16",
   "latest": {
-    "date": "2026-12-15",
-    "open": 21.2,
-    "high": 21.39,
-    "low": 20.82,
-    "close": 21.39,
-    "volume": 978707
+    "date": "2026-12-16",
+    "open": 21.39,
+    "high": 21.45,
+    "low": 20.9,
+    "close": 20.9,
+    "volume": 687363
   },
   "indicators": {
-    "close": 21.39,
-    "change1Pct": 0.896,
-    "return5Pct": -0.093,
-    "return20Pct": 6.154,
-    "return50Pct": -31.618,
-    "sma5": 21.244,
-    "sma20": 20.995,
-    "sma50": 20.999,
-    "ema9": 21.214,
-    "ema21": 20.953,
-    "rsi14": 60.927,
-    "macd": 0.149,
-    "macdSignal": 0.046,
-    "atr14": 0.671,
-    "atrPct": 3.139,
-    "averageVolume20": 1843804.85,
-    "volumeRatio20": 0.531,
-    "averageTurnover20Egp": 39168474.312,
-    "volatility20Pct": 2.349,
+    "close": 20.9,
+    "change1Pct": -2.291,
+    "return5Pct": -1.878,
+    "return20Pct": 5.29,
+    "return50Pct": -33.013,
+    "sma5": 21.164,
+    "sma20": 21.048,
+    "sma50": 20.793,
+    "ema9": 21.151,
+    "ema21": 20.949,
+    "rsi14": 52.119,
+    "macd": 0.119,
+    "macdSignal": 0.06,
+    "atr14": 0.669,
+    "atrPct": 3.202,
+    "averageVolume20": 1834006.25,
+    "volumeRatio20": 0.375,
+    "averageTurnover20Egp": 39010058.659,
+    "volatility20Pct": 2.387,
     "support20": 19.35,
     "resistance20": 22.03,
-    "high50": 32.3,
+    "high50": 31.84,
     "low50": 16.01,
-    "distanceFromSupport20Pct": 10.543,
-    "relativeToResistance20Pct": -2.905,
-    "distanceFromHigh50Pct": -33.777
+    "distanceFromSupport20Pct": 8.01,
+    "relativeToResistance20Pct": -5.129,
+    "distanceFromHigh50Pct": -34.359
   },
   "technical": {
     "score": 78,
@@ -49,21 +49,49 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 64.3,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.36",
+      "تحسن RSI: 53.6 → 49.1",
+      "سيولة كافية: 0.36"
+    ],
+    "adaptive": {
+      "proximityPct": 71.9,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 13.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 20.7,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 20.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.36",
+        "تحسن RSI: 53.6 → 49.1",
+        "سيولة كافية: 0.36"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 20.81,
+      "entryHigh": 21.012,
+      "stopLoss": 19.9,
+      "target1": 22.732,
+      "target2": 23.541,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-17",
-    "lastSession": "2026-12-15",
+    "firstSession": "2026-06-18",
+    "lastSession": "2026-12-16",
     "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-17",
       "2026-06-18",
       "2026-06-21",
       "2026-06-22",
@@ -170,10 +197,10 @@
       "2026-12-10",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "open": [
-      28.39,
       28.39,
       28.26,
       27.95,
@@ -272,10 +299,10 @@
       21.3,
       21.3,
       21.03,
-      21.2
+      21.2,
+      21.39
     ],
     "high": [
-      28.39,
       28.39,
       28.39,
       27.95,
@@ -374,10 +401,10 @@
       21.5,
       21.46,
       21.34,
-      21.39
+      21.39,
+      21.45
     ],
     "low": [
-      28.39,
       28.39,
       27.8,
       27.95,
@@ -476,10 +503,10 @@
       21.01,
       20.8,
       20.83,
-      20.82
+      20.82,
+      20.9
     ],
     "close": [
-      28.39,
       28.39,
       27.95,
       27.95,
@@ -578,10 +605,10 @@
       21.3,
       21.03,
       21.2,
-      21.39
+      21.39,
+      20.9
     ],
     "volume": [
-      0,
       0,
       1223768,
       0,
@@ -680,7 +707,8 @@
       933108,
       1282393,
       1571959,
-      978707
+      978707,
+      687363
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      27.869,
       27.835,
       27.8,
       27.792,
@@ -782,7 +809,8 @@
       20.747,
       20.858,
       20.933,
-      20.995
+      20.995,
+      21.048
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      29.391,
       29.447,
       29.498,
       29.54,
@@ -884,7 +911,8 @@
       21.57,
       21.383,
       21.197,
-      20.999
+      20.999,
+      20.793
     ]
   }
 }

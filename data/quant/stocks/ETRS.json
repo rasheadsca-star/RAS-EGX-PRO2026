@@ -1,93 +1,97 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-16T22:37:09.456Z",
+  "generatedAt": "2026-12-17T19:42:27.011Z",
   "ticker": "ETRS",
   "companyNameAr": "إيجيترانس",
   "companyNameEn": "Egyptian Transport & Commercial Services EGYTRANS NOSCO",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-15",
+  "sessionId": "2026-12-16",
   "latest": {
-    "date": "2026-12-15",
-    "open": 10.95,
-    "high": 11.2,
-    "low": 10.86,
-    "close": 11.14,
-    "volume": 1252029
+    "date": "2026-12-16",
+    "open": 11.14,
+    "high": 11.3,
+    "low": 11.04,
+    "close": 11.1,
+    "volume": 400031
   },
   "indicators": {
-    "close": 11.14,
-    "change1Pct": -3.966,
-    "return5Pct": 1.181,
-    "return20Pct": 1.735,
-    "return50Pct": 7.633,
-    "sma5": 11.362,
-    "sma20": 11.095,
-    "sma50": 10.792,
-    "ema9": 11.241,
+    "close": 11.1,
+    "change1Pct": -0.359,
+    "return5Pct": -0.448,
+    "return20Pct": 2.493,
+    "return50Pct": 10.558,
+    "sma5": 11.352,
+    "sma20": 11.108,
+    "sma50": 10.813,
+    "ema9": 11.213,
     "ema21": 11.1,
-    "rsi14": 52.381,
-    "macd": 0.141,
-    "macdSignal": 0.114,
-    "atr14": 0.38,
-    "atrPct": 3.411,
-    "averageVolume20": 1638016.5,
-    "volumeRatio20": 0.764,
-    "averageTurnover20Egp": 18310689.024,
-    "volatility20Pct": 1.708,
+    "rsi14": 48.634,
+    "macd": 0.122,
+    "macdSignal": 0.116,
+    "atr14": 0.359,
+    "atrPct": 3.237,
+    "averageVolume20": 1642500.05,
+    "volumeRatio20": 0.244,
+    "averageTurnover20Egp": 18364646.289,
+    "volatility20Pct": 1.689,
     "support20": 10.61,
     "resistance20": 11.75,
     "high50": 11.75,
     "low50": 9.51,
-    "distanceFromSupport20Pct": 4.995,
-    "relativeToResistance20Pct": -5.191,
-    "distanceFromHigh50Pct": -5.191
+    "distanceFromSupport20Pct": 4.618,
+    "relativeToResistance20Pct": -5.532,
+    "distanceFromHigh50Pct": -5.532
   },
   "technical": {
-    "score": 98,
-    "trendCode": "BULLISH",
-    "trendLabelAr": "اتجاه صاعد"
+    "score": 78,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
     "source": "V13.5",
-    "status": "NEAR_TRIGGER",
-    "statusLabelAr": "قريب من اكتمال الإشارة",
-    "strategyId": "trend_follow",
-    "strategyLabelAr": "اتجاه قوي مع سيولة",
-    "recommendationScore": 69.2,
-    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 67.1,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
     "failedConditions": [
-      "دعم الحجم: 0.76"
+      "نشاط الحجم الحالي: 0.24",
+      "تحسن RSI: 52.1 → 51.1",
+      "سيولة كافية: 0.24"
     ],
     "adaptive": {
-      "proximityPct": 80.8,
+      "proximityPct": 72.9,
       "strategyHealthStatus": "RESEARCH_ONLY",
       "strategyHealthScore": 13.6,
       "minimumRequiredScore": 85,
-      "scoreGap": 15.8,
-      "calibratedVariantId": "balanced",
+      "scoreGap": 17.9,
+      "calibratedVariantId": "wide",
       "riskScale": 0,
       "missingRequirementsAr": [
         "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-        "تحتاج 15.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-        "دعم الحجم: 0.76"
+        "تحتاج 17.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.24",
+        "تحسن RSI: 52.1 → 51.1",
+        "سيولة كافية: 0.24"
       ],
       "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
     },
     "plan": {
-      "entryLow": 11.091,
-      "entryHigh": 11.201,
-      "stopLoss": 10.556,
-      "target1": 12.209,
-      "target2": 12.681,
+      "entryLow": 11.053,
+      "entryHigh": 11.159,
+      "stopLoss": 10.56,
+      "target1": 12.089,
+      "target2": 12.526,
       "riskReward1": 1.8,
       "maximumHoldingSessions": 10
     }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-15",
-    "lastSession": "2026-12-15",
+    "firstSession": "2026-07-16",
+    "lastSession": "2026-12-16",
     "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -95,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-15",
       "2026-07-16",
       "2026-07-19",
       "2026-07-20",
@@ -194,10 +197,10 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-13",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "open": [
-      10.91,
       10.97,
       10.9,
       10.81,
@@ -296,10 +299,10 @@
       11.15,
       11.31,
       11.61,
-      10.95
+      10.95,
+      11.14
     ],
     "high": [
-      11,
       10.98,
       10.9,
       10.88,
@@ -398,10 +401,10 @@
       11.75,
       11.75,
       11.65,
-      11.2
+      11.2,
+      11.3
     ],
     "low": [
-      10.84,
       10.83,
       10.77,
       10.75,
@@ -500,10 +503,10 @@
       11.15,
       11.21,
       11.32,
-      10.86
+      10.86,
+      11.04
     ],
     "close": [
-      10.97,
       10.9,
       10.81,
       10.84,
@@ -602,10 +605,10 @@
       11.31,
       11.61,
       11.6,
-      11.14
+      11.14,
+      11.1
     ],
     "volume": [
-      765199,
       1212754,
       839570,
       925237,
@@ -704,7 +707,8 @@
       5614328,
       2399635,
       902993,
-      1252029
+      1252029,
+      400031
     ],
     "sma20": [
       0,
@@ -726,7 +730,6 @@
       0,
       0,
       0,
-      10.719,
       10.716,
       10.716,
       10.749,
@@ -806,7 +809,8 @@
       11.027,
       11.057,
       11.085,
-      11.095
+      11.095,
+      11.108
     ],
     "sma50": [
       0,
@@ -858,7 +862,6 @@
       0,
       0,
       0,
-      10.915,
       10.896,
       10.878,
       10.864,
@@ -908,7 +911,8 @@
       10.734,
       10.753,
       10.776,
-      10.792
+      10.792,
+      10.813
     ]
   }
 }
