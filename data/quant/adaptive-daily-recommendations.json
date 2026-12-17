@@ -1,7 +1,7 @@
 {
   "schemaVersion": "13.5.0",
-  "generatedAt": "2026-12-16T22:23:18.407Z",
-  "sessionId": "2026-12-15",
+  "generatedAt": "2026-12-17T19:23:37.523Z",
+  "sessionId": "2026-12-16",
   "liveExecutionEnabled": false,
   "status": "CONDITIONAL_WATCH_ONLY",
   "statusLabelAr": "مراقبة مشروطة فقط",
@@ -10,17 +10,17 @@
     "labelAr": "اتجاه سوق هابط",
     "basedOn": "equal-weight market breadth proxy from stored daily histories",
     "symbolsMeasured": 196,
-    "aboveSma20Pct": 16.84,
-    "aboveSma50Pct": 17.86,
-    "advancersPct": 40.82,
-    "medianReturn20Pct": -7.326,
-    "medianAtrPct": 4.759
+    "aboveSma20Pct": 14.29,
+    "aboveSma50Pct": 15.82,
+    "advancersPct": 18.37,
+    "medianReturn20Pct": -9.12,
+    "medianAtrPct": 4.697
   },
   "counts": {
     "sourcePaperCandidates": 0,
-    "sourceWatchCandidates": 20,
+    "sourceWatchCandidates": 15,
     "adaptivePaperCandidates": 0,
-    "conditionalWatch": 20,
+    "conditionalWatch": 15,
     "activeStrategies": 0,
     "pausedStrategies": 0,
     "newSignalsRegistered": 0,
@@ -30,28 +30,28 @@
   "paperCandidates": [],
   "conditionalWatch": [
     {
-      "ticker": "MMAT",
-      "companyNameAr": "مرسى مرسى علم للتنمية السياحية",
-      "companyNameEn": "Marsa Marsa Alam For Tourism Development",
+      "ticker": "FAIT",
+      "companyNameAr": "بنك فيصل الإسلامي",
+      "companyNameEn": "Faisal Islamic Bank of Egypt",
       "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "NEAR_TRIGGER",
       "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "breakout",
-      "strategyLabelAr": "اختراق مؤكد",
-      "variantId": "early",
-      "recommendationScore": 88.3,
-      "rawSignalScore": 96.3,
+      "strategyId": "pullback",
+      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+      "variantId": "wide",
+      "recommendationScore": 82.5,
+      "rawSignalScore": 90.8,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 5.29,
+      "price": 47.48,
       "plan": {
-        "entryLow": 5.2626,
-        "entryHigh": 5.3243,
-        "stopLoss": 5.0023,
-        "target1": 5.8175,
-        "target2": 6.0504,
-        "riskPct": 5.5,
+        "entryLow": 47.2956,
+        "entryHigh": 47.7105,
+        "stopLoss": 45.4272,
+        "target1": 51.2395,
+        "target2": 52.9002,
+        "riskPct": 4.37,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
         "maximumHoldingSessions": 10,
@@ -62,23 +62,105 @@
         ]
       },
       "indicators": {
-        "return5Pct": 7.739,
-        "return20Pct": 10.438,
-        "relativeStrength20Pct": 20.086,
-        "rsi14": 69.24,
-        "atrPct": 4.318,
-        "volumeRatio20": 2.836,
-        "averageTurnover20Egp": 655381,
-        "sma20": 4.786,
-        "sma50": 4.63,
-        "support20": 4.35,
-        "resistance20": 5.1
+        "return5Pct": -1.104,
+        "return20Pct": 1.345,
+        "relativeStrength20Pct": 11.413,
+        "rsi14": 55.09,
+        "atrPct": 3.237,
+        "volumeRatio20": 0.998,
+        "averageTurnover20Egp": 2583281,
+        "sma20": 47.3125,
+        "sma50": 45.3748,
+        "support20": 44.4,
+        "resistance20": 50.93
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 75,
+        "historyConfidence": 73.45,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "نشاط الحجم الحالي",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "الاتجاه المتوسط صاعد",
+        "الاقتراب من متوسط 20",
+        "اختبار منطقة الدعم",
+        "RSI مناسب للارتداد",
+        "تحسن RSI",
+        "سيولة كافية"
+      ],
+      "failedConditions": [],
+      "reasonAr": "الإشارة الفنية متحققة، لكنها بقيت للمراقبة بسبب حالة النموذج أو السوق أو الأهلية.",
+      "adaptive": {
+        "proximityPct": 89.6,
+        "strategyHealthStatus": "RESEARCH_ONLY",
+        "strategyHealthScore": 13.6,
+        "minimumRequiredScore": 85,
+        "scoreGap": 2.5,
+        "calibratedVariantId": "wide",
+        "riskScale": 0,
+        "missingRequirementsAr": [
+          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+          "تحتاج 2.5 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف."
+        ],
+        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+      }
+    },
+    {
+      "ticker": "SNFC",
+      "companyNameAr": "الشرقية الوطنية للأمن الغذائي",
+      "companyNameEn": "Sharkia National Company for Food Security",
+      "sector": null,
+      "signalDate": "2026-12-16",
+      "status": "NEAR_TRIGGER",
+      "statusLabelAr": "قريب من اكتمال الإشارة",
+      "strategyId": "breakout",
+      "strategyLabelAr": "اختراق مؤكد",
+      "variantId": "early",
+      "recommendationScore": 76.9,
+      "rawSignalScore": 85.3,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BEARISH",
+      "price": 12.22,
+      "plan": {
+        "entryLow": 12.1864,
+        "entryHigh": 12.262,
+        "stopLoss": 11.8037,
+        "target1": 12.9811,
+        "target2": 13.3175,
+        "riskPct": 3.44,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": 3.209,
+        "return20Pct": 8.237,
+        "relativeStrength20Pct": 18.306,
+        "rsi14": 72.1,
+        "atrPct": 2.293,
+        "volumeRatio20": 2.612,
+        "averageTurnover20Egp": 10138639,
+        "sma20": 11.5575,
+        "sma50": 11.3182,
+        "support20": 11.13,
+        "resistance20": 12.18
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.15,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -96,203 +178,43 @@
       "failedConditions": [],
       "reasonAr": "الإشارة الفنية متحققة، لكنها بقيت للمراقبة بسبب حالة النموذج أو السوق أو الأهلية.",
       "adaptive": {
-        "proximityPct": 92.7,
+        "proximityPct": 88.3,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 9.7,
+        "strategyHealthScore": 11.9,
         "minimumRequiredScore": 83,
-        "scoreGap": 0,
+        "scoreGap": 6.1,
         "calibratedVariantId": "early",
         "riskScale": 0,
         "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن."
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "CCRS",
-      "companyNameAr": "الخليجية الكندية للاستثمار العقاري",
-      "companyNameEn": "Gulf Canadian Company for Arab Real Estate Investment",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 87.6,
-      "rawSignalScore": 95.9,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 2.35,
-      "plan": {
-        "entryLow": 2.3359,
-        "entryHigh": 2.3711,
-        "stopLoss": 2.2241,
-        "target1": 2.5865,
-        "target2": 2.6901,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 6.818,
-        "return20Pct": 40.719,
-        "relativeStrength20Pct": 50.366,
-        "rsi14": 59.59,
-        "atrPct": 7.275,
-        "volumeRatio20": 1.124,
-        "averageTurnover20Egp": 29122012,
-        "sma20": 2.1655,
-        "sma50": 2.1504,
-        "support20": 1.59,
-        "resistance20": 2.58
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.6,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ترتيب الاتجاه",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "دعم الحجم",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [],
-      "reasonAr": "الإشارة الفنية متحققة، لكنها بقيت للمراقبة بسبب حالة النموذج أو السوق أو الأهلية.",
-      "adaptive": {
-        "proximityPct": 91.5,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
-        "minimumRequiredScore": 85,
-        "scoreGap": 0,
-        "calibratedVariantId": "balanced",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن."
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "SAUD",
-      "companyNameAr": "بنك البركة مصر",
-      "companyNameEn": "alBaraka Bank Egypt",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 82.4,
-      "rawSignalScore": 90.8,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 23.29,
-      "plan": {
-        "entryLow": 23.1795,
-        "entryHigh": 23.4281,
-        "stopLoss": 22.0603,
-        "target1": 25.5421,
-        "target2": 26.537,
-        "riskPct": 5.336,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 3.19,
-        "return20Pct": 5.767,
-        "relativeStrength20Pct": 15.415,
-        "rsi14": 56.35,
-        "atrPct": 3.953,
-        "volumeRatio20": 0.871,
-        "averageTurnover20Egp": 62472529,
-        "sma20": 22.7835,
-        "sma50": 22.258,
-        "support20": 21.7,
-        "resistance20": 24.65
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ترتيب الاتجاه",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "دعم الحجم",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [],
-      "reasonAr": "الإشارة الفنية متحققة، لكنها بقيت للمراقبة بسبب حالة النموذج أو السوق أو الأهلية.",
-      "adaptive": {
-        "proximityPct": 89.6,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
-        "minimumRequiredScore": 85,
-        "scoreGap": 2.6,
-        "calibratedVariantId": "balanced",
-        "riskScale": 0,
-        "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 2.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف."
+          "تحتاج 6.1 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف."
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
     },
     {
-      "ticker": "ARAB",
-      "companyNameAr": "المطورون العرب القابضة",
-      "companyNameEn": "Arab Developers Holding",
+      "ticker": "ETEL",
+      "companyNameAr": "المصرية للاتصالات",
+      "companyNameEn": "Telecom Egypt",
       "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "NEAR_TRIGGER",
       "statusLabelAr": "قريب من اكتمال الإشارة",
       "strategyId": "trend_follow",
       "strategyLabelAr": "اتجاه قوي مع سيولة",
       "variantId": "balanced",
-      "recommendationScore": 77.3,
+      "recommendationScore": 77.4,
       "rawSignalScore": 85.9,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 0.269,
+      "price": 137.5,
       "plan": {
-        "entryLow": 0.2676,
-        "entryHigh": 0.2707,
-        "stopLoss": 0.2544,
-        "target1": 0.2958,
-        "target2": 0.3077,
-        "riskPct": 5.5,
+        "entryLow": 136.8905,
+        "entryHigh": 138.2619,
+        "stopLoss": 130.715,
+        "target1": 149.9264,
+        "target2": 155.4154,
+        "riskPct": 4.987,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
         "maximumHoldingSessions": 10,
@@ -303,23 +225,23 @@
         ]
       },
       "indicators": {
-        "return5Pct": 3.065,
-        "return20Pct": 3.861,
-        "relativeStrength20Pct": 13.508,
-        "rsi14": 55.93,
-        "atrPct": 4.295,
-        "volumeRatio20": 0.767,
-        "averageTurnover20Egp": 68231019,
-        "sma20": 0.2625,
-        "sma50": 0.2548,
-        "support20": 0.244,
-        "resistance20": 0.289
+        "return5Pct": 2.041,
+        "return20Pct": 1.844,
+        "relativeStrength20Pct": 11.912,
+        "rsi14": 54.95,
+        "atrPct": 3.694,
+        "volumeRatio20": 0.606,
+        "averageTurnover20Egp": 511277641,
+        "sma20": 135.8305,
+        "sma50": 135.3434,
+        "support20": 129.03,
+        "resistance20": 147
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 71.95,
+        "historyConfidence": 72.4,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -334,48 +256,48 @@
         "مساحة حتى المقاومة"
       ],
       "failedConditions": [
-        "دعم الحجم: 0.77"
+        "دعم الحجم: 0.61"
       ],
       "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
       "adaptive": {
-        "proximityPct": 83.5,
+        "proximityPct": 83.6,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
+        "strategyHealthScore": 15.8,
         "minimumRequiredScore": 85,
-        "scoreGap": 7.7,
+        "scoreGap": 7.6,
         "calibratedVariantId": "balanced",
         "riskScale": 0,
         "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 7.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "دعم الحجم: 0.77"
+          "تحتاج 7.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "دعم الحجم: 0.61"
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
     },
     {
-      "ticker": "FAIT",
-      "companyNameAr": "بنك فيصل الإسلامي",
-      "companyNameEn": "Faisal Islamic Bank of Egypt",
+      "ticker": "AIFI",
+      "companyNameAr": null,
+      "companyNameEn": "50], 1 Atlas For Investment and Food Industries",
       "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "NEAR_TRIGGER",
       "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 69.9,
-      "rawSignalScore": 78.2,
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 81.5,
+      "rawSignalScore": 89.8,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 47.15,
+      "price": 2.7,
       "plan": {
-        "entryLow": 46.9638,
-        "entryHigh": 47.3827,
-        "stopLoss": 45.078,
-        "target1": 50.9447,
-        "target2": 52.621,
-        "riskPct": 4.442,
+        "entryLow": 2.6858,
+        "entryHigh": 2.7178,
+        "stopLoss": 2.5532,
+        "target1": 2.9693,
+        "target2": 3.0881,
+        "riskPct": 5.5,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
         "maximumHoldingSessions": 10,
@@ -386,23 +308,191 @@
         ]
       },
       "indicators": {
-        "return5Pct": -1.771,
-        "return20Pct": 4.337,
-        "relativeStrength20Pct": 13.985,
-        "rsi14": 53.12,
-        "atrPct": 3.29,
-        "volumeRatio20": 1.057,
-        "averageTurnover20Egp": 2639123,
-        "sma20": 47.281,
-        "sma50": 45.3668,
-        "support20": 44.4,
-        "resistance20": 50.93
+        "return5Pct": 3.448,
+        "return20Pct": 5.882,
+        "relativeStrength20Pct": 15.95,
+        "rsi14": 61.35,
+        "atrPct": 4.387,
+        "volumeRatio20": 0.584,
+        "averageTurnover20Egp": 32736455,
+        "sma20": 2.5995,
+        "sma50": 2.3074,
+        "support20": 2.39,
+        "resistance20": 2.84
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 73.45,
+        "historyConfidence": 73.5,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "ترتيب الاتجاه",
+        "ميل متوسط 20",
+        "منطقة RSI",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "نشاط الحجم الحالي: 0.58",
+        "دعم الحجم: 0.58"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+      "adaptive": {
+        "proximityPct": 81.1,
+        "strategyHealthStatus": "RESEARCH_ONLY",
+        "strategyHealthScore": 15.8,
+        "minimumRequiredScore": 85,
+        "scoreGap": 3.5,
+        "calibratedVariantId": "balanced",
+        "riskScale": 0,
+        "missingRequirementsAr": [
+          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+          "تحتاج 3.5 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.58",
+          "دعم الحجم: 0.58"
+        ],
+        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+      }
+    },
+    {
+      "ticker": "CCRS",
+      "companyNameAr": "الخليجية الكندية للاستثمار العقاري",
+      "companyNameEn": "Gulf Canadian Company for Arab Real Estate Investment",
+      "sector": null,
+      "signalDate": "2026-12-16",
+      "status": "NEAR_TRIGGER",
+      "statusLabelAr": "قريب من اكتمال الإشارة",
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 79.7,
+      "rawSignalScore": 88,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BEARISH",
+      "price": 2.3,
+      "plan": {
+        "entryLow": 2.2862,
+        "entryHigh": 2.3207,
+        "stopLoss": 2.1768,
+        "target1": 2.5315,
+        "target2": 2.6328,
+        "riskPct": 5.5,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -2.542,
+        "return20Pct": 13.861,
+        "relativeStrength20Pct": 23.93,
+        "rsi14": 56.63,
+        "atrPct": 7.274,
+        "volumeRatio20": 0.569,
+        "averageTurnover20Egp": 28117571,
+        "sma20": 2.1795,
+        "sma50": 2.144,
+        "support20": 1.85,
+        "resistance20": 2.58
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.6,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-16"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "ترتيب الاتجاه",
+        "ميل متوسط 20",
+        "منطقة RSI",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "نشاط الحجم الحالي: 0.57",
+        "دعم الحجم: 0.57"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+      "adaptive": {
+        "proximityPct": 80.5,
+        "strategyHealthStatus": "RESEARCH_ONLY",
+        "strategyHealthScore": 15.8,
+        "minimumRequiredScore": 85,
+        "scoreGap": 5.3,
+        "calibratedVariantId": "balanced",
+        "riskScale": 0,
+        "missingRequirementsAr": [
+          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+          "تحتاج 5.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.57",
+          "دعم الحجم: 0.57"
+        ],
+        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+      }
+    },
+    {
+      "ticker": "MOSC",
+      "companyNameAr": "مصر للزيوت والصابون",
+      "companyNameEn": "Misr Oils & Soap",
+      "sector": null,
+      "signalDate": "2026-12-16",
+      "status": "NEAR_TRIGGER",
+      "statusLabelAr": "قريب من اكتمال الإشارة",
+      "strategyId": "pullback",
+      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+      "variantId": "wide",
+      "recommendationScore": 63.2,
+      "rawSignalScore": 71.6,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BEARISH",
+      "price": 275.97,
+      "plan": {
+        "entryLow": 274.3142,
+        "entryHigh": 278.3517,
+        "stopLoss": 261.1346,
+        "target1": 303.6899,
+        "target2": 315.8486,
+        "riskPct": 5.5,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -1.51,
+        "return20Pct": -4.753,
+        "relativeStrength20Pct": 5.316,
+        "rsi14": 49.63,
+        "atrPct": 5.754,
+        "volumeRatio20": 0.813,
+        "averageTurnover20Egp": 7600365,
+        "sma20": 280.078,
+        "sma50": 273.9942,
+        "support20": 258.05,
+        "resistance20": 309.1
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.15,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -418,355 +508,21 @@
         "سيولة كافية"
       ],
       "failedConditions": [
-        "تحسن RSI: 57.1 → 53.1"
+        "تحسن RSI: 49.9 → 49.6"
       ],
       "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 81.4,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
-        "minimumRequiredScore": 85,
-        "scoreGap": 15.1,
-        "calibratedVariantId": "wide",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 15.1 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "تحسن RSI: 57.1 → 53.1"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "ICID",
-      "companyNameAr": "الدولية للاستثمار والتنمية",
-      "companyNameEn": "International Co. For Investment & Development",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "breakout",
-      "strategyLabelAr": "اختراق مؤكد",
-      "variantId": "early",
-      "recommendationScore": 69,
-      "rawSignalScore": 77.3,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 19.2,
-      "plan": {
-        "entryLow": 19.1011,
-        "entryHigh": 19.3237,
-        "stopLoss": 18.1557,
-        "target1": 21.1144,
-        "target2": 21.9597,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 10.535,
-        "return20Pct": 11.047,
-        "relativeStrength20Pct": 20.694,
-        "rsi14": 67.88,
-        "atrPct": 4.294,
-        "volumeRatio20": 2.393,
-        "averageTurnover20Egp": 3331542,
-        "sma20": 17.543,
-        "sma50": 17.6036,
-        "support20": 16.01,
-        "resistance20": 18.5
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.45,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "اختراق مقاومة 20 جلسة",
-        "حجم يؤكد الاختراق",
-        "منطقة RSI",
-        "إغلاق إيجابي"
-      ],
-      "failedConditions": [
-        "اتجاه داعم للاختراق: لم يتحقق"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اختراق مؤكد، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 81.4,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 9.7,
-        "minimumRequiredScore": 83,
-        "scoreGap": 14,
-        "calibratedVariantId": "early",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 14 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "اتجاه داعم للاختراق: لم يتحقق"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "ETRS",
-      "companyNameAr": "إيجيترانس",
-      "companyNameEn": "Egyptian Transport & Commercial Services EGYTRANS NOSCO",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 69.2,
-      "rawSignalScore": 77.5,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 11.14,
-      "plan": {
-        "entryLow": 11.0915,
-        "entryHigh": 11.2006,
-        "stopLoss": 10.5558,
-        "target1": 12.2085,
-        "target2": 12.6806,
-        "riskPct": 5.295,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 1.181,
-        "return20Pct": 1.735,
-        "relativeStrength20Pct": 11.382,
-        "rsi14": 52.1,
-        "atrPct": 3.627,
-        "volumeRatio20": 0.764,
-        "averageTurnover20Egp": 18310689,
-        "sma20": 11.0945,
-        "sma50": 10.7916,
-        "support20": 10.61,
-        "resistance20": 11.75
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.3,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "نشاط الحجم الحالي",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ترتيب الاتجاه",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "دعم الحجم: 0.76"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 80.8,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
-        "minimumRequiredScore": 85,
-        "scoreGap": 15.8,
-        "calibratedVariantId": "balanced",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 15.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "دعم الحجم: 0.76"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "ETEL",
-      "companyNameAr": "المصرية للاتصالات",
-      "companyNameEn": "Telecom Egypt",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 76,
-      "rawSignalScore": 84.5,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 136.9,
-      "plan": {
-        "entryLow": 136.2791,
-        "entryHigh": 137.6761,
-        "stopLoss": 129.9889,
-        "target1": 149.5572,
-        "target2": 155.1482,
-        "riskPct": 5.102,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 3.165,
-        "return20Pct": 5.551,
-        "relativeStrength20Pct": 15.199,
-        "rsi14": 54.15,
-        "atrPct": 3.779,
-        "volumeRatio20": 0.416,
-        "averageTurnover20Egp": 504222955,
-        "sma20": 135.706,
-        "sma50": 135.1334,
-        "support20": 126,
-        "resistance20": 147
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 72.4,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ترتيب الاتجاه",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.42",
-        "دعم الحجم: 0.42"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
       "adaptive": {
         "proximityPct": 79,
         "strategyHealthStatus": "RESEARCH_ONLY",
         "strategyHealthScore": 13.6,
         "minimumRequiredScore": 85,
-        "scoreGap": 9,
-        "calibratedVariantId": "balanced",
+        "scoreGap": 21.8,
+        "calibratedVariantId": "wide",
         "riskScale": 0,
         "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.42",
-          "دعم الحجم: 0.42"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "ZEOT",
-      "companyNameAr": "الزيوت المستخلصة",
-      "companyNameEn": "Extracted Oil & Derivatives",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 75.5,
-      "rawSignalScore": 84,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 12.78,
-      "plan": {
-        "entryLow": 12.7033,
-        "entryHigh": 12.895,
-        "stopLoss": 12.0952,
-        "target1": 14.0663,
-        "target2": 14.6295,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -0.545,
-        "return20Pct": 4.84,
-        "relativeStrength20Pct": 14.487,
-        "rsi14": 53.32,
-        "atrPct": 6.544,
-        "volumeRatio20": 0.439,
-        "averageTurnover20Egp": 17883533,
-        "sma20": 12.6455,
-        "sma50": 11.872,
-        "support20": 10.75,
-        "resistance20": 13.98
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 72.55,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ترتيب الاتجاه",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.44",
-        "دعم الحجم: 0.44"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 78.8,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
-        "minimumRequiredScore": 85,
-        "scoreGap": 9.5,
-        "calibratedVariantId": "balanced",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 9.5 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.44",
-          "دعم الحجم: 0.44"
+          "تحتاج 21.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "تحسن RSI: 49.9 → 49.6"
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
@@ -776,7 +532,7 @@
       "companyNameAr": "النصر لتصنيع الحاصلات الزراعية",
       "companyNameEn": "El Nasr Manufacturing Agricultural Crops",
       "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "NEAR_TRIGGER",
       "statusLabelAr": "قريب من اكتمال الإشارة",
       "strategyId": "trend_follow",
@@ -788,12 +544,12 @@
       "marketRegime": "BEARISH",
       "price": 41.28,
       "plan": {
-        "entryLow": 41.1285,
-        "entryHigh": 41.4694,
-        "stopLoss": 39.5939,
-        "target1": 44.3679,
-        "target2": 45.7319,
-        "riskPct": 4.128,
+        "entryLow": 41.1393,
+        "entryHigh": 41.4558,
+        "stopLoss": 39.7144,
+        "target1": 44.1473,
+        "target2": 45.4138,
+        "riskPct": 3.834,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
         "maximumHoldingSessions": 10,
@@ -805,14 +561,14 @@
       },
       "indicators": {
         "return5Pct": 0,
-        "return20Pct": 17.206,
-        "relativeStrength20Pct": 26.853,
+        "return20Pct": 11.628,
+        "relativeStrength20Pct": 21.696,
         "rsi14": 63.56,
-        "atrPct": 3.058,
+        "atrPct": 2.84,
         "volumeRatio20": 0,
-        "averageTurnover20Egp": 736965,
-        "sma20": 40.6165,
-        "sma50": 38.0966,
+        "averageTurnover20Egp": 589940,
+        "sma20": 40.8315,
+        "sma50": 38.1646,
         "support20": 35.01,
         "resistance20": 44.2
       },
@@ -820,7 +576,7 @@
         "historySessions": 100,
         "historyConfidence": 74.25,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -841,7 +597,7 @@
       "adaptive": {
         "proximityPct": 78.6,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
+        "strategyHealthScore": 15.8,
         "minimumRequiredScore": 85,
         "scoreGap": 10.9,
         "calibratedVariantId": "balanced",
@@ -856,27 +612,27 @@
       }
     },
     {
-      "ticker": "AIFI",
-      "companyNameAr": null,
-      "companyNameEn": "50], 1 Atlas For Investment and Food Industries",
+      "ticker": "AJWA",
+      "companyNameAr": "أجواء للصناعات الغذائية",
+      "companyNameEn": "AJWA For Food Industries Egypt",
       "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "NEAR_TRIGGER",
       "statusLabelAr": "قريب من اكتمال الإشارة",
-      "strategyId": "breakout",
-      "strategyLabelAr": "اختراق مؤكد",
-      "variantId": "early",
-      "recommendationScore": 71.4,
-      "rawSignalScore": 79.7,
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 73.8,
+      "rawSignalScore": 82.1,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 2.84,
+      "price": 305,
       "plan": {
-        "entryLow": 2.8262,
-        "entryHigh": 2.8573,
-        "stopLoss": 2.6854,
-        "target1": 3.1231,
-        "target2": 3.2481,
+        "entryLow": 303.3579,
+        "entryHigh": 307.0527,
+        "stopLoss": 288.419,
+        "target1": 335.4206,
+        "target2": 348.8496,
         "riskPct": 5.5,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
@@ -888,23 +644,23 @@
         ]
       },
       "indicators": {
-        "return5Pct": 8.812,
-        "return20Pct": 14.056,
-        "relativeStrength20Pct": 23.704,
-        "rsi14": 74.14,
-        "atrPct": 4.058,
-        "volumeRatio20": 0.566,
-        "averageTurnover20Egp": 37328209,
-        "sma20": 2.592,
-        "sma50": 2.3,
-        "support20": 2.39,
-        "resistance20": 2.79
+        "return5Pct": -1.31,
+        "return20Pct": 17.961,
+        "relativeStrength20Pct": 28.029,
+        "rsi14": 64.35,
+        "atrPct": 4.487,
+        "volumeRatio20": 0.054,
+        "averageTurnover20Egp": 62455327,
+        "sma20": 295.8575,
+        "sma50": 247.9358,
+        "support20": 232,
+        "resistance20": 327.7
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 73.5,
+        "historyConfidence": 73.3,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -912,29 +668,285 @@
         "جلسات حجم تداول صالحة",
         "توفر قياس المخاطرة",
         "القوة النسبية",
-        "اتجاه داعم للاختراق",
-        "اختراق مقاومة 20 جلسة",
+        "ترتيب الاتجاه",
+        "ميل متوسط 20",
         "منطقة RSI",
-        "إغلاق إيجابي"
+        "مساحة حتى المقاومة"
       ],
       "failedConditions": [
-        "نشاط الحجم الحالي: 0.57",
-        "حجم يؤكد الاختراق: 0.57"
+        "نشاط الحجم الحالي: 0.05",
+        "دعم الحجم: 0.05"
       ],
-      "reasonAr": "أقرب نموذج حالي هو اختراق مؤكد، لكن بعض الشروط لم تكتمل.",
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
       "adaptive": {
-        "proximityPct": 78.2,
+        "proximityPct": 78.4,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 9.7,
-        "minimumRequiredScore": 83,
-        "scoreGap": 11.6,
-        "calibratedVariantId": "early",
+        "strategyHealthScore": 15.8,
+        "minimumRequiredScore": 85,
+        "scoreGap": 11.2,
+        "calibratedVariantId": "balanced",
         "riskScale": 0,
         "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 11.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.57",
-          "حجم يؤكد الاختراق: 0.57"
+          "تحتاج 11.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.05",
+          "دعم الحجم: 0.05"
+        ],
+        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+      }
+    },
+    {
+      "ticker": "SAUD",
+      "companyNameAr": "بنك البركة مصر",
+      "companyNameEn": "alBaraka Bank Egypt",
+      "sector": null,
+      "signalDate": "2026-12-16",
+      "status": "NEAR_TRIGGER",
+      "statusLabelAr": "قريب من اكتمال الإشارة",
+      "strategyId": "trend_follow",
+      "strategyLabelAr": "اتجاه قوي مع سيولة",
+      "variantId": "balanced",
+      "recommendationScore": 73.3,
+      "rawSignalScore": 81.7,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BEARISH",
+      "price": 22.85,
+      "plan": {
+        "entryLow": 22.7414,
+        "entryHigh": 22.9857,
+        "stopLoss": 21.5833,
+        "target1": 25.168,
+        "target2": 26.1922,
+        "riskPct": 5.6,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -2.766,
+        "return20Pct": 2.928,
+        "relativeStrength20Pct": 12.996,
+        "rsi14": 52.19,
+        "atrPct": 3.96,
+        "volumeRatio20": 0.372,
+        "averageTurnover20Egp": 61943845,
+        "sma20": 22.816,
+        "sma50": 22.203,
+        "support20": 21.7,
+        "resistance20": 24.65
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.15,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-16"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "ترتيب الاتجاه",
+        "ميل متوسط 20",
+        "منطقة RSI",
+        "مساحة حتى المقاومة"
+      ],
+      "failedConditions": [
+        "نشاط الحجم الحالي: 0.37",
+        "دعم الحجم: 0.37"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+      "adaptive": {
+        "proximityPct": 78.2,
+        "strategyHealthStatus": "RESEARCH_ONLY",
+        "strategyHealthScore": 15.8,
+        "minimumRequiredScore": 85,
+        "scoreGap": 11.7,
+        "calibratedVariantId": "balanced",
+        "riskScale": 0,
+        "missingRequirementsAr": [
+          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+          "تحتاج 11.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.37",
+          "دعم الحجم: 0.37"
+        ],
+        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+      }
+    },
+    {
+      "ticker": "ETRS",
+      "companyNameAr": "إيجيترانس",
+      "companyNameEn": "Egyptian Transport & Commercial Services EGYTRANS NOSCO",
+      "sector": null,
+      "signalDate": "2026-12-16",
+      "status": "CONDITIONAL_WATCH",
+      "statusLabelAr": "مراقبة مشروطة",
+      "strategyId": "pullback",
+      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+      "variantId": "wide",
+      "recommendationScore": 67.1,
+      "rawSignalScore": 75.4,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BEARISH",
+      "price": 11.1,
+      "plan": {
+        "entryLow": 11.0527,
+        "entryHigh": 11.1591,
+        "stopLoss": 10.5597,
+        "target1": 12.0891,
+        "target2": 12.5261,
+        "riskPct": 4.918,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -0.448,
+        "return20Pct": 2.493,
+        "relativeStrength20Pct": 12.561,
+        "rsi14": 51.13,
+        "atrPct": 3.548,
+        "volumeRatio20": 0.244,
+        "averageTurnover20Egp": 18364646,
+        "sma20": 11.108,
+        "sma50": 10.8128,
+        "support20": 10.61,
+        "resistance20": 11.75
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.3,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-16"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "الاتجاه المتوسط صاعد",
+        "الاقتراب من متوسط 20",
+        "اختبار منطقة الدعم",
+        "RSI مناسب للارتداد"
+      ],
+      "failedConditions": [
+        "نشاط الحجم الحالي: 0.24",
+        "تحسن RSI: 52.1 → 51.1",
+        "سيولة كافية: 0.24"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+      "adaptive": {
+        "proximityPct": 72.9,
+        "strategyHealthStatus": "RESEARCH_ONLY",
+        "strategyHealthScore": 13.6,
+        "minimumRequiredScore": 85,
+        "scoreGap": 17.9,
+        "calibratedVariantId": "wide",
+        "riskScale": 0,
+        "missingRequirementsAr": [
+          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+          "تحتاج 17.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.24",
+          "تحسن RSI: 52.1 → 51.1",
+          "سيولة كافية: 0.24"
+        ],
+        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+      }
+    },
+    {
+      "ticker": "EFID",
+      "companyNameAr": "إيديتا للصناعات الغذائية",
+      "companyNameEn": "Edita Food Industries Company",
+      "sector": null,
+      "signalDate": "2026-12-16",
+      "status": "CONDITIONAL_WATCH",
+      "statusLabelAr": "مراقبة مشروطة",
+      "strategyId": "pullback",
+      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+      "variantId": "wide",
+      "recommendationScore": 64.3,
+      "rawSignalScore": 72.6,
+      "strategyValidationStatus": "RESEARCH_ONLY",
+      "marketRegime": "BEARISH",
+      "price": 20.9,
+      "plan": {
+        "entryLow": 20.8101,
+        "entryHigh": 21.0123,
+        "stopLoss": 19.8997,
+        "target1": 22.7321,
+        "target2": 23.5413,
+        "riskPct": 4.837,
+        "riskReward1": 1.8,
+        "validEntrySessions": 1,
+        "maximumHoldingSessions": 10,
+        "cancelConditionsAr": [
+          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
+          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
+          "الإشارة صالحة لجلسة دخول واحدة فقط."
+        ]
+      },
+      "indicators": {
+        "return5Pct": -1.878,
+        "return20Pct": 5.29,
+        "relativeStrength20Pct": 15.358,
+        "rsi14": 49.1,
+        "atrPct": 3.583,
+        "volumeRatio20": 0.356,
+        "averageTurnover20Egp": 41063220,
+        "sma20": 21.048,
+        "sma50": 20.7932,
+        "support20": 19.35,
+        "resistance20": 22.03
+      },
+      "dataQuality": {
+        "historySessions": 100,
+        "historyConfidence": 73.3,
+        "eligibilityStatus": "complete_recent",
+        "latestHistorySession": "2026-12-16"
+      },
+      "passedConditions": [
+        "اكتمال المؤشرات",
+        "متوسط قيمة التداول",
+        "جلسات حجم تداول صالحة",
+        "توفر قياس المخاطرة",
+        "القوة النسبية",
+        "الاتجاه المتوسط صاعد",
+        "الاقتراب من متوسط 20",
+        "اختبار منطقة الدعم",
+        "RSI مناسب للارتداد"
+      ],
+      "failedConditions": [
+        "نشاط الحجم الحالي: 0.36",
+        "تحسن RSI: 53.6 → 49.1",
+        "سيولة كافية: 0.36"
+      ],
+      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+      "adaptive": {
+        "proximityPct": 71.9,
+        "strategyHealthStatus": "RESEARCH_ONLY",
+        "strategyHealthScore": 13.6,
+        "minimumRequiredScore": 85,
+        "scoreGap": 20.7,
+        "calibratedVariantId": "wide",
+        "riskScale": 0,
+        "missingRequirementsAr": [
+          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+          "تحتاج 20.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.36",
+          "تحسن RSI: 53.6 → 49.1",
+          "سيولة كافية: 0.36"
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
@@ -944,24 +956,24 @@
       "companyNameAr": "الشرقية - إيسترن كومباني",
       "companyNameEn": "Eastern Company",
       "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
+      "signalDate": "2026-12-16",
+      "status": "CONDITIONAL_WATCH",
+      "statusLabelAr": "مراقبة مشروطة",
       "strategyId": "pullback",
       "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
       "variantId": "wide",
-      "recommendationScore": 71.1,
-      "rawSignalScore": 79.5,
+      "recommendationScore": 59.4,
+      "rawSignalScore": 67.8,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 34,
+      "price": 33.43,
       "plan": {
-        "entryLow": 33.8788,
-        "entryHigh": 34.1515,
-        "stopLoss": 32.3432,
-        "target1": 37.0247,
-        "target2": 38.3623,
-        "riskPct": 4.915,
+        "entryLow": 33.3094,
+        "entryHigh": 33.5807,
+        "stopLoss": 32.3877,
+        "target1": 35.3484,
+        "target2": 36.1943,
+        "riskPct": 3.162,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
         "maximumHoldingSessions": 10,
@@ -972,15 +984,15 @@
         ]
       },
       "indicators": {
-        "return5Pct": 1.493,
-        "return20Pct": 4.103,
-        "relativeStrength20Pct": 13.75,
-        "rsi14": 58.37,
-        "atrPct": 2.97,
-        "volumeRatio20": 0.079,
-        "averageTurnover20Egp": 388184703,
-        "sma20": 33.755,
-        "sma50": 31.474,
+        "return5Pct": -2.735,
+        "return20Pct": -0.506,
+        "relativeStrength20Pct": 9.562,
+        "rsi14": 52.45,
+        "atrPct": 3.005,
+        "volumeRatio20": 0.056,
+        "averageTurnover20Egp": 387628657,
+        "sma20": 33.7465,
+        "sma50": 31.507,
         "support20": 32.5,
         "resistance20": 36.09
       },
@@ -988,7 +1000,7 @@
         "historySessions": 100,
         "historyConfidence": 73.15,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -999,53 +1011,54 @@
         "الاتجاه المتوسط صاعد",
         "الاقتراب من متوسط 20",
         "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد",
-        "تحسن RSI"
+        "RSI مناسب للارتداد"
       ],
       "failedConditions": [
-        "نشاط الحجم الحالي: 0.08",
-        "سيولة كافية: 0.08"
+        "نشاط الحجم الحالي: 0.06",
+        "تحسن RSI: 58.4 → 52.4",
+        "سيولة كافية: 0.06"
       ],
       "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
       "adaptive": {
-        "proximityPct": 78.1,
+        "proximityPct": 70.2,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
+        "strategyHealthScore": 13.6,
         "minimumRequiredScore": 85,
-        "scoreGap": 13.9,
+        "scoreGap": 25.6,
         "calibratedVariantId": "wide",
         "riskScale": 0,
         "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 13.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.08",
-          "سيولة كافية: 0.08"
+          "تحتاج 25.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.06",
+          "تحسن RSI: 58.4 → 52.4",
+          "سيولة كافية: 0.06"
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
     },
     {
-      "ticker": "AJWA",
-      "companyNameAr": "أجواء للصناعات الغذائية",
-      "companyNameEn": "AJWA For Food Industries Egypt",
+      "ticker": "ARAB",
+      "companyNameAr": "المطورون العرب القابضة",
+      "companyNameEn": "Arab Developers Holding",
       "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "NEAR_TRIGGER",
-      "statusLabelAr": "قريب من اكتمال الإشارة",
+      "signalDate": "2026-12-16",
+      "status": "CONDITIONAL_WATCH",
+      "statusLabelAr": "مراقبة مشروطة",
       "strategyId": "trend_follow",
       "strategyLabelAr": "اتجاه قوي مع سيولة",
       "variantId": "balanced",
-      "recommendationScore": 72.9,
-      "rawSignalScore": 81.2,
+      "recommendationScore": 60.4,
+      "rawSignalScore": 69,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 308.18,
+      "price": 0.288,
       "plan": {
-        "entryLow": 306.4747,
-        "entryHigh": 310.3116,
-        "stopLoss": 291.4315,
-        "target1": 338.9241,
-        "target2": 352.4934,
+        "entryLow": 0.2865,
+        "entryHigh": 0.2899,
+        "stopLoss": 0.2723,
+        "target1": 0.3167,
+        "target2": 0.3294,
         "riskPct": 5.5,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
@@ -1057,23 +1070,23 @@
         ]
       },
       "indicators": {
-        "return5Pct": -2.14,
-        "return20Pct": 13.732,
-        "relativeStrength20Pct": 23.379,
-        "rsi14": 67.06,
-        "atrPct": 4.611,
-        "volumeRatio20": 0.183,
-        "averageTurnover20Egp": 63141803,
-        "sma20": 293.5355,
-        "sma50": 245.4208,
-        "support20": 232,
-        "resistance20": 327.7
+        "return5Pct": 9.924,
+        "return20Pct": 12.5,
+        "relativeStrength20Pct": 22.568,
+        "rsi14": 64.95,
+        "atrPct": 4.345,
+        "volumeRatio20": 0.048,
+        "averageTurnover20Egp": 64250074,
+        "sma20": 0.2641,
+        "sma50": 0.2563,
+        "support20": 0.244,
+        "resistance20": 0.289
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 73.3,
+        "historyConfidence": 71.95,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -1083,138 +1096,55 @@
         "القوة النسبية",
         "ترتيب الاتجاه",
         "ميل متوسط 20",
-        "منطقة RSI",
-        "مساحة حتى المقاومة"
+        "منطقة RSI"
       ],
       "failedConditions": [
-        "نشاط الحجم الحالي: 0.18",
-        "دعم الحجم: 0.18"
+        "نشاط الحجم الحالي: 0.05",
+        "دعم الحجم: 0.05",
+        "مساحة حتى المقاومة: 0.35"
       ],
       "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
       "adaptive": {
-        "proximityPct": 78,
+        "proximityPct": 69.3,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
+        "strategyHealthScore": 15.8,
         "minimumRequiredScore": 85,
-        "scoreGap": 12.1,
+        "scoreGap": 24.6,
         "calibratedVariantId": "balanced",
         "riskScale": 0,
         "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 12.1 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.18",
-          "دعم الحجم: 0.18"
+          "تحتاج 24.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "نشاط الحجم الحالي: 0.05",
+          "دعم الحجم: 0.05",
+          "مساحة حتى المقاومة: 0.35"
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
     },
     {
-      "ticker": "SNFC",
-      "companyNameAr": "الشرقية الوطنية للأمن الغذائي",
-      "companyNameEn": "Sharkia National Company for Food Security",
+      "ticker": "EPPK",
+      "companyNameAr": "الأهرام للطباعة والتغليف",
+      "companyNameEn": "El Ahram Co. For Printing And Packaging",
       "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "CONDITIONAL_WATCH",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "trend_follow",
-      "strategyLabelAr": "اتجاه قوي مع سيولة",
-      "variantId": "balanced",
-      "recommendationScore": 71.7,
-      "rawSignalScore": 80.1,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 11.84,
-      "plan": {
-        "entryLow": 11.809,
-        "entryHigh": 11.8788,
-        "stopLoss": 11.4945,
-        "target1": 12.4728,
-        "target2": 12.7523,
-        "riskPct": 2.95,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 0.424,
-        "return20Pct": 5.244,
-        "relativeStrength20Pct": 14.892,
-        "rsi14": 63.67,
-        "atrPct": 2.185,
-        "volumeRatio20": 0.428,
-        "averageTurnover20Egp": 9216457,
-        "sma20": 11.511,
-        "sma50": 11.3018,
-        "support20": 11.13,
-        "resistance20": 12.18
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "ترتيب الاتجاه",
-        "ميل متوسط 20",
-        "منطقة RSI",
-        "مساحة حتى المقاومة"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.43",
-        "دعم الحجم: 0.43"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 77.6,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13.6,
-        "minimumRequiredScore": 85,
-        "scoreGap": 13.3,
-        "calibratedVariantId": "balanced",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 13.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.43",
-          "دعم الحجم: 0.43"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "EFIH",
-      "companyNameAr": "إي فاينانس",
-      "companyNameEn": "e-finance for Digital and Financial Investments S.A.E.",
-      "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "CONDITIONAL_WATCH",
       "statusLabelAr": "مراقبة مشروطة",
       "strategyId": "pullback",
       "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
       "variantId": "wide",
-      "recommendationScore": 71.7,
-      "rawSignalScore": 80.1,
+      "recommendationScore": 66.8,
+      "rawSignalScore": 75,
       "strategyValidationStatus": "RESEARCH_ONLY",
       "marketRegime": "BEARISH",
-      "price": 23.9,
+      "price": 9.78,
       "plan": {
-        "entryLow": 23.7971,
-        "entryHigh": 24.0286,
-        "stopLoss": 22.9162,
-        "target1": 25.7068,
-        "target2": 26.5042,
-        "riskPct": 4.168,
+        "entryLow": 9.7624,
+        "entryHigh": 9.802,
+        "stopLoss": 9.5841,
+        "target1": 10.1388,
+        "target2": 10.2972,
+        "riskPct": 2.025,
         "riskReward1": 1.8,
         "validEntrySessions": 1,
         "maximumHoldingSessions": 10,
@@ -1225,400 +1155,57 @@
         ]
       },
       "indicators": {
-        "return5Pct": 1.228,
-        "return20Pct": 1.702,
-        "relativeStrength20Pct": 11.349,
-        "rsi14": 49.39,
-        "atrPct": 3.586,
-        "volumeRatio20": 0.312,
-        "averageTurnover20Egp": 40422996,
-        "sma20": 24.3705,
-        "sma50": 23.7108,
-        "support20": 23.01,
-        "resistance20": 26.18
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "الاتجاه المتوسط صاعد",
-        "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد",
-        "تحسن RSI"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.31",
-        "الاقتراب من متوسط 20: -1.93",
-        "سيولة كافية: 0.31"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 74.5,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
-        "minimumRequiredScore": 85,
-        "scoreGap": 13.3,
-        "calibratedVariantId": "wide",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 13.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.31",
-          "الاقتراب من متوسط 20: -1.93",
-          "سيولة كافية: 0.31"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "HRHO",
-      "companyNameAr": "إي إف جي القابضة",
-      "companyNameEn": "EFG Holding Company S.A.E",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "CONDITIONAL_WATCH",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 66.4,
-      "rawSignalScore": 74.7,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 25.24,
-      "plan": {
-        "entryLow": 25.1245,
-        "entryHigh": 25.3843,
-        "stopLoss": 23.9546,
-        "target1": 27.5942,
-        "target2": 28.634,
-        "riskPct": 5.147,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -5.113,
-        "return20Pct": -0.473,
-        "relativeStrength20Pct": 9.174,
-        "rsi14": 46.62,
-        "atrPct": 3.813,
-        "volumeRatio20": 0.539,
-        "averageTurnover20Egp": 155052005,
-        "sma20": 25.9475,
-        "sma50": 25.121,
-        "support20": 23.71,
-        "resistance20": 27.75
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.45,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "الاتجاه المتوسط صاعد",
-        "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد",
-        "تحسن RSI"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.54",
-        "الاقتراب من متوسط 20: -2.73",
-        "سيولة كافية: 0.54"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 72.7,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
-        "minimumRequiredScore": 85,
-        "scoreGap": 18.6,
-        "calibratedVariantId": "wide",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 18.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.54",
-          "الاقتراب من متوسط 20: -2.73",
-          "سيولة كافية: 0.54"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "RAKT",
-      "companyNameAr": "راكتا",
-      "companyNameEn": "Rakta Paper Manufacturing Company",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "CONDITIONAL_WATCH",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 65.7,
-      "rawSignalScore": 73.7,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 22.35,
-      "plan": {
-        "entryLow": 22.2159,
-        "entryHigh": 22.5351,
-        "stopLoss": 21.1449,
-        "target1": 24.5907,
-        "target2": 25.5752,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": 4.635,
+        "return5Pct": 0,
         "return20Pct": 0,
-        "relativeStrength20Pct": 9.647,
-        "rsi14": 51.36,
-        "atrPct": 5.522,
-        "volumeRatio20": 0.081,
-        "averageTurnover20Egp": 205548,
-        "sma20": 22.3195,
-        "sma50": 22.2914,
-        "support20": 20.3,
-        "resistance20": 23
+        "relativeStrength20Pct": 10.068,
+        "rsi14": 22.9,
+        "atrPct": 0.052,
+        "volumeRatio20": 0,
+        "averageTurnover20Egp": 0,
+        "sma20": 9.78,
+        "sma50": 9.78,
+        "support20": 9.78,
+        "resistance20": 9.78
       },
       "dataQuality": {
         "historySessions": 100,
-        "historyConfidence": 75,
+        "historyConfidence": 73.9,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
         "توفر قياس المخاطرة",
         "القوة النسبية",
         "الاتجاه المتوسط صاعد",
         "الاقتراب من متوسط 20",
         "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.08",
-        "تحسن RSI: 51.4 → 51.4",
-        "سيولة كافية: 0.08"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 72.7,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
-        "minimumRequiredScore": 85,
-        "scoreGap": 19.3,
-        "calibratedVariantId": "wide",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 19.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.08",
-          "تحسن RSI: 51.4 → 51.4",
-          "سيولة كافية: 0.08"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "TMGH",
-      "companyNameAr": "مجموعة طلعت مصطفى القابضة",
-      "companyNameEn": "Talaat Moustafa Group Holding",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "CONDITIONAL_WATCH",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 57.9,
-      "rawSignalScore": 66.3,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 84.62,
-      "plan": {
-        "entryLow": 84.2633,
-        "entryHigh": 85.0658,
-        "stopLoss": 80.6501,
-        "target1": 91.8907,
-        "target2": 95.1022,
-        "riskPct": 4.742,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -6.703,
-        "return20Pct": 8.487,
-        "relativeStrength20Pct": 18.134,
-        "rsi14": 48.02,
-        "atrPct": 3.512,
-        "volumeRatio20": 0.569,
-        "averageTurnover20Egp": 234612724,
-        "sma20": 84.4625,
-        "sma50": 87.0422,
-        "support20": 76.5,
-        "resistance20": 91.54
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "الاقتراب من متوسط 20",
-        "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد",
         "تحسن RSI"
       ],
       "failedConditions": [
-        "نشاط الحجم الحالي: 0.57",
-        "الاتجاه المتوسط صاعد: لم يتحقق",
-        "سيولة كافية: 0.57"
+        "متوسط قيمة التداول: 0",
+        "جلسات حجم تداول صالحة: 0",
+        "نشاط الحجم الحالي: 0",
+        "RSI مناسب للارتداد: 22.9",
+        "سيولة كافية: 0"
       ],
       "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
       "adaptive": {
-        "proximityPct": 69.7,
+        "proximityPct": 65.4,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
+        "strategyHealthScore": 13.6,
         "minimumRequiredScore": 85,
-        "scoreGap": 27.1,
+        "scoreGap": 18.2,
         "calibratedVariantId": "wide",
         "riskScale": 0,
         "missingRequirementsAr": [
           "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 27.1 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.57",
-          "الاتجاه المتوسط صاعد: لم يتحقق",
-          "سيولة كافية: 0.57"
-        ],
-        "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
-      }
-    },
-    {
-      "ticker": "MOSC",
-      "companyNameAr": "مصر للزيوت والصابون",
-      "companyNameEn": "Misr Oils & Soap",
-      "sector": null,
-      "signalDate": "2026-12-15",
-      "status": "CONDITIONAL_WATCH",
-      "statusLabelAr": "مراقبة مشروطة",
-      "strategyId": "pullback",
-      "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-      "variantId": "wide",
-      "recommendationScore": 57.8,
-      "rawSignalScore": 66.2,
-      "strategyValidationStatus": "RESEARCH_ONLY",
-      "marketRegime": "BEARISH",
-      "price": 276.36,
-      "plan": {
-        "entryLow": 274.7018,
-        "entryHigh": 278.7648,
-        "stopLoss": 261.513,
-        "target1": 304.1299,
-        "target2": 316.3062,
-        "riskPct": 5.5,
-        "riskReward1": 1.8,
-        "validEntrySessions": 1,
-        "maximumHoldingSessions": 10,
-        "cancelConditionsAr": [
-          "إلغاء الإشارة إذا افتتحت الجلسة التالية أعلى من الحد الأعلى للدخول بأكثر من 3%.",
-          "إلغاء الإشارة إذا كسر السعر وقف الخسارة قبل تنفيذ الدخول.",
-          "الإشارة صالحة لجلسة دخول واحدة فقط."
-        ]
-      },
-      "indicators": {
-        "return5Pct": -1.318,
-        "return20Pct": 3.123,
-        "relativeStrength20Pct": 12.771,
-        "rsi14": 49.87,
-        "atrPct": 5.801,
-        "volumeRatio20": 0.095,
-        "averageTurnover20Egp": 8258072,
-        "sma20": 280.7665,
-        "sma50": 274.6174,
-        "support20": 258.05,
-        "resistance20": 309.1
-      },
-      "dataQuality": {
-        "historySessions": 100,
-        "historyConfidence": 73.15,
-        "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
-      },
-      "passedConditions": [
-        "اكتمال المؤشرات",
-        "متوسط قيمة التداول",
-        "جلسات حجم تداول صالحة",
-        "توفر قياس المخاطرة",
-        "القوة النسبية",
-        "الاتجاه المتوسط صاعد",
-        "اختبار منطقة الدعم",
-        "RSI مناسب للارتداد"
-      ],
-      "failedConditions": [
-        "نشاط الحجم الحالي: 0.1",
-        "الاقتراب من متوسط 20: -1.57",
-        "تحسن RSI: 49.9 → 49.9",
-        "سيولة كافية: 0.1"
-      ],
-      "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
-      "adaptive": {
-        "proximityPct": 65.9,
-        "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
-        "minimumRequiredScore": 85,
-        "scoreGap": 27.2,
-        "calibratedVariantId": "wide",
-        "riskScale": 0,
-        "missingRequirementsAr": [
-          "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-          "تحتاج 27.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-          "نشاط الحجم الحالي: 0.1",
-          "الاقتراب من متوسط 20: -1.57",
-          "تحسن RSI: 49.9 → 49.9",
-          "سيولة كافية: 0.1"
+          "تحتاج 18.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+          "متوسط قيمة التداول: 0",
+          "جلسات حجم تداول صالحة: 0",
+          "نشاط الحجم الحالي: 0",
+          "RSI مناسب للارتداد: 22.9",
+          "سيولة كافية: 0"
         ],
         "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
       }
@@ -1628,7 +1215,7 @@
       "companyNameAr": "السعودية المصرية للاستثمار والتمويل",
       "companyNameEn": "Saudi Egyptian Investment & Finance",
       "sector": null,
-      "signalDate": "2026-12-15",
+      "signalDate": "2026-12-16",
       "status": "CONDITIONAL_WATCH",
       "statusLabelAr": "مراقبة مشروطة",
       "strategyId": "pullback",
@@ -1658,9 +1245,9 @@
       "indicators": {
         "return5Pct": 0,
         "return20Pct": 0,
-        "relativeStrength20Pct": 9.647,
+        "relativeStrength20Pct": 10.068,
         "rsi14": 51.85,
-        "atrPct": 0.417,
+        "atrPct": 0.387,
         "volumeRatio20": 0,
         "averageTurnover20Egp": 0,
         "sma20": 63.29,
@@ -1672,7 +1259,7 @@
         "historySessions": 100,
         "historyConfidence": 73.9,
         "eligibilityStatus": "complete_recent",
-        "latestHistorySession": "2026-12-15"
+        "latestHistorySession": "2026-12-16"
       },
       "passedConditions": [
         "اكتمال المؤشرات",
@@ -1694,7 +1281,7 @@
       "adaptive": {
         "proximityPct": 64.9,
         "strategyHealthStatus": "RESEARCH_ONLY",
-        "strategyHealthScore": 13,
+        "strategyHealthScore": 13.6,
         "minimumRequiredScore": 85,
         "scoreGap": 19.7,
         "calibratedVariantId": "wide",
