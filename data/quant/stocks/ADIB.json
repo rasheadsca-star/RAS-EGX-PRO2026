@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-17T19:42:26.942Z",
+  "generatedAt": "2026-12-20T19:17:23.687Z",
   "ticker": "ADIB",
   "companyNameAr": "مصرف أبو ظبي الإسلامي مصر",
   "companyNameEn": "Abu Dhabi Islamic Bank Egypt",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-16",
+  "sessionId": "2026-12-17",
   "latest": {
-    "date": "2026-12-16",
-    "open": 45.5,
-    "high": 45.74,
-    "low": 44.26,
-    "close": 44.32,
-    "volume": 1449284
+    "date": "2026-12-17",
+    "open": 44.32,
+    "high": 46.25,
+    "low": 44.32,
+    "close": 46.25,
+    "volume": 846503
   },
   "indicators": {
-    "close": 44.32,
-    "change1Pct": -2.593,
-    "return5Pct": -7.086,
-    "return20Pct": -8.807,
-    "return50Pct": -14.916,
-    "sma5": 45.72,
-    "sma20": 46.731,
-    "sma50": 47.72,
-    "ema9": 46.028,
-    "ema21": 46.633,
-    "rsi14": 41.345,
-    "macd": -0.583,
-    "macdSignal": -0.387,
-    "atr14": 1.203,
-    "atrPct": 2.714,
-    "averageVolume20": 772415.8,
-    "volumeRatio20": 1.876,
-    "averageTurnover20Egp": 36086977.323,
-    "volatility20Pct": 1.731,
+    "close": 46.25,
+    "change1Pct": 4.355,
+    "return5Pct": -2.795,
+    "return20Pct": -3.666,
+    "return50Pct": -11.075,
+    "sma5": 45.454,
+    "sma20": 46.643,
+    "sma50": 47.605,
+    "ema9": 46.072,
+    "ema21": 46.598,
+    "rsi14": 50.466,
+    "macd": -0.539,
+    "macdSignal": -0.418,
+    "atr14": 1.261,
+    "atrPct": 2.727,
+    "averageVolume20": 759678.75,
+    "volumeRatio20": 1.114,
+    "averageTurnover20Egp": 35400979.399,
+    "volatility20Pct": 2.01,
     "support20": 44.26,
     "resistance20": 49.75,
     "high50": 54.3,
     "low50": 43.16,
-    "distanceFromSupport20Pct": 0.136,
-    "relativeToResistance20Pct": -10.915,
-    "distanceFromHigh50Pct": -18.379
+    "distanceFromSupport20Pct": 4.496,
+    "relativeToResistance20Pct": -7.035,
+    "distanceFromHigh50Pct": -14.825
   },
   "technical": {
     "score": 22,
@@ -49,21 +49,45 @@
     "trendLabelAr": "اتجاه هابط"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 57.3,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "الاتجاه المتوسط صاعد: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 77,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 13.3,
+      "minimumRequiredScore": 85,
+      "scoreGap": 27.7,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 27.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "الاتجاه المتوسط صاعد: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 46.077,
+      "entryHigh": 46.467,
+      "stopLoss": 44.052,
+      "target1": 50.266,
+      "target2": 52.042,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-05",
-    "lastSession": "2026-12-16",
+    "firstSession": "2026-07-06",
+    "lastSession": "2026-12-17",
     "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-05",
       "2026-07-06",
       "2026-07-07",
       "2026-07-08",
@@ -170,10 +193,10 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "open": [
-      46.64,
       46.7,
       47,
       47.74,
@@ -272,10 +295,10 @@
       46.8,
       46,
       45.2,
-      45.5
+      45.5,
+      44.32
     ],
     "high": [
-      47.5,
       47.46,
       48.4,
       48,
@@ -374,10 +397,10 @@
       47,
       46.2,
       45.9,
-      45.74
+      45.74,
+      46.25
     ],
     "low": [
-      46.52,
       46.45,
       46.4,
       46,
@@ -476,10 +499,10 @@
       46,
       44.8,
       45,
-      44.26
+      44.26,
+      44.32
     ],
     "close": [
-      46.7,
       47,
       47.74,
       46.28,
@@ -578,10 +601,10 @@
       46,
       45.2,
       45.5,
-      44.32
+      44.32,
+      46.25
     ],
     "volume": [
-      881036,
       2022363,
       7191461,
       2705706,
@@ -680,7 +703,8 @@
       357081,
       627186,
       1684726,
-      1449284
+      1449284,
+      846503
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      48.55,
       48.833,
       49.074,
       49.291,
@@ -782,7 +805,8 @@
       47.335,
       47.12,
       46.945,
-      46.731
+      46.731,
+      46.643
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      51.338,
       51.444,
       51.584,
       51.686,
@@ -884,7 +907,8 @@
       48.137,
       47.993,
       47.876,
-      47.72
+      47.72,
+      47.605
     ]
   }
 }

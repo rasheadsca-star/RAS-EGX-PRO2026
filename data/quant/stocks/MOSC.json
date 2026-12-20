@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-17T19:42:27.052Z",
+  "generatedAt": "2026-12-20T19:17:23.871Z",
   "ticker": "MOSC",
   "companyNameAr": "مصر للزيوت والصابون",
   "companyNameEn": "Misr Oils & Soap",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-16",
+  "sessionId": "2026-12-17",
   "latest": {
-    "date": "2026-12-16",
-    "open": 276.36,
-    "high": 284,
-    "low": 270.1,
-    "close": 275.97,
-    "volume": 21354
+    "date": "2026-12-17",
+    "open": 275.97,
+    "high": 280,
+    "low": 273,
+    "close": 275.85,
+    "volume": 1205
   },
   "indicators": {
-    "close": 275.97,
-    "change1Pct": -0.141,
-    "return5Pct": -1.51,
-    "return20Pct": -4.753,
-    "return50Pct": -10.146,
-    "sma5": 276,
-    "sma20": 280.078,
-    "sma50": 273.994,
-    "ema9": 277.501,
-    "ema21": 276.727,
-    "rsi14": 25.817,
-    "macd": 1.069,
-    "macdSignal": 1.739,
-    "atr14": 11.8,
-    "atrPct": 4.276,
-    "averageVolume20": 24965.95,
-    "volumeRatio20": 0.855,
-    "averageTurnover20Egp": 7220346.477,
-    "volatility20Pct": 3.404,
+    "close": 275.85,
+    "change1Pct": -0.043,
+    "return5Pct": 0.679,
+    "return20Pct": -3.885,
+    "return50Pct": -10.751,
+    "sma5": 276.372,
+    "sma20": 279.52,
+    "sma50": 273.33,
+    "ema9": 277.17,
+    "ema21": 276.648,
+    "rsi14": 34.94,
+    "macd": 0.852,
+    "macdSignal": 1.562,
+    "atr14": 10.946,
+    "atrPct": 3.968,
+    "averageVolume20": 24153.75,
+    "volumeRatio20": 0.05,
+    "averageTurnover20Egp": 6986573.29,
+    "volatility20Pct": 3.4,
     "support20": 258.05,
     "resistance20": 309.1,
     "high50": 329,
     "low50": 198.01,
-    "distanceFromSupport20Pct": 6.944,
-    "relativeToResistance20Pct": -10.718,
-    "distanceFromHigh50Pct": -16.119
+    "distanceFromSupport20Pct": 6.898,
+    "relativeToResistance20Pct": -10.757,
+    "distanceFromHigh50Pct": -16.155
   },
   "technical": {
     "score": 50,
@@ -50,44 +50,48 @@
   },
   "recommendation": {
     "source": "V13.5",
-    "status": "NEAR_TRIGGER",
-    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
     "strategyId": "pullback",
     "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-    "recommendationScore": 63.2,
+    "recommendationScore": 58.7,
     "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
     "failedConditions": [
-      "تحسن RSI: 49.9 → 49.6"
+      "نشاط الحجم الحالي: 0.05",
+      "تحسن RSI: 49.6 → 49.5",
+      "سيولة كافية: 0.05"
     ],
     "adaptive": {
-      "proximityPct": 79,
+      "proximityPct": 69.9,
       "strategyHealthStatus": "RESEARCH_ONLY",
-      "strategyHealthScore": 13.6,
+      "strategyHealthScore": 13.3,
       "minimumRequiredScore": 85,
-      "scoreGap": 21.8,
+      "scoreGap": 26.3,
       "calibratedVariantId": "wide",
       "riskScale": 0,
       "missingRequirementsAr": [
         "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
-        "تحتاج 21.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
-        "تحسن RSI: 49.9 → 49.6"
+        "تحتاج 26.3 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.05",
+        "تحسن RSI: 49.6 → 49.5",
+        "سيولة كافية: 0.05"
       ],
       "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
     },
     "plan": {
-      "entryLow": 274.314,
-      "entryHigh": 278.352,
-      "stopLoss": 261.135,
-      "target1": 303.69,
-      "target2": 315.849,
+      "entryLow": 274.195,
+      "entryHigh": 278.137,
+      "stopLoss": 260.977,
+      "target1": 303.506,
+      "target2": 315.658,
       "riskReward1": 1.8,
       "maximumHoldingSessions": 10
     }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-17",
-    "lastSession": "2026-12-16",
+    "firstSession": "2026-06-18",
+    "lastSession": "2026-12-17",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -95,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-17",
       "2026-06-18",
       "2026-06-21",
       "2026-06-22",
@@ -194,10 +197,10 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "open": [
-      285.82,
       285.82,
       282.08,
       281.68,
@@ -296,10 +299,10 @@
       280.01,
       277.32,
       276.36,
-      276.36
+      276.36,
+      275.97
     ],
     "high": [
-      285.82,
       285.82,
       288.98,
       281.68,
@@ -398,10 +401,10 @@
       286,
       283.87,
       280,
-      284
+      284,
+      280
     ],
     "low": [
-      285.82,
       285.82,
       281,
       281.68,
@@ -500,10 +503,10 @@
       275,
       273,
       270,
-      270.1
+      270.1,
+      273
     ],
     "close": [
-      285.82,
       285.82,
       281.68,
       281.68,
@@ -602,10 +605,10 @@
       277.32,
       276.36,
       276.36,
-      275.97
+      275.97,
+      275.85
     ],
     "volume": [
-      0,
       0,
       10529,
       0,
@@ -704,7 +707,8 @@
       5944,
       20408,
       2721,
-      21354
+      21354,
+      1205
     ],
     "sma20": [
       0,
@@ -726,7 +730,6 @@
       0,
       0,
       0,
-      275.156,
       275.169,
       275.183,
       275.406,
@@ -806,7 +809,8 @@
       280.103,
       280.348,
       280.766,
-      280.078
+      280.078,
+      279.52
     ],
     "sma50": [
       0,
@@ -858,7 +862,6 @@
       0,
       0,
       0,
-      297.156,
       297.621,
       298.14,
       298.713,
@@ -908,7 +911,8 @@
       276.004,
       275.212,
       274.617,
-      273.994
+      273.994,
+      273.33
     ]
   }
 }

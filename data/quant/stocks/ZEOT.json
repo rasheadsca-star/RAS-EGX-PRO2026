@@ -1,77 +1,102 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-17T19:42:27.104Z",
+  "generatedAt": "2026-12-20T19:17:23.953Z",
   "ticker": "ZEOT",
   "companyNameAr": "الزيوت المستخلصة",
   "companyNameEn": "Extracted Oil & Derivatives",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-15",
+  "sessionId": "2026-12-17",
   "latest": {
-    "date": "2026-12-15",
-    "open": 12.97,
-    "high": 13.19,
-    "low": 11.7,
-    "close": 12.78,
-    "volume": 612445
+    "date": "2026-12-17",
+    "open": 12.9,
+    "high": 13.09,
+    "low": 12.81,
+    "close": 12.86,
+    "volume": 310417
   },
   "indicators": {
-    "close": 12.78,
-    "change1Pct": -1.465,
-    "return5Pct": -0.545,
-    "return20Pct": 4.84,
-    "return50Pct": -2.814,
-    "sma5": 12.97,
-    "sma20": 12.646,
-    "sma50": 11.872,
-    "ema9": 12.913,
-    "ema21": 12.581,
-    "rsi14": 54.751,
-    "macd": 0.363,
-    "macdSignal": 0.37,
-    "atr14": 0.741,
-    "atrPct": 5.801,
-    "averageVolume20": 1326188.6,
-    "volumeRatio20": 0.462,
-    "averageTurnover20Egp": 16989356.564,
-    "volatility20Pct": 4.361,
+    "close": 12.86,
+    "change1Pct": 0.626,
+    "return5Pct": 2.716,
+    "return20Pct": 8.799,
+    "return50Pct": -1.531,
+    "sma5": 13.038,
+    "sma20": 12.697,
+    "sma50": 11.868,
+    "ema9": 12.902,
+    "ema21": 12.607,
+    "rsi14": 43.662,
+    "macd": 0.338,
+    "macdSignal": 0.364,
+    "atr14": 0.648,
+    "atrPct": 5.038,
+    "averageVolume20": 1305322.45,
+    "volumeRatio20": 0.238,
+    "averageTurnover20Egp": 16758860.355,
+    "volatility20Pct": 4.292,
     "support20": 10.75,
     "resistance20": 13.98,
     "high50": 13.98,
     "low50": 8,
-    "distanceFromSupport20Pct": 18.884,
-    "relativeToResistance20Pct": -8.584,
-    "distanceFromHigh50Pct": -8.584
+    "distanceFromSupport20Pct": 19.628,
+    "relativeToResistance20Pct": -8.011,
+    "distanceFromHigh50Pct": -8.011
   },
   "technical": {
-    "score": 86,
+    "score": 80,
     "trendCode": "BULLISH",
     "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 74,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.23",
+      "دعم الحجم: 0.23"
+    ],
+    "adaptive": {
+      "proximityPct": 78.3,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 11,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 11 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.23",
+        "دعم الحجم: 0.23"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 12.783,
+      "entryHigh": 12.976,
+      "stopLoss": 12.171,
+      "target1": 14.154,
+      "target2": 14.721,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-06",
-    "lastSession": "2026-12-15",
-    "averageConfidence": 72.9,
+    "firstSession": "2026-07-08",
+    "lastSession": "2026-12-17",
+    "averageConfidence": 72.55,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-07-06",
       "2026-07-08",
       "2026-07-09",
       "2026-07-12",
@@ -170,10 +195,10 @@
       "2026-12-10",
       "2026-12-13",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-17"
     ],
     "open": [
-      11.12,
       11.22,
       11.04,
       11.1,
@@ -272,10 +297,10 @@
       12.52,
       13.13,
       13.45,
-      12.97
+      12.97,
+      12.9
     ],
     "high": [
-      11.35,
       11.3,
       11.19,
       11.39,
@@ -374,10 +399,10 @@
       13.48,
       13.45,
       13.74,
-      13.19
+      13.19,
+      13.09
     ],
     "low": [
-      11.1,
       10.91,
       10.94,
       11.1,
@@ -476,10 +501,10 @@
       12.4,
       12.81,
       12.6,
-      11.7
+      11.7,
+      12.81
     ],
     "close": [
-      11.1,
       11.04,
       11.1,
       11.3,
@@ -578,10 +603,10 @@
       13.13,
       13.45,
       12.97,
-      12.78
+      12.78,
+      12.86
     ],
     "volume": [
-      2431688,
       1428522,
       963637,
       1639396,
@@ -680,7 +705,8 @@
       1253892,
       922304,
       1123918,
-      612445
+      612445,
+      310417
     ],
     "sma20": [
       0,
@@ -702,7 +728,6 @@
       0,
       0,
       0,
-      11.751,
       11.822,
       11.896,
       11.967,
@@ -782,7 +807,8 @@
       12.441,
       12.537,
       12.616,
-      12.646
+      12.646,
+      12.697
     ],
     "sma50": [
       0,
@@ -834,7 +860,6 @@
       0,
       0,
       0,
-      12.831,
       12.871,
       12.904,
       12.917,
@@ -884,7 +909,8 @@
       11.875,
       11.883,
       11.879,
-      11.872
+      11.872,
+      11.868
     ]
   }
 }

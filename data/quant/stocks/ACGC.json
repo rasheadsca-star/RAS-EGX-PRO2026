@@ -1,69 +1,95 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-17T19:42:26.939Z",
+  "generatedAt": "2026-12-20T19:17:23.683Z",
   "ticker": "ACGC",
   "companyNameAr": "العربية لحليج الأقطان",
   "companyNameEn": "Arabia Cotton Ginning Company",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-16",
+  "sessionId": "2026-12-17",
   "latest": {
-    "date": "2026-12-16",
-    "open": 13.32,
-    "high": 13.52,
-    "low": 13.22,
-    "close": 13.36,
-    "volume": 100025
+    "date": "2026-12-17",
+    "open": 13.36,
+    "high": 13.6,
+    "low": 12.81,
+    "close": 13.6,
+    "volume": 208174
   },
   "indicators": {
-    "close": 13.36,
-    "change1Pct": 0.3,
-    "return5Pct": -1.402,
-    "return20Pct": -4.775,
-    "return50Pct": -6.443,
-    "sma5": 13.49,
-    "sma20": 13.591,
-    "sma50": 13.581,
-    "ema9": 13.499,
-    "ema21": 13.54,
-    "rsi14": 46.277,
-    "macd": -0.023,
-    "macdSignal": 0.012,
-    "atr14": 0.451,
-    "atrPct": 3.374,
-    "averageVolume20": 581295.35,
-    "volumeRatio20": 0.172,
-    "averageTurnover20Egp": 7938442.84,
-    "volatility20Pct": 1.428,
-    "support20": 12.95,
+    "close": 13.6,
+    "change1Pct": 1.796,
+    "return5Pct": -0.657,
+    "return20Pct": 0.443,
+    "return50Pct": -1.521,
+    "sma5": 13.472,
+    "sma20": 13.594,
+    "sma50": 13.576,
+    "ema9": 13.519,
+    "ema21": 13.545,
+    "rsi14": 38.037,
+    "macd": -0.015,
+    "macdSignal": 0.007,
+    "atr14": 0.472,
+    "atrPct": 3.472,
+    "averageVolume20": 566862.95,
+    "volumeRatio20": 0.367,
+    "averageTurnover20Egp": 7743652.666,
+    "volatility20Pct": 1.282,
+    "support20": 12.81,
     "resistance20": 14.1,
     "high50": 14.87,
     "low50": 11.6,
-    "distanceFromSupport20Pct": 3.166,
-    "relativeToResistance20Pct": -5.248,
-    "distanceFromHigh50Pct": -10.155
+    "distanceFromSupport20Pct": 6.167,
+    "relativeToResistance20Pct": -3.546,
+    "distanceFromHigh50Pct": -8.541
   },
   "technical": {
-    "score": 42,
+    "score": 66,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 83,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.35",
+      "سيولة كافية: 0.35"
+    ],
+    "adaptive": {
+      "proximityPct": 82.4,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 13.3,
+      "minimumRequiredScore": 85,
+      "scoreGap": 2,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.35",
+        "سيولة كافية: 0.35"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 13.54,
+      "entryHigh": 13.675,
+      "stopLoss": 12.884,
+      "target1": 14.91,
+      "target2": 15.489,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-01",
-    "lastSession": "2026-12-16",
+    "firstSession": "2026-07-05",
+    "lastSession": "2026-12-17",
     "averageConfidence": 73.9,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-01",
       "2026-07-05",
       "2026-07-06",
       "2026-07-07",
@@ -170,10 +195,10 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-17"
     ],
     "open": [
-      9.21,
       9.23,
       9.34,
       9.54,
@@ -272,10 +297,10 @@
       13.69,
       13.58,
       13.5,
-      13.32
+      13.32,
+      13.36
     ],
     "high": [
-      9.3,
       9.43,
       9.74,
       9.85,
@@ -374,10 +399,10 @@
       13.69,
       13.98,
       13.5,
-      13.52
+      13.52,
+      13.6
     ],
     "low": [
-      9.15,
       9.23,
       9.32,
       9.53,
@@ -476,10 +501,10 @@
       13.26,
       13.29,
       13.25,
-      13.22
+      13.22,
+      12.81
     ],
     "close": [
-      9.23,
       9.34,
       9.54,
       9.66,
@@ -578,10 +603,10 @@
       13.58,
       13.5,
       13.32,
-      13.36
+      13.36,
+      13.6
     ],
     "volume": [
-      1145484,
       1598409,
       4172613,
       3319237,
@@ -680,7 +705,8 @@
       173078,
       1419430,
       146416,
-      100025
+      100025,
+      208174
     ],
     "sma20": [
       0,
@@ -702,7 +728,6 @@
       0,
       0,
       0,
-      10.199,
       10.307,
       10.418,
       10.548,
@@ -782,7 +807,8 @@
       13.672,
       13.651,
       13.624,
-      13.591
+      13.591,
+      13.594
     ],
     "sma50": [
       0,
@@ -834,7 +860,6 @@
       0,
       0,
       0,
-      12.434,
       12.526,
       12.61,
       12.698,
@@ -884,7 +909,8 @@
       13.625,
       13.612,
       13.599,
-      13.581
+      13.581,
+      13.576
     ]
   }
 }
