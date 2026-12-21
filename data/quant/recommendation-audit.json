@@ -1,7 +1,7 @@
 {
   "schemaVersion": "13.4.0",
-  "generatedAt": "2026-12-20T18:53:44.951Z",
-  "latestMarketSession": "2026-12-17",
+  "generatedAt": "2026-12-21T22:04:06.605Z",
+  "latestMarketSession": "2026-12-20",
   "controls": {
     "noLookahead": true,
     "chronologicalWalkForward": true,
@@ -15,7 +15,7 @@
     "historyFilesRead": 199,
     "historiesAccepted": 196,
     "featuresBuilt": 196,
-    "latestAnalyses": 166
+    "latestAnalyses": 75
   },
   "blockedTickers": [
     "SAIB",
@@ -27,12 +27,12 @@
   ],
   "rejectionSummary": [
     {
-      "reason": "score_below_watch_threshold",
-      "count": 146
+      "reason": "history_not_fresh_to_latest_session",
+      "count": 120
     },
     {
-      "reason": "history_not_fresh_to_latest_session",
-      "count": 29
+      "reason": "score_below_watch_threshold",
+      "count": 57
     },
     {
       "reason": "blocked_by_safety_eligibility",
@@ -41,47 +41,45 @@
   ],
   "paperCandidateTickers": [],
   "watchCandidateTickers": [
-    "COMI",
-    "ETRS",
-    "ACGC",
-    "AIFI",
-    "CCRS",
-    "FAIT",
+    "ARAB",
     "AJWA",
-    "ETEL",
-    "ZEOT",
-    "EFIH",
-    "INFI",
-    "EFID",
-    "SNFC",
-    "SEIGA",
-    "PHTV",
-    "FWRY",
-    "GIHD",
+    "AIFI",
     "MOSC",
-    "ADIB",
-    "EAST"
+    "ICID",
+    "ZEOT",
+    "SAUD",
+    "MMAT",
+    "PHTV",
+    "SNFC",
+    "EFID",
+    "SEIGA",
+    "INFI",
+    "FAIT",
+    "ETEL",
+    "CIEB",
+    "SCTS",
+    "CNFN"
   ],
   "modelStatuses": [
     {
       "strategyId": "trend_follow",
       "status": "RESEARCH_ONLY",
       "validationMetrics": {
-        "totalSignals": 51,
-        "closedTrades": 50,
+        "totalSignals": 50,
+        "closedTrades": 49,
         "cancelledTrades": 1,
         "wins": 13,
-        "losses": 37,
-        "winRatePct": 26,
-        "profitFactor": 0.38,
-        "averageReturnPct": -2.369,
-        "averageR": -0.423,
+        "losses": 36,
+        "winRatePct": 26.53,
+        "profitFactor": 0.398,
+        "averageReturnPct": -2.242,
+        "averageR": -0.402,
         "medianR": -1.109,
-        "maxDrawdownPct": 75.863,
+        "maxDrawdownPct": 73.629,
         "drawdownMethod": "compounded_equity_peak_to_trough",
         "startingEquityIndex": 100,
-        "endingEquityIndex": 28.2112,
-        "legacyAdditiveDrawdownPct": 135.174,
+        "endingEquityIndex": 30.8147,
+        "legacyAdditiveDrawdownPct": 126.548,
         "sameBarStopFirstCount": 0
       }
     },
@@ -89,20 +87,20 @@
       "strategyId": "breakout",
       "status": "RESEARCH_ONLY",
       "validationMetrics": {
-        "totalSignals": 11,
-        "closedTrades": 11,
+        "totalSignals": 12,
+        "closedTrades": 12,
         "cancelledTrades": 0,
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
-        "winRatePct": 27.27,
-        "profitFactor": 0.421,
-        "averageReturnPct": -1.78,
-        "averageR": -0.416,
+        "winRatePct": 33.33,
+        "profitFactor": 0.535,
+        "averageReturnPct": -1.31,
+        "averageR": -0.326,
         "medianR": -1.109,
         "maxDrawdownPct": 22.202,
         "drawdownMethod": "compounded_equity_peak_to_trough",
         "startingEquityIndex": 100,
-        "endingEquityIndex": 81.2477,
+        "endingEquityIndex": 84.3788,
         "legacyAdditiveDrawdownPct": 24.012,
         "sameBarStopFirstCount": 0
       }
@@ -112,20 +110,20 @@
       "status": "RESEARCH_ONLY",
       "validationMetrics": {
         "totalSignals": 55,
-        "closedTrades": 51,
-        "cancelledTrades": 4,
-        "wins": 10,
-        "losses": 41,
-        "winRatePct": 19.61,
-        "profitFactor": 0.265,
-        "averageReturnPct": -3.054,
-        "averageR": -0.578,
+        "closedTrades": 52,
+        "cancelledTrades": 3,
+        "wins": 9,
+        "losses": 43,
+        "winRatePct": 17.31,
+        "profitFactor": 0.214,
+        "averageReturnPct": -3.327,
+        "averageR": -0.631,
         "medianR": -1.109,
-        "maxDrawdownPct": 83.976,
+        "maxDrawdownPct": 85.757,
         "drawdownMethod": "compounded_equity_peak_to_trough",
         "startingEquityIndex": 100,
-        "endingEquityIndex": 19.3881,
-        "legacyAdditiveDrawdownPct": 176.985,
+        "endingEquityIndex": 16.3491,
+        "legacyAdditiveDrawdownPct": 188.148,
         "sameBarStopFirstCount": 0
       }
     }
