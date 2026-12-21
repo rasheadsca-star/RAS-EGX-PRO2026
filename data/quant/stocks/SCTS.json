@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-20T19:17:23.924Z",
+  "generatedAt": "2026-12-21T22:35:15.010Z",
   "ticker": "SCTS",
   "companyNameAr": "قناة السويس لتوطين التكنولوجيا",
   "companyNameEn": "Suez Canal Company for Technology Settling",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-17",
+  "sessionId": "2026-12-20",
   "latest": {
-    "date": "2026-12-17",
-    "open": 479.86,
-    "high": 490,
+    "date": "2026-12-20",
+    "open": 477.22,
+    "high": 488,
     "low": 475,
-    "close": 477.22,
-    "volume": 3490
+    "close": 478.45,
+    "volume": 5119
   },
   "indicators": {
-    "close": 477.22,
-    "change1Pct": -0.55,
-    "return5Pct": -5.04,
-    "return20Pct": -4.826,
-    "return50Pct": -18.213,
-    "sma5": 486.07,
-    "sma20": 481.453,
-    "sma50": 498.768,
-    "ema9": 486.673,
-    "ema21": 488.194,
-    "rsi14": 56.376,
-    "macd": -3.377,
-    "macdSignal": -4.484,
-    "atr14": 30.636,
-    "atrPct": 6.42,
-    "averageVolume20": 5881.85,
-    "volumeRatio20": 0.593,
-    "averageTurnover20Egp": 2935370.142,
-    "volatility20Pct": 3.61,
+    "close": 478.45,
+    "change1Pct": 0.258,
+    "return5Pct": -4.99,
+    "return20Pct": -1.224,
+    "return50Pct": -16.496,
+    "sma5": 481.044,
+    "sma20": 481.157,
+    "sma50": 496.878,
+    "ema9": 485.028,
+    "ema21": 487.308,
+    "rsi14": 56.655,
+    "macd": -3.8,
+    "macdSignal": -4.347,
+    "atr14": 30.857,
+    "atrPct": 6.449,
+    "averageVolume20": 6010.55,
+    "volumeRatio20": 0.852,
+    "averageTurnover20Egp": 2996192.067,
+    "volatility20Pct": 3.535,
     "support20": 445.25,
     "resistance20": 554.95,
-    "high50": 589.9,
+    "high50": 589.78,
     "low50": 410,
-    "distanceFromSupport20Pct": 7.18,
-    "relativeToResistance20Pct": -14.007,
-    "distanceFromHigh50Pct": -19.102
+    "distanceFromSupport20Pct": 7.456,
+    "relativeToResistance20Pct": -13.785,
+    "distanceFromHigh50Pct": -18.877
   },
   "technical": {
     "score": 34,
@@ -49,21 +49,45 @@
     "trendLabelAr": "اتجاه هابط"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 55.9,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "الاتجاه المتوسط صاعد: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 76.5,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 12.8,
+      "minimumRequiredScore": 85,
+      "scoreGap": 29.1,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 29.1 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "الاتجاه المتوسط صاعد: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 475.579,
+      "entryHigh": 482.756,
+      "stopLoss": 452.813,
+      "target1": 526.605,
+      "target2": 547.689,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-28",
-    "lastSession": "2026-12-17",
+    "firstSession": "2026-06-29",
+    "lastSession": "2026-12-20",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-06-28",
       "2026-06-29",
       "2026-07-01",
       "2026-07-05",
@@ -170,10 +193,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-20"
     ],
     "open": [
-      575.73,
       542.89,
       620.01,
       626.62,
@@ -272,10 +295,10 @@
       503.58,
       487.48,
       482.21,
-      479.86
+      479.86,
+      477.22
     ],
     "high": [
-      578.51,
       550,
       645,
       649,
@@ -374,10 +397,10 @@
       514.94,
       503,
       499.99,
-      490
+      490,
+      488
     ],
     "low": [
-      540,
       540,
       599,
       612.5,
@@ -476,10 +499,10 @@
       484,
       477.77,
       479,
+      475,
       475
     ],
     "close": [
-      542.89,
       542.29,
       626.62,
       621.33,
@@ -578,10 +601,10 @@
       487.48,
       482.21,
       479.86,
-      477.22
+      477.22,
+      478.45
     ],
     "volume": [
-      3801,
       1842,
       24420,
       17126,
@@ -680,7 +703,8 @@
       5044,
       4279,
       4044,
-      3490
+      3490,
+      5119
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      605.883,
       609.167,
       612.404,
       611.294,
@@ -782,7 +805,8 @@
       484.954,
       483.946,
       482.663,
-      481.453
+      481.453,
+      481.157
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      610.018,
       610.619,
       611.187,
       609.613,
@@ -884,7 +907,8 @@
       505.286,
       502.811,
       500.894,
-      498.768
+      498.768,
+      496.878
     ]
   }
 }

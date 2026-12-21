@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-20T19:17:23.740Z",
+  "generatedAt": "2026-12-21T22:35:14.914Z",
   "ticker": "CNFN",
   "companyNameAr": "كونتكت المالية القابضة",
   "companyNameEn": "Contact Financial Holding",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-17",
+  "sessionId": "2026-12-20",
   "latest": {
-    "date": "2026-12-17",
-    "open": 3.78,
-    "high": 3.86,
-    "low": 3.71,
-    "close": 3.85,
-    "volume": 402402
+    "date": "2026-12-20",
+    "open": 3.85,
+    "high": 3.92,
+    "low": 3.84,
+    "close": 3.86,
+    "volume": 867058
   },
   "indicators": {
-    "close": 3.85,
-    "change1Pct": 1.852,
-    "return5Pct": 0.26,
-    "return20Pct": -10.256,
-    "return50Pct": -14.634,
-    "sma5": 3.754,
-    "sma20": 3.885,
-    "sma50": 3.973,
-    "ema9": 3.818,
-    "ema21": 3.872,
-    "rsi14": 57.143,
-    "macd": -0.064,
-    "macdSignal": -0.061,
-    "atr14": 0.149,
-    "atrPct": 3.859,
-    "averageVolume20": 889501.05,
-    "volumeRatio20": 0.452,
-    "averageTurnover20Egp": 3475625.069,
-    "volatility20Pct": 2.664,
+    "close": 3.86,
+    "change1Pct": 0.26,
+    "return5Pct": 3.763,
+    "return20Pct": -8.531,
+    "return50Pct": -13.063,
+    "sma5": 3.782,
+    "sma20": 3.867,
+    "sma50": 3.961,
+    "ema9": 3.827,
+    "ema21": 3.871,
+    "rsi14": 51.429,
+    "macd": -0.057,
+    "macdSignal": -0.06,
+    "atr14": 0.138,
+    "atrPct": 3.571,
+    "averageVolume20": 832615.35,
+    "volumeRatio20": 1.041,
+    "averageTurnover20Egp": 3219960.371,
+    "volatility20Pct": 2.655,
     "support20": 3.62,
-    "resistance20": 4.29,
-    "high50": 4.54,
+    "resistance20": 4.25,
+    "high50": 4.46,
     "low50": 3.25,
-    "distanceFromSupport20Pct": 6.354,
-    "relativeToResistance20Pct": -10.256,
-    "distanceFromHigh50Pct": -15.198
+    "distanceFromSupport20Pct": 6.63,
+    "relativeToResistance20Pct": -9.176,
+    "distanceFromHigh50Pct": -13.453
   },
   "technical": {
-    "score": 22,
+    "score": 34,
     "trendCode": "BEARISH",
     "trendLabelAr": "اتجاه هابط"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 55.4,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "الاتجاه المتوسط صاعد: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 76.3,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 12.8,
+      "minimumRequiredScore": 85,
+      "scoreGap": 29.6,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 29.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "الاتجاه المتوسط صاعد: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 3.841,
+      "entryHigh": 3.884,
+      "stopLoss": 3.65,
+      "target1": 4.245,
+      "target2": 4.415,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-13",
-    "lastSession": "2026-12-17",
+    "firstSession": "2026-07-14",
+    "lastSession": "2026-12-20",
     "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-13",
       "2026-07-14",
       "2026-07-15",
       "2026-07-16",
@@ -170,10 +193,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-20"
     ],
     "open": [
-      4.83,
       4.91,
       4.91,
       4.99,
@@ -272,10 +295,10 @@
       3.72,
       3.7,
       3.72,
-      3.78
+      3.78,
+      3.85
     ],
     "high": [
-      5.03,
       5.05,
       4.99,
       5.03,
@@ -374,10 +397,10 @@
       3.78,
       3.75,
       3.82,
-      3.86
+      3.86,
+      3.92
     ],
     "low": [
-      4.8,
       4.9,
       4.86,
       4.89,
@@ -476,10 +499,10 @@
       3.66,
       3.7,
       3.72,
-      3.71
+      3.71,
+      3.84
     ],
     "close": [
-      4.91,
       4.91,
       4.99,
       4.91,
@@ -578,10 +601,10 @@
       3.7,
       3.72,
       3.78,
-      3.85
+      3.85,
+      3.86
     ],
     "volume": [
-      10989835,
       8152083,
       3843943,
       4415907,
@@ -680,7 +703,8 @@
       413607,
       700715,
       623383,
-      402402
+      402402,
+      867058
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      4.891,
       4.895,
       4.896,
       4.896,
@@ -782,7 +805,8 @@
       3.942,
       3.927,
       3.907,
-      3.885
+      3.885,
+      3.867
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      4.827,
       4.818,
       4.806,
       4.788,
@@ -884,7 +907,8 @@
       4.021,
       4.002,
       3.986,
-      3.973
+      3.973,
+      3.961
     ]
   }
 }
