@@ -1,14 +1,14 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-21T22:35:14.938Z",
+  "generatedAt": "2026-12-22T20:50:02.368Z",
   "ticker": "ELNA",
   "companyNameAr": "النصر لتصنيع الحاصلات الزراعية",
   "companyNameEn": "El Nasr Manufacturing Agricultural Crops",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-16",
+  "sessionId": "2026-12-21",
   "latest": {
-    "date": "2026-12-16",
+    "date": "2026-12-21",
     "open": 41.28,
     "high": 41.28,
     "low": 41.28,
@@ -19,22 +19,22 @@
     "close": 41.28,
     "change1Pct": 0,
     "return5Pct": 0,
-    "return20Pct": 11.628,
+    "return20Pct": 11.809,
     "return50Pct": 8.976,
     "sma5": 41.28,
-    "sma20": 40.831,
-    "sma50": 38.165,
-    "ema9": 41.339,
-    "ema21": 40.493,
-    "rsi14": 65.303,
-    "macd": 1.053,
-    "macdSignal": 1.221,
-    "atr14": 1.164,
-    "atrPct": 2.819,
-    "averageVolume20": 9582.5,
+    "sma20": 41.049,
+    "sma50": 38.233,
+    "ema9": 41.327,
+    "ema21": 40.564,
+    "rsi14": 49.882,
+    "macd": 0.982,
+    "macdSignal": 1.173,
+    "atr14": 0.972,
+    "atrPct": 2.355,
+    "averageVolume20": 7633.8,
     "volumeRatio20": 0,
-    "averageTurnover20Egp": 383461.136,
-    "volatility20Pct": 2.07,
+    "averageTurnover20Egp": 311515.136,
+    "volatility20Pct": 2.068,
     "support20": 35.5,
     "resistance20": 44.2,
     "high50": 44.2,
@@ -49,21 +49,47 @@
     "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 84.1,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0",
+      "دعم الحجم: 0"
+    ],
+    "adaptive": {
+      "proximityPct": 82.1,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 17.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0.9,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 0.9 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0",
+        "دعم الحجم: 0"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 41.149,
+      "entryHigh": 41.443,
+      "stopLoss": 39.826,
+      "target1": 43.942,
+      "target2": 45.118,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-05-20",
-    "lastSession": "2026-12-16",
+    "firstSession": "2026-05-24",
+    "lastSession": "2026-12-21",
     "averageConfidence": 74.25,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-05-20",
       "2026-05-24",
       "2026-05-25",
       "2026-05-26",
@@ -170,10 +195,10 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-21"
     ],
     "open": [
-      40.25,
       40.25,
       40.25,
       39.27,
@@ -272,10 +297,10 @@
       41.28,
       41.28,
       41.28,
+      41.28,
       41.28
     ],
     "high": [
-      41.4,
       40.54,
       40.87,
       39.27,
@@ -374,10 +399,10 @@
       41.28,
       41.28,
       41.28,
+      41.28,
       41.28
     ],
     "low": [
-      40,
       39.4,
       39,
       39.27,
@@ -476,10 +501,10 @@
       41.28,
       41.28,
       41.28,
+      41.28,
       41.28
     ],
     "close": [
-      40.25,
       40.25,
       39.27,
       39.27,
@@ -578,10 +603,10 @@
       41.28,
       41.28,
       41.28,
+      41.28,
       41.28
     ],
     "volume": [
-      4172,
       448,
       10440,
       0,
@@ -680,6 +705,7 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "sma20": [
@@ -702,7 +728,6 @@
       0,
       0,
       0,
-      39.419,
       39.384,
       39.258,
       39.1,
@@ -782,7 +807,8 @@
       40.011,
       40.313,
       40.616,
-      40.831
+      40.831,
+      41.049
     ],
     "sma50": [
       0,
@@ -834,7 +860,6 @@
       0,
       0,
       0,
-      38.572,
       38.525,
       38.473,
       38.441,
@@ -884,7 +909,8 @@
       37.943,
       38.02,
       38.097,
-      38.165
+      38.165,
+      38.233
     ]
   }
 }

@@ -1,77 +1,100 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-21T22:35:14.944Z",
+  "generatedAt": "2026-12-22T20:50:02.378Z",
   "ticker": "ETRS",
   "companyNameAr": "إيجيترانس",
   "companyNameEn": "Egyptian Transport & Commercial Services EGYTRANS NOSCO",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-17",
+  "sessionId": "2026-12-21",
   "latest": {
-    "date": "2026-12-17",
-    "open": 11.1,
-    "high": 11.4,
-    "low": 11.04,
-    "close": 11.14,
-    "volume": 921289
+    "date": "2026-12-21",
+    "open": 11.55,
+    "high": 11.67,
+    "low": 11.45,
+    "close": 11.64,
+    "volume": 12335811
   },
   "indicators": {
-    "close": 11.14,
-    "change1Pct": 0.36,
-    "return5Pct": -1.503,
-    "return20Pct": 3.821,
-    "return50Pct": 11.512,
-    "sma5": 11.318,
-    "sma20": 11.128,
-    "sma50": 10.836,
-    "ema9": 11.198,
-    "ema21": 11.104,
-    "rsi14": 53.143,
-    "macd": 0.11,
-    "macdSignal": 0.115,
-    "atr14": 0.359,
-    "atrPct": 3.219,
-    "averageVolume20": 1649524,
-    "volumeRatio20": 0.559,
-    "averageTurnover20Egp": 18458899.697,
-    "volatility20Pct": 1.672,
-    "support20": 10.66,
+    "close": 11.64,
+    "change1Pct": 4.488,
+    "return5Pct": 0.258,
+    "return20Pct": 3.651,
+    "return50Pct": 14.906,
+    "sma5": 11.324,
+    "sma20": 11.149,
+    "sma50": 10.866,
+    "ema9": 11.287,
+    "ema21": 11.152,
+    "rsi14": 62.385,
+    "macd": 0.139,
+    "macdSignal": 0.119,
+    "atr14": 0.374,
+    "atrPct": 3.209,
+    "averageVolume20": 1914508.35,
+    "volumeRatio20": 6.443,
+    "averageTurnover20Egp": 21687558.073,
+    "volatility20Pct": 1.649,
+    "support20": 10.75,
     "resistance20": 11.75,
     "high50": 11.75,
     "low50": 9.51,
-    "distanceFromSupport20Pct": 4.503,
-    "relativeToResistance20Pct": -5.191,
-    "distanceFromHigh50Pct": -5.191
+    "distanceFromSupport20Pct": 8.279,
+    "relativeToResistance20Pct": -0.936,
+    "distanceFromHigh50Pct": -0.936
   },
   "technical": {
-    "score": 86,
+    "score": 100,
     "trendCode": "BULLISH",
     "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 83.5,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "مساحة حتى المقاومة: 0.95"
+    ],
+    "adaptive": {
+      "proximityPct": 85.9,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 17.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 1.5,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 1.5 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "مساحة حتى المقاومة: 0.95"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 11.592,
+      "entryHigh": 11.7,
+      "stopLoss": 11.104,
+      "target1": 12.622,
+      "target2": 13.055,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-19",
-    "lastSession": "2026-12-17",
-    "averageConfidence": 73.65,
+    "firstSession": "2026-07-20",
+    "lastSession": "2026-12-21",
+    "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-07-19",
       "2026-07-20",
       "2026-07-21",
       "2026-07-22",
@@ -170,10 +193,10 @@
       "2026-12-13",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
     "open": [
-      10.9,
       10.81,
       10.84,
       10.86,
@@ -272,10 +295,10 @@
       11.61,
       10.95,
       11.14,
-      11.1
+      11.1,
+      11.55
     ],
     "high": [
-      10.9,
       10.88,
       10.9,
       11.04,
@@ -374,10 +397,10 @@
       11.65,
       11.2,
       11.3,
-      11.4
+      11.4,
+      11.67
     ],
     "low": [
-      10.77,
       10.75,
       10.72,
       10.78,
@@ -476,10 +499,10 @@
       11.32,
       10.86,
       11.04,
-      11.04
+      11.04,
+      11.45
     ],
     "close": [
-      10.81,
       10.84,
       10.86,
       10.85,
@@ -578,10 +601,10 @@
       11.6,
       11.14,
       11.1,
-      11.14
+      11.14,
+      11.64
     ],
     "volume": [
-      839570,
       925237,
       1366987,
       4245825,
@@ -680,7 +703,8 @@
       902993,
       1252029,
       400031,
-      921289
+      921289,
+      12335811
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      10.716,
       10.749,
       10.777,
       10.784,
@@ -782,7 +805,8 @@
       11.085,
       11.095,
       11.108,
-      11.128
+      11.128,
+      11.149
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      10.878,
       10.864,
       10.857,
       10.86,
@@ -884,7 +907,8 @@
       10.776,
       10.792,
       10.813,
-      10.836
+      10.836,
+      10.866
     ]
   }
 }

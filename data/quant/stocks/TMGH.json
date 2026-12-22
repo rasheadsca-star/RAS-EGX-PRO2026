@@ -1,77 +1,104 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-21T22:35:15.022Z",
+  "generatedAt": "2026-12-22T20:50:02.489Z",
   "ticker": "TMGH",
   "companyNameAr": "مجموعة طلعت مصطفى القابضة",
   "companyNameEn": "Talaat Moustafa Group Holding",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-16",
+  "sessionId": "2026-12-21",
   "latest": {
-    "date": "2026-12-16",
-    "open": 84.62,
-    "high": 85.2,
-    "low": 81.25,
-    "close": 81.25,
-    "volume": 1762459
+    "date": "2026-12-21",
+    "open": 85.5,
+    "high": 86.36,
+    "low": 84.63,
+    "close": 84.99,
+    "volume": 1047050
   },
   "indicators": {
-    "close": 81.25,
-    "change1Pct": -3.983,
-    "return5Pct": -7.984,
-    "return20Pct": 1.817,
-    "return50Pct": -17.971,
-    "sma5": 84.716,
-    "sma20": 84.535,
-    "sma50": 86.686,
-    "ema9": 84.893,
-    "ema21": 84.975,
-    "rsi14": 47.876,
-    "macd": -0.227,
-    "macdSignal": -0.215,
-    "atr14": 3.351,
-    "atrPct": 4.124,
-    "averageVolume20": 2731299.2,
-    "volumeRatio20": 0.645,
-    "averageTurnover20Egp": 231931119.395,
-    "volatility20Pct": 3.247,
+    "close": 84.99,
+    "change1Pct": 4.603,
+    "return5Pct": -3.035,
+    "return20Pct": 1.784,
+    "return50Pct": -13.178,
+    "sma5": 84.184,
+    "sma20": 84.609,
+    "sma50": 86.428,
+    "ema9": 84.913,
+    "ema21": 84.976,
+    "rsi14": 61.608,
+    "macd": -0.207,
+    "macdSignal": -0.214,
+    "atr14": 3.374,
+    "atrPct": 3.97,
+    "averageVolume20": 2700948.35,
+    "volumeRatio20": 0.388,
+    "averageTurnover20Egp": 229474828.54,
+    "volatility20Pct": 3.245,
     "support20": 76.6,
     "resistance20": 91.54,
-    "high50": 99.2,
+    "high50": 98.16,
     "low50": 76.5,
-    "distanceFromSupport20Pct": 6.07,
-    "relativeToResistance20Pct": -11.241,
-    "distanceFromHigh50Pct": -18.095
+    "distanceFromSupport20Pct": 10.953,
+    "relativeToResistance20Pct": -7.155,
+    "distanceFromHigh50Pct": -13.417
   },
   "technical": {
-    "score": 32,
-    "trendCode": "BEARISH",
-    "trendLabelAr": "اتجاه هابط"
+    "score": 64,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 66.3,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.39",
+      "الاتجاه المتوسط صاعد: لم يتحقق",
+      "سيولة كافية: 0.39"
+    ],
+    "adaptive": {
+      "proximityPct": 72.6,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 13.1,
+      "minimumRequiredScore": 85,
+      "scoreGap": 18.7,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 18.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.39",
+        "الاتجاه المتوسط صاعد: لم يتحقق",
+        "سيولة كافية: 0.39"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 84.607,
+      "entryHigh": 85.468,
+      "stopLoss": 80.73,
+      "target1": 92.793,
+      "target2": 96.239,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-06-15",
-    "lastSession": "2026-12-16",
-    "averageConfidence": 73.5,
+    "firstSession": "2026-06-16",
+    "lastSession": "2026-12-21",
+    "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-06-15",
       "2026-06-16",
       "2026-06-17",
       "2026-06-18",
@@ -170,10 +197,10 @@
       "2026-12-13",
       "2026-12-14",
       "2026-12-15",
-      "2026-12-16"
+      "2026-12-16",
+      "2026-12-21"
     ],
     "open": [
-      95.68,
       95.3,
       95.6,
       95.6,
@@ -272,10 +299,10 @@
       87.65,
       86.05,
       84.01,
-      84.62
+      84.62,
+      85.5
     ],
     "high": [
-      96.7,
       95.69,
       95.6,
       95.6,
@@ -374,10 +401,10 @@
       87.65,
       86.78,
       84.62,
-      85.2
+      85.2,
+      86.36
     ],
     "low": [
-      94.97,
       94.55,
       95.6,
       95.6,
@@ -476,10 +503,10 @@
       86.01,
       82.82,
       82.75,
-      81.25
+      81.25,
+      84.63
     ],
     "close": [
-      95.3,
       95.6,
       95.6,
       95.6,
@@ -578,10 +605,10 @@
       86.05,
       84.01,
       84.62,
-      81.25
+      81.25,
+      84.99
     ],
     "volume": [
-      3665440,
       4947159,
       0,
       0,
@@ -680,7 +707,8 @@
       1047940,
       2619331,
       1573097,
-      1762459
+      1762459,
+      1047050
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      97.026,
       97.201,
       97.3,
       97.385,
@@ -782,7 +809,8 @@
       83.951,
       84.131,
       84.463,
-      84.535
+      84.535,
+      84.609
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      97.603,
       97.655,
       97.678,
       97.684,
@@ -884,7 +911,8 @@
       87.61,
       87.33,
       87.042,
-      86.686
+      86.686,
+      86.428
     ]
   }
 }

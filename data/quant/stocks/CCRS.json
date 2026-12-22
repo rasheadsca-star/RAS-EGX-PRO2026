@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-21T22:35:14.909Z",
+  "generatedAt": "2026-12-22T20:50:02.326Z",
   "ticker": "CCRS",
   "companyNameAr": "الخليجية الكندية للاستثمار العقاري",
   "companyNameEn": "Gulf Canadian Company for Arab Real Estate Investment",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-17",
+  "sessionId": "2026-12-21",
   "latest": {
-    "date": "2026-12-17",
+    "date": "2026-12-21",
     "open": 2.3,
-    "high": 2.31,
-    "low": 2.22,
-    "close": 2.26,
-    "volume": 4702583
+    "high": 2.36,
+    "low": 2.27,
+    "close": 2.27,
+    "volume": 6792313
   },
   "indicators": {
-    "close": 2.26,
-    "change1Pct": -1.739,
-    "return5Pct": -3.004,
-    "return20Pct": 7.109,
-    "return50Pct": -16.296,
-    "sma5": 2.346,
-    "sma20": 2.187,
-    "sma50": 2.135,
-    "ema9": 2.286,
-    "ema21": 2.199,
-    "rsi14": 65.823,
-    "macd": 0.076,
-    "macdSignal": 0.054,
-    "atr14": 0.141,
-    "atrPct": 6.258,
-    "averageVolume20": 12258576.25,
-    "volumeRatio20": 0.384,
-    "averageTurnover20Egp": 27521478.524,
-    "volatility20Pct": 4.226,
+    "close": 2.27,
+    "change1Pct": 0.442,
+    "return5Pct": -5.417,
+    "return20Pct": 8.095,
+    "return50Pct": -11.673,
+    "sma5": 2.32,
+    "sma20": 2.196,
+    "sma50": 2.129,
+    "ema9": 2.283,
+    "ema21": 2.206,
+    "rsi14": 67.089,
+    "macd": 0.071,
+    "macdSignal": 0.058,
+    "atr14": 0.143,
+    "atrPct": 6.293,
+    "averageVolume20": 12243263.05,
+    "volumeRatio20": 0.555,
+    "averageTurnover20Egp": 27547055.465,
+    "volatility20Pct": 4.221,
     "support20": 1.94,
     "resistance20": 2.58,
-    "high50": 2.74,
+    "high50": 2.62,
     "low50": 1.3,
-    "distanceFromSupport20Pct": 16.495,
-    "relativeToResistance20Pct": -12.403,
-    "distanceFromHigh50Pct": -17.518
+    "distanceFromSupport20Pct": 17.01,
+    "relativeToResistance20Pct": -12.016,
+    "distanceFromHigh50Pct": -13.359
   },
   "technical": {
     "score": 98,
@@ -49,29 +49,53 @@
     "trendLabelAr": "اتجاه صاعد"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 88.1,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.55",
+      "دعم الحجم: 0.55"
+    ],
+    "adaptive": {
+      "proximityPct": 83.5,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 17.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0,
+      "calibratedVariantId": "balanced",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "نشاط الحجم الحالي: 0.55",
+        "دعم الحجم: 0.55"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 2.256,
+      "entryHigh": 2.29,
+      "stopLoss": 2.148,
+      "target1": 2.498,
+      "target2": 2.599,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-07",
-    "lastSession": "2026-12-17",
-    "averageConfidence": 73.95,
+    "firstSession": "2026-07-08",
+    "lastSession": "2026-12-21",
+    "averageConfidence": 73.6,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-07-07",
       "2026-07-08",
       "2026-07-09",
       "2026-07-12",
@@ -170,10 +194,10 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-21"
     ],
     "open": [
-      2.39,
       2.34,
       2.31,
       2.35,
@@ -272,10 +296,10 @@
       2.56,
       2.42,
       2.35,
+      2.3,
       2.3
     ],
     "high": [
-      2.42,
       2.38,
       2.41,
       2.42,
@@ -374,10 +398,10 @@
       2.58,
       2.47,
       2.4,
-      2.31
+      2.31,
+      2.36
     ],
     "low": [
-      2.33,
       2.31,
       2.3,
       2.35,
@@ -476,10 +500,10 @@
       2.26,
       2.26,
       2.28,
-      2.22
+      2.22,
+      2.27
     ],
     "close": [
-      2.34,
       2.31,
       2.35,
       2.38,
@@ -578,10 +602,10 @@
       2.42,
       2.35,
       2.3,
-      2.26
+      2.26,
+      2.27
     ],
     "volume": [
-      3395388,
       2440537,
       5749228,
       4607682,
@@ -680,7 +704,8 @@
       19026142,
       14725668,
       7147961,
-      4702583
+      4702583,
+      6792313
     ],
     "sma20": [
       0,
@@ -702,7 +727,6 @@
       0,
       0,
       0,
-      2.537,
       2.542,
       2.549,
       2.554,
@@ -782,7 +806,8 @@
       2.131,
       2.166,
       2.179,
-      2.187
+      2.187,
+      2.196
     ],
     "sma50": [
       0,
@@ -834,7 +859,6 @@
       0,
       0,
       0,
-      2.564,
       2.568,
       2.573,
       2.577,
@@ -884,7 +908,8 @@
       2.158,
       2.15,
       2.144,
-      2.135
+      2.135,
+      2.129
     ]
   }
 }
