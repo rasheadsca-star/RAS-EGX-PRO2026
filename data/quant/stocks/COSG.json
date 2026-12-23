@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-22T20:50:02.337Z",
+  "generatedAt": "2026-12-23T20:38:45.285Z",
   "ticker": "COSG",
   "companyNameAr": "القاهرة للزيوت والصابون",
   "companyNameEn": "Cairo Oil & Soap Company",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-21",
+  "sessionId": "2026-12-22",
   "latest": {
-    "date": "2026-12-21",
-    "open": 1.29,
-    "high": 1.35,
-    "low": 1.28,
-    "close": 1.35,
-    "volume": 10077334
+    "date": "2026-12-22",
+    "open": 1.35,
+    "high": 1.62,
+    "low": 1.35,
+    "close": 1.55,
+    "volume": 62637890
   },
   "indicators": {
-    "close": 1.35,
-    "change1Pct": 7.143,
-    "return5Pct": 2.273,
-    "return20Pct": 4.651,
-    "return50Pct": -11.184,
-    "sma5": 1.282,
-    "sma20": 1.334,
-    "sma50": 1.37,
-    "ema9": 1.304,
-    "ema21": 1.324,
-    "rsi14": 41.935,
-    "macd": -0.025,
-    "macdSignal": -0.026,
-    "atr14": 0.049,
-    "atrPct": 3.651,
-    "averageVolume20": 12053420.25,
-    "volumeRatio20": 0.836,
-    "averageTurnover20Egp": 16457514.571,
-    "volatility20Pct": 3.395,
+    "close": 1.55,
+    "change1Pct": 14.815,
+    "return5Pct": 22.047,
+    "return20Pct": 9.929,
+    "return50Pct": 1.974,
+    "sma5": 1.338,
+    "sma20": 1.341,
+    "sma50": 1.371,
+    "ema9": 1.353,
+    "ema21": 1.344,
+    "rsi14": 67.347,
+    "macd": -0.004,
+    "macdSignal": -0.022,
+    "atr14": 0.064,
+    "atrPct": 4.147,
+    "averageVolume20": 11882412.1,
+    "volumeRatio20": 5.271,
+    "averageTurnover20Egp": 16654858.31,
+    "volatility20Pct": 4.236,
     "support20": 1.24,
-    "resistance20": 1.49,
+    "resistance20": 1.45,
     "high50": 1.66,
     "low50": 1.11,
-    "distanceFromSupport20Pct": 8.871,
-    "relativeToResistance20Pct": -9.396,
-    "distanceFromHigh50Pct": -18.675
+    "distanceFromSupport20Pct": 25,
+    "relativeToResistance20Pct": 6.897,
+    "distanceFromHigh50Pct": -6.627
   },
   "technical": {
-    "score": 58,
+    "score": 90,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "breakout",
+    "strategyLabelAr": "اختراق مؤكد",
+    "recommendationScore": 79.3,
+    "reasonAr": "أقرب نموذج حالي هو اختراق مؤكد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "اتجاه داعم للاختراق: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 84.4,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 17.6,
+      "minimumRequiredScore": 85,
+      "scoreGap": 5.7,
+      "calibratedVariantId": "early",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 5.7 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "اتجاه داعم للاختراق: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 1.541,
+      "entryHigh": 1.561,
+      "stopLoss": 1.466,
+      "target1": 1.705,
+      "target2": 1.773,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-19",
-    "lastSession": "2026-12-21",
+    "firstSession": "2026-07-20",
+    "lastSession": "2026-12-22",
     "averageConfidence": 73.3,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-19",
       "2026-07-20",
       "2026-07-21",
       "2026-07-26",
@@ -170,10 +193,10 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ],
     "open": [
-      1.67,
       1.68,
       1.68,
       1.73,
@@ -272,10 +295,10 @@
       1.27,
       1.27,
       1.26,
-      1.29
+      1.29,
+      1.35
     ],
     "high": [
-      1.69,
       1.72,
       1.73,
       1.76,
@@ -374,10 +397,10 @@
       1.29,
       1.3,
       1.28,
-      1.35
+      1.35,
+      1.62
     ],
     "low": [
-      1.65,
       1.67,
       1.67,
       1.71,
@@ -476,10 +499,10 @@
       1.24,
       1.26,
       1.25,
-      1.28
+      1.28,
+      1.35
     ],
     "close": [
-      1.68,
       1.68,
       1.7,
       1.72,
@@ -578,10 +601,10 @@
       1.27,
       1.26,
       1.26,
-      1.35
+      1.35,
+      1.55
     ],
     "volume": [
-      17763451,
       27327947,
       35894597,
       16438807,
@@ -680,7 +703,8 @@
       3232972,
       5176071,
       3745438,
-      10077334
+      10077334,
+      62637890
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      1.711,
       1.716,
       1.724,
       1.732,
@@ -782,7 +805,8 @@
       1.338,
       1.333,
       1.331,
-      1.334
+      1.334,
+      1.341
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      1.771,
       1.768,
       1.767,
       1.766,
@@ -884,7 +907,8 @@
       1.386,
       1.38,
       1.374,
-      1.37
+      1.37,
+      1.371
     ]
   }
 }
