@@ -1,77 +1,104 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-24T20:37:39.860Z",
+  "generatedAt": "2026-12-27T19:41:52.425Z",
   "ticker": "HRHO",
   "companyNameAr": "إي إف جي القابضة",
   "companyNameEn": "EFG Holding Company S.A.E",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-22",
+  "sessionId": "2026-12-24",
   "latest": {
-    "date": "2026-12-22",
-    "open": 24.9,
-    "high": 25.38,
-    "low": 24.76,
-    "close": 24.92,
-    "volume": 2005427
+    "date": "2026-12-24",
+    "open": 25.29,
+    "high": 25.51,
+    "low": 25.11,
+    "close": 25.51,
+    "volume": 1245371
   },
   "indicators": {
-    "close": 24.92,
-    "change1Pct": 0.08,
-    "return5Pct": 2.089,
-    "return20Pct": -2.275,
-    "return50Pct": 5.907,
-    "sma5": 24.914,
-    "sma20": 25.964,
-    "sma50": 25.19,
-    "ema9": 25.287,
-    "ema21": 25.491,
-    "rsi14": 33.953,
-    "macd": -0.066,
-    "macdSignal": 0.169,
-    "atr14": 0.804,
-    "atrPct": 3.227,
-    "averageVolume20": 5244755.8,
-    "volumeRatio20": 0.382,
-    "averageTurnover20Egp": 137816219.664,
-    "volatility20Pct": 2.202,
-    "support20": 24.12,
+    "close": 25.51,
+    "change1Pct": 2.368,
+    "return5Pct": 1.07,
+    "return20Pct": 0.039,
+    "return50Pct": 7.185,
+    "sma5": 24.968,
+    "sma20": 25.965,
+    "sma50": 25.224,
+    "ema9": 25.331,
+    "ema21": 25.493,
+    "rsi14": 43.406,
+    "macd": -0.053,
+    "macdSignal": 0.124,
+    "atr14": 0.794,
+    "atrPct": 3.111,
+    "averageVolume20": 4682837.7,
+    "volumeRatio20": 0.266,
+    "averageTurnover20Egp": 123487930.8,
+    "volatility20Pct": 2.266,
+    "support20": 24.25,
     "resistance20": 27.75,
     "high50": 27.75,
     "low50": 21.87,
-    "distanceFromSupport20Pct": 3.317,
-    "relativeToResistance20Pct": -10.198,
-    "distanceFromHigh50Pct": -10.198
+    "distanceFromSupport20Pct": 5.196,
+    "relativeToResistance20Pct": -8.072,
+    "distanceFromHigh50Pct": -8.072
   },
   "technical": {
-    "score": 36,
+    "score": 46,
     "trendCode": "NEUTRAL",
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 82.8,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.27",
+      "الاقتراب من متوسط 20: -1.75",
+      "سيولة كافية: 0.27"
+    ],
+    "adaptive": {
+      "proximityPct": 78.5,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15,
+      "minimumRequiredScore": 85,
+      "scoreGap": 2.2,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 2.2 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.27",
+        "الاقتراب من متوسط 20: -1.75",
+        "سيولة كافية: 0.27"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 25.409,
+      "entryHigh": 25.636,
+      "stopLoss": 24.384,
+      "target1": 27.572,
+      "target2": 28.482,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-12",
-    "lastSession": "2026-12-22",
-    "averageConfidence": 73.8,
+    "firstSession": "2026-07-13",
+    "lastSession": "2026-12-24",
+    "averageConfidence": 73.45,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-07-12",
       "2026-07-13",
       "2026-07-15",
       "2026-07-16",
@@ -170,10 +197,10 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-24"
     ],
     "open": [
-      26.71,
       26.52,
       26.42,
       26.35,
@@ -272,10 +299,10 @@
       25.24,
       24.63,
       25.08,
-      24.9
+      24.9,
+      25.29
     ],
     "high": [
-      26.83,
       26.74,
       26.58,
       26.83,
@@ -374,10 +401,10 @@
       25.25,
       24.95,
       25.19,
-      25.38
+      25.38,
+      25.51
     ],
     "low": [
-      26.47,
       26.47,
       26.25,
       26.31,
@@ -476,10 +503,10 @@
       24.6,
       24.31,
       24.8,
-      24.76
+      24.76,
+      25.11
     ],
     "close": [
-      26.52,
       26.66,
       26.35,
       26.74,
@@ -578,10 +605,10 @@
       24.63,
       24.88,
       24.9,
-      24.92
+      24.92,
+      25.51
     ],
     "volume": [
-      3205838,
       3751785,
       2756225,
       3355941,
@@ -680,7 +707,8 @@
       1248088,
       1496608,
       842649,
-      2005427
+      2005427,
+      1245371
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      26.884,
       26.891,
       26.891,
       26.896,
@@ -782,7 +809,8 @@
       25.974,
       26.013,
       25.993,
-      25.964
+      25.964,
+      25.965
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      26.101,
       26.047,
       25.997,
       25.991,
@@ -884,7 +911,8 @@
       25.125,
       25.137,
       25.162,
-      25.19
+      25.19,
+      25.224
     ]
   }
 }
