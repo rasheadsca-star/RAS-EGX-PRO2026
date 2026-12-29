@@ -1,69 +1,93 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-27T19:41:52.388Z",
+  "generatedAt": "2026-12-29T00:10:49.716Z",
   "ticker": "DOMT",
   "companyNameAr": "دومتي",
   "companyNameEn": "Arabian Food Industries DOMTY",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-24",
+  "sessionId": "2026-12-27",
   "latest": {
-    "date": "2026-12-24",
-    "open": 21.85,
-    "high": 22,
-    "low": 21.75,
-    "close": 21.97,
-    "volume": 36346
+    "date": "2026-12-27",
+    "open": 21.97,
+    "high": 24.84,
+    "low": 21.85,
+    "close": 23.5,
+    "volume": 1354686
   },
   "indicators": {
-    "close": 21.97,
-    "change1Pct": 0.549,
-    "return5Pct": 0.78,
-    "return20Pct": -14.213,
-    "return50Pct": -10.981,
-    "sma5": 22.028,
-    "sma20": 23.547,
-    "sma50": 23.636,
-    "ema9": 22.474,
-    "ema21": 23.184,
-    "rsi14": 22.894,
-    "macd": -0.642,
-    "macdSignal": -0.416,
-    "atr14": 0.736,
-    "atrPct": 3.352,
-    "averageVolume20": 31534.8,
-    "volumeRatio20": 1.153,
-    "averageTurnover20Egp": 739368.568,
-    "volatility20Pct": 1.704,
+    "close": 23.5,
+    "change1Pct": 6.964,
+    "return5Pct": 6.624,
+    "return20Pct": -4.588,
+    "return50Pct": -2.287,
+    "sma5": 22.32,
+    "sma20": 23.491,
+    "sma50": 23.625,
+    "ema9": 22.679,
+    "ema21": 23.213,
+    "rsi14": 43.384,
+    "macd": -0.531,
+    "macdSignal": -0.439,
+    "atr14": 0.918,
+    "atrPct": 3.906,
+    "averageVolume20": 99269.1,
+    "volumeRatio20": 13.647,
+    "averageTurnover20Egp": 2331124.618,
+    "volatility20Pct": 2.261,
     "support20": 21.6,
     "resistance20": 25.49,
     "high50": 26.5,
     "low50": 20.27,
-    "distanceFromSupport20Pct": 1.713,
-    "relativeToResistance20Pct": -13.809,
-    "distanceFromHigh50Pct": -17.094
+    "distanceFromSupport20Pct": 8.796,
+    "relativeToResistance20Pct": -7.807,
+    "distanceFromHigh50Pct": -11.321
   },
   "technical": {
-    "score": 16,
-    "trendCode": "BEARISH",
-    "trendLabelAr": "اتجاه هابط"
+    "score": 42,
+    "trendCode": "NEUTRAL",
+    "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 60.4,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "الاتجاه المتوسط صاعد: لم يتحقق"
+    ],
+    "adaptive": {
+      "proximityPct": 78,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15.2,
+      "minimumRequiredScore": 85,
+      "scoreGap": 24.6,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 24.6 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "الاتجاه المتوسط صاعد: لم يتحقق"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 23.383,
+      "entryHigh": 23.646,
+      "stopLoss": 22.221,
+      "target1": 25.843,
+      "target2": 26.877,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-19",
-    "lastSession": "2026-12-24",
+    "firstSession": "2026-07-20",
+    "lastSession": "2026-12-27",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +95,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-19",
       "2026-07-20",
       "2026-07-21",
       "2026-07-22",
@@ -170,10 +193,10 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-27"
     ],
     "open": [
-      27.03,
       26.74,
       26.68,
       26.68,
@@ -272,10 +295,10 @@
       22.04,
       22.14,
       22.14,
-      21.85
+      21.85,
+      21.97
     ],
     "high": [
-      27.14,
       26.99,
       26.9,
       26.95,
@@ -374,10 +397,10 @@
       22.49,
       22.3,
       22.3,
-      22
+      22,
+      24.84
     ],
     "low": [
-      26.6,
       26.6,
       26.6,
       26.66,
@@ -476,10 +499,10 @@
       21.9,
       21.83,
       21.65,
-      21.75
+      21.75,
+      21.85
     ],
     "close": [
-      26.74,
       26.68,
       26.68,
       26.86,
@@ -578,10 +601,10 @@
       22.14,
       22.14,
       21.85,
-      21.97
+      21.97,
+      23.5
     ],
     "volume": [
-      82644,
       43804,
       45986,
       55013,
@@ -680,7 +703,8 @@
       25132,
       4883,
       80610,
-      36346
+      36346,
+      1354686
     ],
     "sma20": [
       0,
@@ -702,7 +726,6 @@
       0,
       0,
       0,
-      27.744,
       27.863,
       27.974,
       28.066,
@@ -782,7 +805,8 @@
       24.046,
       23.902,
       23.729,
-      23.547
+      23.547,
+      23.491
     ],
     "sma50": [
       0,
@@ -834,7 +858,6 @@
       0,
       0,
       0,
-      27.591,
       27.537,
       27.502,
       27.458,
@@ -884,7 +907,8 @@
       23.798,
       23.742,
       23.69,
-      23.636
+      23.636,
+      23.625
     ]
   }
 }

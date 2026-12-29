@@ -1,50 +1,50 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-27T19:41:52.499Z",
+  "generatedAt": "2026-12-29T00:10:49.835Z",
   "ticker": "SUGR",
   "companyNameAr": "الدلتا للسكر",
   "companyNameEn": "Delta Sugar Company",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-24",
+  "sessionId": "2026-12-27",
   "latest": {
-    "date": "2026-12-24",
-    "open": 56.5,
-    "high": 59.4,
-    "low": 56,
-    "close": 58.5,
-    "volume": 923382
+    "date": "2026-12-27",
+    "open": 58.5,
+    "high": 58.5,
+    "low": 57.05,
+    "close": 57.07,
+    "volume": 285774
   },
   "indicators": {
-    "close": 58.5,
-    "change1Pct": 3.54,
-    "return5Pct": 14.146,
-    "return20Pct": 17.872,
-    "return50Pct": 10.398,
-    "sma5": 55.486,
-    "sma20": 53.207,
-    "sma50": 52.374,
-    "ema9": 54.958,
-    "ema21": 53.604,
-    "rsi14": 65.9,
-    "macd": 1.117,
-    "macdSignal": 0.569,
-    "atr14": 2.483,
-    "atrPct": 4.244,
-    "averageVolume20": 476027.45,
-    "volumeRatio20": 1.94,
-    "averageTurnover20Egp": 26039730.286,
-    "volatility20Pct": 2.522,
+    "close": 57.07,
+    "change1Pct": -2.444,
+    "return5Pct": 8.087,
+    "return20Pct": 14.529,
+    "return50Pct": 10.644,
+    "sma5": 56.34,
+    "sma20": 53.569,
+    "sma50": 52.484,
+    "ema9": 55.38,
+    "ema21": 53.919,
+    "rsi14": 59.195,
+    "macd": 1.241,
+    "macdSignal": 0.704,
+    "atr14": 2.479,
+    "atrPct": 4.344,
+    "averageVolume20": 486031.7,
+    "volumeRatio20": 0.588,
+    "averageTurnover20Egp": 26641692.243,
+    "volatility20Pct": 2.622,
     "support20": 49.12,
-    "resistance20": 58.5,
+    "resistance20": 59.4,
     "high50": 59.4,
     "low50": 46.5,
-    "distanceFromSupport20Pct": 19.096,
-    "relativeToResistance20Pct": 0,
-    "distanceFromHigh50Pct": -1.515
+    "distanceFromSupport20Pct": 16.185,
+    "relativeToResistance20Pct": -3.923,
+    "distanceFromHigh50Pct": -3.923
   },
   "technical": {
-    "score": 100,
+    "score": 98,
     "trendCode": "BULLISH",
     "trendLabelAr": "اتجاه صاعد"
   },
@@ -52,38 +52,44 @@
     "source": "V13.5",
     "status": "NEAR_TRIGGER",
     "statusLabelAr": "قريب من اكتمال الإشارة",
-    "strategyId": "breakout",
-    "strategyLabelAr": "اختراق مؤكد",
-    "recommendationScore": 85.8,
-    "reasonAr": "الإشارة الفنية متحققة، لكنها بقيت للمراقبة بسبب حالة النموذج أو السوق أو الأهلية.",
-    "failedConditions": [],
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 79.2,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.59",
+      "دعم الحجم: 0.59"
+    ],
     "adaptive": {
-      "proximityPct": 91.6,
+      "proximityPct": 80.4,
       "strategyHealthStatus": "RESEARCH_ONLY",
-      "strategyHealthScore": 23.1,
-      "minimumRequiredScore": 83,
-      "scoreGap": 0,
-      "calibratedVariantId": "strict",
+      "strategyHealthScore": 22.5,
+      "minimumRequiredScore": 85,
+      "scoreGap": 5.8,
+      "calibratedVariantId": "balanced",
       "riskScale": 0,
       "missingRequirementsAr": [
-        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن."
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 5.8 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.59",
+        "دعم الحجم: 0.59"
       ],
       "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
     },
     "plan": {
-      "entryLow": 58.189,
-      "entryHigh": 58.888,
-      "stopLoss": 55.319,
-      "target1": 64.334,
-      "target2": 66.91,
+      "entryLow": 56.769,
+      "entryHigh": 57.446,
+      "stopLoss": 53.967,
+      "target1": 62.761,
+      "target2": 65.274,
       "riskReward1": 1.8,
       "maximumHoldingSessions": 10
     }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-08",
-    "lastSession": "2026-12-24",
+    "firstSession": "2026-07-09",
+    "lastSession": "2026-12-27",
     "averageConfidence": 73.9,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -91,7 +97,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-08",
       "2026-07-09",
       "2026-07-12",
       "2026-07-13",
@@ -190,10 +195,10 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-27"
     ],
     "open": [
-      47,
       46.71,
       46.9,
       46.8,
@@ -292,10 +297,10 @@
       52.8,
       53,
       56.63,
-      56.5
+      56.5,
+      58.5
     ],
     "high": [
-      47.19,
       47.17,
       47,
       47.4,
@@ -394,10 +399,10 @@
       53.74,
       58,
       58.5,
-      59.4
+      59.4,
+      58.5
     ],
     "low": [
-      46.5,
       46.7,
       46.52,
       46.57,
@@ -496,10 +501,10 @@
       52.6,
       50,
       55.68,
-      56
+      56,
+      57.05
     ],
     "close": [
-      46.71,
       46.9,
       46.8,
       47.26,
@@ -598,10 +603,10 @@
       53,
       56.63,
       56.5,
-      58.5
+      58.5,
+      57.07
     ],
     "volume": [
-      80093,
       66796,
       78035,
       175963,
@@ -700,7 +705,8 @@
       88461,
       1155226,
       391830,
-      923382
+      923382,
+      285774
     ],
     "sma20": [
       0,
@@ -722,7 +728,6 @@
       0,
       0,
       0,
-      47.023,
       47.075,
       47.117,
       47.164,
@@ -802,7 +807,8 @@
       52.164,
       52.423,
       52.764,
-      53.207
+      53.207,
+      53.569
     ],
     "sma50": [
       0,
@@ -854,7 +860,6 @@
       0,
       0,
       0,
-      52.241,
       52.339,
       52.489,
       52.666,
@@ -904,7 +909,8 @@
       52.174,
       52.202,
       52.264,
-      52.374
+      52.374,
+      52.484
     ]
   }
 }

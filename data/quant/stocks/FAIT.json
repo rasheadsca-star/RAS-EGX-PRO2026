@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-27T19:41:52.414Z",
+  "generatedAt": "2026-12-29T00:10:49.746Z",
   "ticker": "FAIT",
   "companyNameAr": "بنك فيصل الإسلامي",
   "companyNameEn": "Faisal Islamic Bank of Egypt",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-24",
+  "sessionId": "2026-12-27",
   "latest": {
-    "date": "2026-12-24",
-    "open": 46.89,
-    "high": 48,
-    "low": 46.61,
-    "close": 48,
-    "volume": 38511
+    "date": "2026-12-27",
+    "open": 48,
+    "high": 48.1,
+    "low": 47.22,
+    "close": 47.94,
+    "volume": 11978
   },
   "indicators": {
-    "close": 48,
-    "change1Pct": 2.367,
-    "return5Pct": 1.244,
-    "return20Pct": 4.689,
-    "return50Pct": 5.937,
-    "sma5": 47.096,
-    "sma20": 47.719,
-    "sma50": 45.652,
-    "ema9": 47.333,
-    "ema21": 47.11,
-    "rsi14": 48.855,
-    "macd": 0.399,
-    "macdSignal": 0.577,
-    "atr14": 1.088,
-    "atrPct": 2.266,
-    "averageVolume20": 51670.5,
-    "volumeRatio20": 0.745,
-    "averageTurnover20Egp": 2483046.423,
-    "volatility20Pct": 1.824,
+    "close": 47.94,
+    "change1Pct": -0.125,
+    "return5Pct": 1.848,
+    "return20Pct": 3.879,
+    "return50Pct": 6.533,
+    "sma5": 47.27,
+    "sma20": 47.808,
+    "sma50": 45.711,
+    "ema9": 47.455,
+    "ema21": 47.186,
+    "rsi14": 46.512,
+    "macd": 0.418,
+    "macdSignal": 0.545,
+    "atr14": 1.094,
+    "atrPct": 2.281,
+    "averageVolume20": 50904.8,
+    "volumeRatio20": 0.235,
+    "averageTurnover20Egp": 2448781.396,
+    "volatility20Pct": 1.823,
     "support20": 45.05,
     "resistance20": 50.93,
     "high50": 50.93,
     "low50": 40,
-    "distanceFromSupport20Pct": 6.548,
-    "relativeToResistance20Pct": -5.753,
-    "distanceFromHigh50Pct": -5.753
+    "distanceFromSupport20Pct": 6.415,
+    "relativeToResistance20Pct": -5.871,
+    "distanceFromHigh50Pct": -5.871
   },
   "technical": {
     "score": 86,
@@ -50,48 +50,53 @@
   },
   "recommendation": {
     "source": "V13.5",
-    "status": "NEAR_TRIGGER",
-    "statusLabelAr": "قريب من اكتمال الإشارة",
-    "strategyId": "pullback",
-    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
-    "recommendationScore": 86.6,
-    "reasonAr": "الإشارة الفنية متحققة، لكنها بقيت للمراقبة بسبب حالة النموذج أو السوق أو الأهلية.",
-    "failedConditions": [],
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "trend_follow",
+    "strategyLabelAr": "اتجاه قوي مع سيولة",
+    "recommendationScore": 69,
+    "reasonAr": "أقرب نموذج حالي هو اتجاه قوي مع سيولة، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.24",
+      "دعم الحجم: 0.24"
+    ],
     "adaptive": {
-      "proximityPct": 91.1,
+      "proximityPct": 76.6,
       "strategyHealthStatus": "RESEARCH_ONLY",
-      "strategyHealthScore": 15,
+      "strategyHealthScore": 22.5,
       "minimumRequiredScore": 85,
-      "scoreGap": 0,
-      "calibratedVariantId": "wide",
+      "scoreGap": 16,
+      "calibratedVariantId": "balanced",
       "riskScale": 0,
       "missingRequirementsAr": [
-        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن."
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 16 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.24",
+        "دعم الحجم: 0.24"
       ],
       "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
     },
     "plan": {
-      "entryLow": 47.845,
-      "entryHigh": 48.194,
-      "stopLoss": 46.271,
-      "target1": 51.166,
-      "target2": 52.565,
+      "entryLow": 47.788,
+      "entryHigh": 48.13,
+      "stopLoss": 46.251,
+      "target1": 51.034,
+      "target2": 52.401,
       "riskReward1": 1.8,
       "maximumHoldingSessions": 10
     }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-15",
-    "lastSession": "2026-12-24",
-    "averageConfidence": 73.3,
+    "firstSession": "2026-07-16",
+    "lastSession": "2026-12-27",
+    "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
     "eligibilityLabelAr": "مكتمل وحديث"
   },
   "chart": {
     "dates": [
-      "2026-07-15",
       "2026-07-16",
       "2026-07-19",
       "2026-07-20",
@@ -190,10 +195,10 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-27"
     ],
     "open": [
-      36.96,
       36.99,
       37.46,
       37.25,
@@ -292,10 +297,10 @@
       47.07,
       46.62,
       46.9,
-      46.89
+      46.89,
+      48
     ],
     "high": [
-      37.32,
       37.58,
       37.57,
       37.54,
@@ -394,10 +399,10 @@
       47.38,
       47.36,
       47.15,
-      48
+      48,
+      48.1
     ],
     "low": [
-      36.75,
       36.91,
       36.97,
       37.03,
@@ -496,10 +501,10 @@
       46.55,
       46.6,
       46.76,
-      46.61
+      46.61,
+      47.22
     ],
     "close": [
-      36.99,
       37.46,
       37.25,
       37.28,
@@ -598,10 +603,10 @@
       46.62,
       46.9,
       46.89,
-      48
+      48,
+      47.94
     ],
     "volume": [
-      63159,
       124272,
       92424,
       25767,
@@ -700,7 +705,8 @@
       47933,
       9130,
       13334,
-      38511
+      38511,
+      11978
     ],
     "sma20": [
       0,
@@ -722,7 +728,6 @@
       0,
       0,
       0,
-      37.693,
       37.884,
       38.156,
       38.422,
@@ -802,7 +807,8 @@
       47.462,
       47.535,
       47.611,
-      47.719
+      47.719,
+      47.808
     ],
     "sma50": [
       0,
@@ -854,7 +860,6 @@
       0,
       0,
       0,
-      41.855,
       42.015,
       42.162,
       42.326,
@@ -904,7 +909,8 @@
       45.455,
       45.532,
       45.598,
-      45.652
+      45.652,
+      45.711
     ]
   }
 }
