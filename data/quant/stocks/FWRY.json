@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-29T21:49:02.651Z",
+  "generatedAt": "2026-12-30T21:18:05.584Z",
   "ticker": "FWRY",
   "companyNameAr": "فوري لتكنولوجيا البنوك والمدفوعات الإلكترونية",
   "companyNameEn": "Fawry for Banking Technology and Electronic Payments",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-28",
+  "sessionId": "2026-12-29",
   "latest": {
-    "date": "2026-12-28",
-    "open": 17.74,
+    "date": "2026-12-29",
+    "open": 17.8,
     "high": 17.89,
-    "low": 17.64,
-    "close": 17.8,
-    "volume": 1569850
+    "low": 17.67,
+    "close": 17.87,
+    "volume": 1824604
   },
   "indicators": {
-    "close": 17.8,
-    "change1Pct": 0.338,
-    "return5Pct": -1.494,
-    "return20Pct": 3.488,
-    "return50Pct": -2.732,
-    "sma5": 17.826,
-    "sma20": 17.949,
-    "sma50": 17.854,
-    "ema9": 17.817,
-    "ema21": 17.817,
-    "rsi14": 39.198,
-    "macd": -0.002,
-    "macdSignal": 0.007,
-    "atr14": 0.521,
-    "atrPct": 2.925,
-    "averageVolume20": 3814781.3,
-    "volumeRatio20": 0.412,
-    "averageTurnover20Egp": 69367957.328,
-    "volatility20Pct": 2.528,
+    "close": 17.87,
+    "change1Pct": 0.393,
+    "return5Pct": -0.279,
+    "return20Pct": 3.594,
+    "return50Pct": -1.867,
+    "sma5": 17.816,
+    "sma20": 17.98,
+    "sma50": 17.847,
+    "ema9": 17.828,
+    "ema21": 17.822,
+    "rsi14": 43.087,
+    "macd": 0.002,
+    "macdSignal": 0.005,
+    "atr14": 0.488,
+    "atrPct": 2.73,
+    "averageVolume20": 3798631.35,
+    "volumeRatio20": 0.48,
+    "averageTurnover20Egp": 69145933.506,
+    "volatility20Pct": 2.529,
     "support20": 17.04,
     "resistance20": 18.94,
     "high50": 19.23,
     "low50": 15.27,
-    "distanceFromSupport20Pct": 4.46,
-    "relativeToResistance20Pct": -6.019,
-    "distanceFromHigh50Pct": -7.436
+    "distanceFromSupport20Pct": 4.871,
+    "relativeToResistance20Pct": -5.649,
+    "distanceFromHigh50Pct": -7.072
   },
   "technical": {
     "score": 60,
@@ -49,21 +49,46 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 90.8,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.48",
+      "سيولة كافية: 0.48"
+    ],
+    "adaptive": {
+      "proximityPct": 85,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15.2,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "نشاط الحجم الحالي: 0.48",
+        "سيولة كافية: 0.48"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 17.808,
+      "entryHigh": 17.948,
+      "stopLoss": 16.953,
+      "target1": 19.542,
+      "target2": 20.281,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-05",
-    "lastSession": "2026-12-28",
+    "firstSession": "2026-07-07",
+    "lastSession": "2026-12-29",
     "averageConfidence": 73.15,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +96,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-05",
       "2026-07-07",
       "2026-07-09",
       "2026-07-12",
@@ -170,10 +194,10 @@
       "2026-12-22",
       "2026-12-23",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "open": [
-      18.4,
       19.39,
       19.39,
       19.36,
@@ -272,10 +296,10 @@
       17.92,
       17.86,
       17.98,
-      17.74
+      17.74,
+      17.8
     ],
     "high": [
-      18.72,
       19.55,
       19.39,
       19.39,
@@ -374,10 +398,10 @@
       17.99,
       18.05,
       18.12,
+      17.89,
       17.89
     ],
     "low": [
-      18.37,
       19.2,
       19.05,
       19.2,
@@ -476,10 +500,10 @@
       17.86,
       17.8,
       17.68,
-      17.64
+      17.64,
+      17.67
     ],
     "close": [
-      18.41,
       19.44,
       19.36,
       19.34,
@@ -578,10 +602,10 @@
       17.86,
       17.81,
       17.74,
-      17.8
+      17.8,
+      17.87
     ],
     "volume": [
-      9816805,
       8354013,
       4360834,
       2742266,
@@ -680,7 +704,8 @@
       421838,
       554054,
       1605816,
-      1569850
+      1569850,
+      1824604
     ],
     "sma20": [
       0,
@@ -702,7 +727,6 @@
       0,
       0,
       0,
-      19.058,
       19.082,
       19.061,
       19.049,
@@ -782,7 +806,8 @@
       17.867,
       17.895,
       17.92,
-      17.949
+      17.949,
+      17.98
     ],
     "sma50": [
       0,
@@ -834,7 +859,6 @@
       0,
       0,
       0,
-      19.004,
       19,
       18.976,
       18.966,
@@ -884,7 +908,8 @@
       17.902,
       17.883,
       17.864,
-      17.854
+      17.854,
+      17.847
     ]
   }
 }

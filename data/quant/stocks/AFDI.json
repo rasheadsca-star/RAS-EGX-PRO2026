@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-29T21:49:02.572Z",
+  "generatedAt": "2026-12-30T21:18:05.479Z",
   "ticker": "AFDI",
   "companyNameAr": "الأهلي للتنمية والاستثمار",
   "companyNameEn": "Al Ahly for Development & Investment",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-28",
+  "sessionId": "2026-12-29",
   "latest": {
-    "date": "2026-12-28",
-    "open": 47.26,
-    "high": 47.98,
-    "low": 46.35,
-    "close": 46.88,
-    "volume": 34407
+    "date": "2026-12-29",
+    "open": 46.88,
+    "high": 47.5,
+    "low": 46.46,
+    "close": 47.17,
+    "volume": 21440
   },
   "indicators": {
-    "close": 46.88,
-    "change1Pct": -0.804,
-    "return5Pct": -2.333,
-    "return20Pct": 5.752,
-    "return50Pct": -9.95,
-    "sma5": 47.48,
-    "sma20": 48.403,
-    "sma50": 46.782,
-    "ema9": 47.447,
-    "ema21": 47.455,
-    "rsi14": 32.007,
-    "macd": 0.056,
-    "macdSignal": 0.203,
-    "atr14": 1.843,
-    "atrPct": 3.931,
-    "averageVolume20": 141326.75,
-    "volumeRatio20": 0.243,
-    "averageTurnover20Egp": 7090082.369,
+    "close": 47.17,
+    "change1Pct": 0.619,
+    "return5Pct": -1.933,
+    "return20Pct": 6.382,
+    "return50Pct": -11.832,
+    "sma5": 47.294,
+    "sma20": 48.544,
+    "sma50": 46.655,
+    "ema9": 47.392,
+    "ema21": 47.429,
+    "rsi14": 34.878,
+    "macd": 0.025,
+    "macdSignal": 0.167,
+    "atr14": 1.838,
+    "atrPct": 3.896,
+    "averageVolume20": 141597.25,
+    "volumeRatio20": 0.151,
+    "averageTurnover20Egp": 7105110.097,
     "volatility20Pct": 4.226,
-    "support20": 44.25,
+    "support20": 45.4,
     "resistance20": 54.9,
     "high50": 54.9,
     "low50": 34.8,
-    "distanceFromSupport20Pct": 5.944,
-    "relativeToResistance20Pct": -14.608,
-    "distanceFromHigh50Pct": -14.608
+    "distanceFromSupport20Pct": 3.899,
+    "relativeToResistance20Pct": -14.08,
+    "distanceFromHigh50Pct": -14.08
   },
   "technical": {
     "score": 46,
@@ -49,21 +49,49 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "CONDITIONAL_WATCH",
+    "statusLabelAr": "مراقبة مشروطة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 75,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.15",
+      "الاقتراب من متوسط 20: -2.83",
+      "سيولة كافية: 0.15"
+    ],
+    "adaptive": {
+      "proximityPct": 75.9,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 15.2,
+      "minimumRequiredScore": 85,
+      "scoreGap": 10,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "تحتاج 10 نقطة إضافية لتجاوز حد الاستراتيجية المتكيف.",
+        "نشاط الحجم الحالي: 0.15",
+        "الاقتراب من متوسط 20: -2.83",
+        "سيولة كافية: 0.15"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 46.927,
+      "entryHigh": 47.474,
+      "stopLoss": 44.604,
+      "target1": 51.873,
+      "target2": 53.95,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-16",
-    "lastSession": "2026-12-28",
+    "firstSession": "2026-07-19",
+    "lastSession": "2026-12-29",
     "averageConfidence": 74.2,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +99,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-16",
       "2026-07-19",
       "2026-07-20",
       "2026-07-21",
@@ -170,10 +197,10 @@
       "2026-12-23",
       "2026-12-24",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "open": [
-      47.87,
       47.5,
       47.7,
       47.88,
@@ -272,10 +299,10 @@
       48.1,
       47.39,
       47.77,
-      47.26
+      47.26,
+      46.88
     ],
     "high": [
-      48.97,
       48.49,
       47.94,
       49.99,
@@ -374,10 +401,10 @@
       48.19,
       48.3,
       48.85,
-      47.98
+      47.98,
+      47.5
     ],
     "low": [
-      47.4,
       46.9,
       46.57,
       47.03,
@@ -476,10 +503,10 @@
       47.21,
       47.25,
       47.2,
-      46.35
+      46.35,
+      46.46
     ],
     "close": [
-      47.5,
       47.7,
       47.88,
       48.5,
@@ -578,10 +605,10 @@
       47.39,
       47.77,
       47.26,
-      46.88
+      46.88,
+      47.17
     ],
     "volume": [
-      502891,
       155794,
       97964,
       620076,
@@ -680,7 +707,8 @@
       16402,
       46925,
       73261,
-      34407
+      34407,
+      21440
     ],
     "sma20": [
       0,
@@ -702,7 +730,6 @@
       0,
       0,
       0,
-      55.843,
       56.611,
       57.351,
       58.083,
@@ -782,7 +809,8 @@
       47.766,
       48.022,
       48.276,
-      48.403
+      48.403,
+      48.544
     ],
     "sma50": [
       0,
@@ -834,7 +862,6 @@
       0,
       0,
       0,
-      55.552,
       55.672,
       55.789,
       55.892,
@@ -884,7 +911,8 @@
       46.993,
       46.95,
       46.885,
-      46.782
+      46.782,
+      46.655
     ]
   }
 }
