@@ -1,47 +1,47 @@
 {
   "schemaVersion": "13.7.0",
-  "generatedAt": "2026-12-30T21:18:05.695Z",
+  "generatedAt": "2026-12-31T21:21:43.849Z",
   "ticker": "SDTI",
   "companyNameAr": "شرم دريمز",
   "companyNameEn": "SHARM DREAMS Co. for Touristic Investment",
   "sector": "غير مصنف",
   "active": true,
-  "sessionId": "2026-12-29",
+  "sessionId": "2026-12-30",
   "latest": {
-    "date": "2026-12-29",
-    "open": 86.18,
-    "high": 87.31,
-    "low": 86,
-    "close": 86.07,
-    "volume": 49298
+    "date": "2026-12-30",
+    "open": 86.07,
+    "high": 86.74,
+    "low": 85.4,
+    "close": 86.34,
+    "volume": 119633
   },
   "indicators": {
-    "close": 86.07,
-    "change1Pct": -0.128,
-    "return5Pct": 1.045,
-    "return20Pct": 2.367,
-    "return50Pct": -1.069,
-    "sma5": 85.772,
-    "sma20": 87.351,
-    "sma50": 85.626,
-    "ema9": 85.964,
-    "ema21": 86.218,
-    "rsi14": 28.988,
-    "macd": -0.008,
-    "macdSignal": 0.278,
-    "atr14": 2.461,
-    "atrPct": 2.86,
-    "averageVolume20": 269359.85,
-    "volumeRatio20": 0.183,
-    "averageTurnover20Egp": 24120618.424,
-    "volatility20Pct": 3.514,
-    "support20": 82.25,
+    "close": 86.34,
+    "change1Pct": 0.314,
+    "return5Pct": 1.207,
+    "return20Pct": 0.395,
+    "return50Pct": -0.759,
+    "sma5": 85.978,
+    "sma20": 87.368,
+    "sma50": 85.612,
+    "ema9": 86.039,
+    "ema21": 86.229,
+    "rsi14": 33.1,
+    "macd": 0.012,
+    "macdSignal": 0.225,
+    "atr14": 2.396,
+    "atrPct": 2.776,
+    "averageVolume20": 267142.35,
+    "volumeRatio20": 0.448,
+    "averageTurnover20Egp": 23931947.161,
+    "volatility20Pct": 3.481,
+    "support20": 83,
     "resistance20": 97.96,
     "high50": 97.96,
     "low50": 75.01,
-    "distanceFromSupport20Pct": 4.644,
-    "relativeToResistance20Pct": -12.138,
-    "distanceFromHigh50Pct": -12.138
+    "distanceFromSupport20Pct": 4.024,
+    "relativeToResistance20Pct": -11.862,
+    "distanceFromHigh50Pct": -11.862
   },
   "technical": {
     "score": 46,
@@ -49,21 +49,46 @@
     "trendLabelAr": "محايد / متذبذب"
   },
   "recommendation": {
-    "source": null,
-    "status": "NO_CURRENT_SIGNAL",
-    "statusLabelAr": "لا توجد إشارة حالية",
-    "strategyId": null,
-    "strategyLabelAr": null,
-    "recommendationScore": null,
-    "reasonAr": "لا توجد توصية كمية نشطة لهذا السهم في أحدث جلسة.",
-    "failedConditions": [],
-    "adaptive": null,
-    "plan": {}
+    "source": "V13.5",
+    "status": "NEAR_TRIGGER",
+    "statusLabelAr": "قريب من اكتمال الإشارة",
+    "strategyId": "pullback",
+    "strategyLabelAr": "ارتداد من دعم داخل اتجاه صاعد",
+    "recommendationScore": 87.1,
+    "reasonAr": "أقرب نموذج حالي هو ارتداد من دعم داخل اتجاه صاعد، لكن بعض الشروط لم تكتمل.",
+    "failedConditions": [
+      "نشاط الحجم الحالي: 0.45",
+      "سيولة كافية: 0.45"
+    ],
+    "adaptive": {
+      "proximityPct": 83.8,
+      "strategyHealthStatus": "RESEARCH_ONLY",
+      "strategyHealthScore": 20.8,
+      "minimumRequiredScore": 85,
+      "scoreGap": 0,
+      "calibratedVariantId": "wide",
+      "riskScale": 0,
+      "missingRequirementsAr": [
+        "لم تثبت الاستراتيجية أفضلية كافية خارج فترة التدريب حتى الآن.",
+        "نشاط الحجم الحالي: 0.45",
+        "سيولة كافية: 0.45"
+      ],
+      "automaticConversionRuleAr": "يتحول تلقائيًا إلى إشارة ورقية فقط عند اكتمال شروط V13.4 وبقاء الاستراتيجية نشطة وتجاوز الدرجة المتكيفة."
+    },
+    "plan": {
+      "entryLow": 85.984,
+      "entryHigh": 86.785,
+      "stopLoss": 81.83,
+      "target1": 94.583,
+      "target2": 98.227,
+      "riskReward1": 1.8,
+      "maximumHoldingSessions": 10
+    }
   },
   "dataQuality": {
     "historySessions": 100,
-    "firstSession": "2026-07-26",
-    "lastSession": "2026-12-29",
+    "firstSession": "2026-07-27",
+    "lastSession": "2026-12-30",
     "averageConfidence": 73.9,
     "symbolVerified": true,
     "eligibilityStatus": "complete_recent",
@@ -71,7 +96,6 @@
   },
   "chart": {
     "dates": [
-      "2026-07-26",
       "2026-07-27",
       "2026-07-28",
       "2026-07-29",
@@ -170,10 +194,10 @@
       "2026-12-24",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "open": [
-      50.39,
       52.88,
       52.9,
       56.5,
@@ -272,10 +296,10 @@
       85.31,
       85.69,
       85.61,
-      86.18
+      86.18,
+      86.07
     ],
     "high": [
-      53.9,
       53,
       58,
       60,
@@ -374,10 +398,10 @@
       85.95,
       86.86,
       88.2,
-      87.31
+      87.31,
+      86.74
     ],
     "low": [
-      50.3,
       51.75,
       52.36,
       55.1,
@@ -476,10 +500,10 @@
       85.01,
       85.21,
       84.5,
-      86
+      86,
+      85.4
     ],
     "close": [
-      52.88,
       52.9,
       56.5,
       59.84,
@@ -578,10 +602,10 @@
       85.69,
       85.61,
       86.18,
-      86.07
+      86.07,
+      86.34
     ],
     "volume": [
-      897710,
       178229,
       1832137,
       1371556,
@@ -680,7 +704,8 @@
       40825,
       110260,
       105014,
-      49298
+      49298,
+      119633
     ],
     "sma20": [
       0,
@@ -702,7 +727,6 @@
       0,
       0,
       0,
-      65.439,
       66.242,
       67.087,
       67.612,
@@ -782,7 +806,8 @@
       86.991,
       87.121,
       87.251,
-      87.351
+      87.351,
+      87.368
     ],
     "sma50": [
       0,
@@ -834,7 +859,6 @@
       0,
       0,
       0,
-      72.051,
       72.733,
       73.395,
       73.97,
@@ -884,7 +908,8 @@
       85.564,
       85.601,
       85.644,
-      85.626
+      85.626,
+      85.612
     ]
   }
 }
